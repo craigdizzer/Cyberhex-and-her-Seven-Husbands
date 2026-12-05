@@ -88,10 +88,8 @@
       background-color: #16111a;
     }
   </style>
-    <script data-goatcounter="https://craigdizzer.goatcounter.com/count"
+  <script data-goatcounter="https://craigdizzer.goatcounter.com/count"
           async src="//gc.zgo.at/count.js"></script>
-</head>
-
 </head>
 <body>
 
@@ -119,7 +117,7 @@
     pdfjsLib.GlobalWorkerOptions.workerSrc =
       "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
 
-        const books = [
+    const books = [
       {
         title: "Book 1: A Dark Tale of Love, Laundry and Total Domination",
         file: "cyberhex_book1_a_dark_tale_of_love_laundry_and_total_domination.pdf"
@@ -145,6 +143,18 @@
         file: "cyberhex_book6_takeout_tire_marks_and_transporter_rules.pdf"
       },
       {
+        title: "Book 7: Heartburn, Hot Sauce, and Hangovers",
+        file: "cyberhex_book7_heartburn_hot_sauce_and_hangovers.pdf"
+      },
+      {
+        title: "Book 8: Hair Dye, Heavy Metal, and Crimson Hearts",
+        file: "cyberhex_book8_hair_dye_heavy_metal_and_crimson_hearts.pdf"
+      },
+      {
+        title: "Book 9: Velvet, Silver Crosses, and Haunted Mirrors",
+        file: "cyberhex_book9_velvet_silver_crosses_and_haunted_mirrors.pdf"
+      },
+      {
         title: "Christmas Special: A Dark Tale of Blizzards, Black Friday Regrets, and Blood-Red Ribbons",
         file: "cyberhex_christmas_special_blizzards_black_friday_regrets_and_blood_red_ribbons.pdf"
       },
@@ -153,9 +163,6 @@
         file: "cyberhex_christmas_special_finale_wrapped_skulls_spiked_eggnog_and_midnight_carols.pdf"
       }
     ];
-
-
-
 
     const params = new URLSearchParams(window.location.search);
     let idx = parseInt(params.get("book"), 10) - 1;
