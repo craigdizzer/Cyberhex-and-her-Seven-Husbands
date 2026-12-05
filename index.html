@@ -8,194 +8,78 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Pirata+One&display=swap" rel="stylesheet">
   <style>
-    * {
-      box-sizing: border-box;
-    }
     body {
       background-color: #0b090d;
       color: #e6dee9;
       font-family: 'Cormorant Garamond', Georgia, serif;
-      max-width: 820px;
+      max-width: 720px;
       margin: 0 auto;
-      padding: 20px 16px 48px 16px;
+      padding: 20px 16px 40px 16px;
       line-height: 1.6;
+      text-align: center;
     }
-    .top-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 18px;
-      flex-wrap: wrap;
+    img.cover {
+      max-width: 100%;
+      border-radius: 8px;
+      border: 2px solid #6d5c78;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.85);
+      margin-bottom: 22px;
     }
-    .nav-btn {
-      display: inline-block;
+    .blurb {
+      color: #c7bccf;
+      font-size: 1.25rem;
+      margin-bottom: 28px;
+    }
+    .pdf-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .pdf-list li {
+      margin: 14px 0;
+    }
+    .pdf-list a {
+      display: block;
       background: linear-gradient(180deg, #281724 0%, #170f16 100%);
       color: #f3eaf7;
       text-decoration: none;
-      padding: 10px 16px;
+      padding: 15px 18px;
       border-radius: 6px;
       border: 1px solid #7a556e;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55);
       font-family: 'Pirata One', Georgia, serif;
-      font-size: 1.1rem;
-      letter-spacing: 0.6px;
+      font-size: 1.35rem;
+      letter-spacing: 0.8px;
     }
-    .nav-btn:hover {
+    .pdf-list a:hover {
       background: linear-gradient(180deg, #3a2034 0%, #221520 100%);
       border-color: #b58ca8;
-    }
-    h1 {
-      font-family: 'Pirata One', Georgia, serif;
-      font-size: clamp(1.6rem, 5vw, 2.4rem);
-      letter-spacing: 0.8px;
-      margin: 0 0 18px;
-      text-align: center;
-      color: #f3eaf7;
-    }
-    #statusMsg {
-      text-align: center;
-      font-size: 1.15rem;
-      color: #c7bccf;
-      margin: 18px 0;
-    }
-    #pdfContainer {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 18px;
-    }
-    .pdf-page {
-      width: 100%;
-      max-width: 780px;
-      height: auto;
-      border-radius: 6px;
-      border: 1px solid #7a556e;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.75);
-      background: #140d14;
-    }
-    .bottom-bar {
-      display: flex;
-      justify-content: center;
-      gap: 14px;
-      margin-top: 28px;
-      flex-wrap: wrap;
     }
   </style>
   <script data-goatcounter="https://craigdizzer.goatcounter.com/count"
           async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
-  <div class="top-bar">
-    <a class="nav-btn" href="index.html">Library</a>
-    <a id="directPdfLink" class="nav-btn" href="cyberhex_book9_velvet_silver_crosses_and_haunted_mirrors.pdf" target="_blank" rel="noopener">Open PDF</a>
-  </div>
 
-  <h1 id="currentTitle">Book 9: Velvet, Silver Crosses, and Haunted Mirrors</h1>
-  <div id="statusMsg">Loading story pages...</div>
-  <div id="pdfContainer"></div>
+  <img src="CoverArt.png" alt="Cyberhex and Her 7 Husbands - One Dark Queen, Seven Metal Husbands, Zero Chores" class="cover">
 
-  <div class="bottom-bar">
-    <a class="nav-btn" href="index.html">Back to Library</a>
-  </div>
+  <p class="blurb">
+    Deep in the Whispering Pine Woods, Queen Cyberhex rules her gothic manor from a pile of velvet pillows, strictly allergic to physical labor and permanently locked into her mobile empire. Luckily, her seven fiercely devoted heavy-metal husbands handle everything from domestic chaos to supernatural crises so their queen never has to lift a finger.
+  </p>
 
-  <script type="module">
-    import * as pdfjsLib from "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.4.168/pdf.min.mjs";
-    pdfjsLib.GlobalWorkerOptions.workerSrc =
-      "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.4.168/pdf.worker.min.mjs";
+  <ul class="pdf-list">
+    <li><a href="reader.html?book=1">Book 1: A Dark Tale of Love, Laundry and Total Domination</a></li>
+    <li><a href="reader.html?book=2">Book 2: Porridge, Pit-Sniffs, and Pure Devotion</a></li>
+    <li><a href="reader.html?book=3">Book 3: Dead Zones, Demons, and Devotion</a></li>
+    <li><a href="reader.html?book=4">Book 4: A Dark Tale of Frostlands, Fur Coats, and Fake Accents</a></li>
+    <li><a href="reader.html?book=5">Book 5: A Dark Tale of Beat Drops, Basslines, and Betrayal</a></li>
+    <li><a href="reader.html?book=6">Book 6: A Dark Tale of Takeout, Tire Marks, and Transporter Rules</a></li>
+    <li><a href="reader.html?book=7">Book 7: Heartburn, Hot Sauce, and Hangovers</a></li>
+    <li><a href="reader.html?book=8">Book 8: Hair Dye, Heavy Metal, and Crimson Hearts</a></li>
+    <li><a href="reader.html?book=9">Book 9: Velvet, Silver Crosses, and Haunted Mirrors</a></li>
+    <li><a href="reader.html?book=10">Christmas Special: A Dark Tale of Blizzards, Black Friday Regrets, and Blood-Red Ribbons</a></li>
+    <li><a href="reader.html?book=11">Christmas Special Finale: A Dark Tale of Wrapped Skulls, Spiked Eggnog, and Midnight Carols</a></li>
+  </ul>
 
-    const books = {
-      "1": {
-        title: "Book 1: A Dark Tale of Love, Laundry and Total Domination",
-        file: "cyberhex_book1.pdf"
-      },
-      "2": {
-        title: "Book 2: Porridge, Pit-Sniffs, and Pure Devotion",
-        file: "cyberhex_book2.pdf"
-      },
-      "3": {
-        title: "Book 3: Dead Zones, Demons, and Devotion",
-        file: "cyberhex_book3.pdf"
-      },
-      "4": {
-        title: "Book 4: A Dark Tale of Frostlands, Fur Coats, and Fake Accents",
-        file: "cyberhex_book4.pdf"
-      },
-      "5": {
-        title: "Book 5: A Dark Tale of Beat Drops, Basslines, and Betrayal",
-        file: "cyberhex_book5.pdf"
-      },
-      "6": {
-        title: "Book 6: A Dark Tale of Takeout, Tire Marks, and Transporter Rules",
-        file: "cyberhex_book6.pdf"
-      },
-      "7": {
-        title: "Book 7: Heartburn, Hot Sauce, and Hangovers",
-        file: "cyberhex_book7_heartburn_hot_sauce_and_hangovers.pdf"
-      },
-      "8": {
-        title: "Book 8: Hair Dye, Heavy Metal, and Crimson Hearts",
-        file: "cyberhex_book8_hair_dye_heavy_metal_and_crimson_hearts.pdf"
-      },
-      "9": {
-        title: "Book 9: Velvet, Silver Crosses, and Haunted Mirrors",
-        file: "cyberhex_book9_velvet_silver_crosses_and_haunted_mirrors.pdf"
-      },
-      "xmas1": {
-        title: "Christmas Special: A Dark Tale of Blizzards, Black Friday Regrets, and Blood-Red Ribbons",
-        file: "cyberhex_xmas1.pdf"
-      },
-      "xmas2": {
-        title: "Christmas Special Finale: A Dark Tale of Wrapped Skulls, Spiked Eggnog, and Midnight Carols",
-        file: "cyberhex_xmas2.pdf"
-      }
-    };
-
-    const params = new URLSearchParams(window.location.search);
-    const selectedBook = books[params.get("book")] ? params.get("book") : "9";
-    const story = books[selectedBook];
-
-    const container = document.getElementById("pdfContainer");
-    const statusMsg = document.getElementById("statusMsg");
-    const directLink = document.getElementById("directPdfLink");
-
-    document.title = story.title;
-    document.getElementById("currentTitle").textContent = story.title;
-    directLink.href = story.file;
-
-    async function renderStory(url) {
-      try {
-        const loadingTask = pdfjsLib.getDocument(url);
-        const pdf = await loadingTask.promise;
-        statusMsg.textContent = "";
-
-        const wrapWidth = container.clientWidth || window.innerWidth - 32;
-        const targetWidth = Math.min(wrapWidth, 780);
-        const dpr = Math.min(window.devicePixelRatio || 1, 2);
-
-        for (let pageNum = 1; pageNum <= pdf.numPages; pageNum++) {
-          const page = await pdf.getPage(pageNum);
-          const unscaledViewport = page.getViewport({ scale: 1 });
-          const scale = (targetWidth / unscaledViewport.width) * dpr;
-          const viewport = page.getViewport({ scale });
-
-          const canvas = document.createElement("canvas");
-          canvas.className = "pdf-page";
-          const context = canvas.getContext("2d");
-          canvas.height = viewport.height;
-          canvas.width = viewport.width;
-
-          container.appendChild(canvas);
-          await page.render({ canvasContext: context, viewport: viewport }).promise;
-        }
-      } catch (err) {
-        statusMsg.innerHTML =
-          'Could not display pages inline here. <a href="' +
-          url +
-          '" style="color:#c7bccf;">Tap here to open the PDF</a>.';
-      }
-    }
-
-    renderStory(story.file);
-  </script>
 </body>
 </html>
