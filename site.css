@@ -1,0 +1,45 @@
+@font-face{font-family:Pirata;src:url(fonts/h-pir.woff)}@font-face{font-family:EBG;src:url(fonts/EBG-Reg.ttf)}@font-face{font-family:EBG;font-style:italic;src:url(fonts/EBG-Ital.ttf)}
+*{box-sizing:border-box}html{background:#0b090d}body{margin:0;background:radial-gradient(120% 60% at 50% 0,#2a1626 0,#0b090d 62%);color:#e6dee9;font:1.12rem/1.75 EBG,Georgia,serif}
+a{color:inherit}h1,h2,h3{font-family:Pirata,Georgia,serif;font-weight:400;letter-spacing:.02em;color:#f3eaf7;margin:0}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px}.hero{text-align:center;padding:26px 0 10px}.hero img{width:min(100%,340px);height:auto;border-radius:10px;border:2px solid #6d5c78;box-shadow:0 12px 40px rgba(0,0,0,.65)}
+.hero h1{font-size:2.5rem;margin:18px 0 4px;text-shadow:1px 1px 0 #3a1730}.tag{font-style:italic;color:#c7a6bd;margin:0 0 14px}
+.btn{display:inline-block;margin:6px;padding:11px 22px;border:1px solid #b58ca8;border-radius:8px;background:linear-gradient(180deg,#3a2034,#221520);color:#f3eaf7;text-decoration:none;letter-spacing:.12em;text-transform:uppercase;font-size:.88rem;box-shadow:inset 0 0 0 3px #221520,inset 0 0 0 4px #7a556e}
+.btn.pri{background:linear-gradient(180deg,#6a2a4c,#3a1630)}.btn[aria-disabled=true]{opacity:.45;pointer-events:none}
+section.card{margin:22px 0;padding:22px 18px;border:1px solid #4b3346;border-radius:18px;background:#150e14}.card>h2{text-align:center;font-size:1.8rem;margin-bottom:8px}.sub{text-align:center;font-style:italic;color:#b99fb0;margin:0 0 14px}
+.books{list-style:none;margin:0;padding:0;display:grid;gap:10px}.books a{display:flex;gap:14px;align-items:center;padding:10px 12px;border:1px solid #4b3346;border-radius:12px;background:#1d121b;text-decoration:none}.books a:hover{background:#2a1727}
+.books img{width:56px;height:84px;object-fit:cover;border-radius:5px;flex:none;box-shadow:0 3px 10px rgba(0,0,0,.6)}.books b{display:block;font-family:Pirata;font-weight:400;font-size:1.25rem;line-height:1.15;color:#f3eaf7}.books small{color:#b99fb0;font:.8rem system-ui,sans-serif}.books .soon{opacity:.55}
+.dl{list-style:none;margin:0;padding:0}.dl li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #2e1d2b;font-size:1rem}.dl small{color:#b99fb0;font:.8rem system-ui,sans-serif;display:block}
+.more{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.more a{width:46%;min-width:150px;text-align:center;text-decoration:none;padding:10px;border:1px solid #4b3346;border-radius:12px;background:#1d121b;font-family:Pirata;font-size:1.1rem}.more img{display:block;width:100%;height:auto;border-radius:6px;margin-bottom:6px}
+footer{text-align:center;color:#8f7a89;font:.8rem system-ui,sans-serif;padding:26px 0 40px}
+.bar{position:sticky;top:0;z-index:5;background:#0b090dee;border-bottom:1px solid #3a2634;padding:8px 14px;display:flex;gap:10px;align-items:center;justify-content:space-between}.bar a,.bar select{font:.85rem system-ui,sans-serif;color:#e6dee9;text-decoration:none;background:#1d121b;border:1px solid #4b3346;border-radius:8px;padding:7px 10px}.bar select{max-width:58%}
+.prog{position:fixed;top:0;left:0;height:3px;width:0;background:#b58ca8;z-index:9}.title{text-align:center;padding:18px 0 4px}.title img{width:min(70%,260px);border-radius:8px;border:2px solid #6d5c78}.title h1{font-size:2.2rem;margin:14px 0 4px}
+figure{margin:26px -18px 14px}figure img{display:block;width:100%;height:auto}.scene p{margin:.85em 0}.scene p:first-of-type::first-letter{font-family:Pirata;font-size:2.6em;line-height:.8;float:left;padding:.08em .08em 0 0;color:#d9a7c8}
+.end{text-align:center;margin:34px 0}.end .btn{display:block;max-width:340px;margin:10px auto}.note{font:.75rem system-ui;color:#8f7a89;text-align:center;margin-top:10px}
+.hero h1,.title h1{line-height:1.15}.books small{line-height:1.3;display:block;margin-top:2px}.books b{margin:0}
+
+.grp{font-size:1.35rem;color:#d9a7c8;margin:14px 2px 8px;padding-bottom:4px;border-bottom:1px solid #4b3346}
+
+/* layout rules carried over from the Chronicles */
+h1,h2,h3,.grp{break-after:avoid;page-break-after:avoid}
+figure{break-inside:avoid;page-break-inside:avoid;break-after:avoid;page-break-after:avoid}
+.scene p{orphans:3;widows:3;hyphens:manual}
+.scene figure+p{break-before:avoid;page-break-before:avoid}
+.end,.title{break-inside:avoid;page-break-inside:avoid}
+@media print{@page{size:A5;margin:14mm}html,body{background:#fff!important;color:#000!important}.bar,.prog,.end .btn,.note{display:none!important}body{font-size:11pt;line-height:1.5}.scene{break-inside:auto}figure{margin:6mm 0}.scene p:first-of-type::first-letter{color:#6a2a4c}.title img,figure img{border:0}}
+
+@font-face{font-family:Grenze;src:url(fonts/grenze-gotisch-500.woff)}
+html{background:#0c080e}body{background:#0c080e;font-family:Grenze,EBG,Georgia,serif;font-size:1.1rem;line-height:1.7;color:#e6dcdc}
+.nc{color:#ff5c7a}.nh{color:#c4a0ff}.scene p:first-of-type::first-letter{color:#ff5c7a}
+main{max-width:720px;margin:0 auto;padding:0 18px}
+header.top.bar{position:sticky;top:0}
+.end h2{font-size:2rem;margin-bottom:6px}.end .sub{font-style:italic;color:#b99fb0}
+.scene p:first-of-type::first-letter{font-family:Grenze,serif;font-size:2.4em}
+.ng{color:#f0c060}.nt{color:#6fd3c9}
+.books .st{font-size:1.05rem;color:#d8c3d2}.dl a{display:flex;justify-content:space-between;gap:10px;width:100%;text-decoration:none}.dl li{padding:0}.dl a{padding:9px 0}.dl a:hover{background:#1d121b}
+.h-Ryan{color:#99a2ff}
+.h-Vinny{color:#aa99ff}
+.h-Chris{color:#c4a0ff}
+.h-Corey{color:#dd99ff}
+.h-Ricky{color:#f699ff}
+.h-Justin{color:#ff99ee}
+.h-Ivan{color:#ff99d4}

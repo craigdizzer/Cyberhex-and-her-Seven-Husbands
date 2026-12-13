@@ -1,0 +1,11 @@
+window.CX_MANIFEST=[{id:'book1',t:'Book 1',grp:'books',ready:true,len:1},
+{id:'book2',t:'Book 2',grp:'books',ready:true,len:1},
+{id:'book3',t:'Book 3',grp:'books',ready:true,len:1},
+{id:'book4',t:'Book 4',grp:'books',ready:true,len:1},
+{id:'book5',t:'Book 5',grp:'books',ready:true,len:1},
+{id:'book6',t:'Book 6',grp:'books',ready:true,len:1},
+{id:'book7',t:'Book 7',grp:'books',ready:true,len:1},
+{id:'book8',t:'Book 8',grp:'books',ready:true,len:1},
+{id:'book9',t:'Book 9',grp:'books',ready:true,len:1},
+{id:'special1',t:'Christmas Special',grp:'xmas',ready:true,len:1},
+{id:'special2',t:'Special Finale',grp:'xmas',ready:true,len:1}];
