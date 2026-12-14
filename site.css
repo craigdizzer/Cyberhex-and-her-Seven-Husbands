@@ -34,7 +34,7 @@ main{max-width:720px;margin:0 auto;padding:0 18px}
 header.top.bar{position:sticky;top:0}
 .end h2{font-size:2rem;margin-bottom:6px}.end .sub{font-style:italic;color:#b99fb0}
 .scene p:first-of-type::first-letter{font-family:Grenze,serif;font-size:2.4em}
-.ng{color:#f0c060}.nt{color:#6fd3c9}
+.ng{color:#f0c060}.nf{color:#7fdc9a}.nt{color:#6fd3c9}
 .books .st{font-size:1.05rem;color:#d8c3d2}.dl a{display:flex;justify-content:space-between;gap:10px;width:100%;text-decoration:none}.dl li{padding:0}.dl a{padding:9px 0}.dl a:hover{background:#1d121b}
 .h-Ryan{color:#99a2ff}
 .h-Vinny{color:#aa99ff}

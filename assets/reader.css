@@ -156,7 +156,7 @@ header.title{padding:0}header.title img{width:100%;max-width:520px;height:auto;m
 body.paged .pg-inner header.title img{height:100%;width:auto;max-width:100%;max-height:var(--ph);object-fit:contain}
 body.paged .pg-inner header.title{justify-content:center}
 body.paged .pg-inner header.title img{height:auto;width:auto;max-width:100%;max-height:var(--ph);border:0;border-radius:6px;box-shadow:0 8px 28px rgba(0,0,0,.6)}
-html[data-theme=sepia] .ng{color:#8a5a00}html[data-theme=sepia] .nt{color:#00695f}
+html[data-theme=sepia] .ng{color:#8a5a00}html[data-theme=sepia] .nf{color:#1f7a3a}html[data-theme=sepia] .nt{color:#00695f}
 html[data-theme=sepia] .h-Ryan{color:#000d99}
 html[data-theme=sepia] .h-Vinny{color:#190099}
 html[data-theme=sepia] .h-Chris{color:#3b0099}
