@@ -8,5 +8,6 @@ window.CX_MANIFEST=[{id:'book1',t:'Book 1',grp:'books',ready:true,len:1},
 {id:'book8',t:'Book 8',grp:'books',ready:true,len:1},
 {id:'book9',t:'Book 9',grp:'books',ready:true,len:1},
 {id:'book10',t:'Book 10',grp:'books',ready:true,len:1},
+{id:'book11',t:'Book 11',grp:'books',ready:true,len:1},
 {id:'special1',t:'Christmas Special',grp:'xmas',ready:true,len:1},
 {id:'special2',t:'Special Finale',grp:'xmas',ready:true,len:1}];
