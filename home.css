@@ -46,3 +46,6 @@ details.pdfs{margin-top:10px}details.pdfs>summary{cursor:pointer;min-height:48px
 .bk.soon .cvl{display:flex;justify-content:center}
 
 small.bl{display:block;margin-top:.4em;opacity:.9;line-height:1.5;font:inherit;font-size:.92rem}
+
+.bk.soon .cover{width:min(100%,170px)}
+.soonrow{grid-column:1/-1;display:grid;gap:18px;align-items:start}@media(min-width:700px){.soonrow{grid-template-columns:repeat(2,1fr)}}
