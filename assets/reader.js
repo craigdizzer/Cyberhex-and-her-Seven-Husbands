@@ -349,7 +349,7 @@ pS.addEventListener('input',function(e){
 /* contents drawer */
 var pT=mkPanel('Contents','side');
 function buildTOC(){
-  var groups=[['books','The Books'],['xmas','Holiday Specials: Christmas 2026']];
+  var groups=[['books','The Books'],['xmas','Holiday Specials: Christmas 2026'],['specials','Upcoming specials (drafts)']];
   var h='<h2>Contents</h2><p class="sm"><a href="../index.html" style="color:inherit">Home &amp; downloads</a></p>';
   groups.forEach(function(g){
     h+='<h3>'+g[1]+'</h3><ol>';
