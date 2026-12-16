@@ -1,30 +1,127 @@
 {
   "_help": "Fill in 'voice_id' for each speaker with an ElevenLabs voice ID. Anyone left empty is read by the 'narrator' voice. 'brief' is a ready-made description you can paste into ElevenLabs Voice Design to create a voice. Voices are invented, never copies of real people.",
   "model": "eleven_multilingual_v2",
-  "settings": {"stability": 0.45, "similarity_boost": 0.75, "style": 0.25, "use_speaker_boost": true},
+  "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.75,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
   "voices": {
-    "narrator":   {"label": "Narrator",              "voice_id": "", "brief": "Warm, rich storyteller, calm British accent, gothic fairy-tale delivery with dry humour. Gender: any, a little low and unhurried."},
-    "cyberhex":   {"label": "Cyberhex",              "voice_id": "", "brief": "Adult woman, confident, seductive, commanding and witty, low smoky alto, slight playful edge. Neutral or light British accent."},
-    "chris":      {"label": "Chris",                 "voice_id": "", "brief": "Adult man, commanding frontman, intense and charismatic, deep and slightly gravelly, protective tone."},
-    "ricky":      {"label": "Ricky",                 "voice_id": "", "brief": "Adult man, soft-spoken gothic romantic, artistic and earnest, mid-low, breathy and sincere."},
-    "ryan":       {"label": "Ryan",                  "voice_id": "", "brief": "Adult man, calm, dry and analytical, measured pace, understated humour, mid register."},
-    "vinny":      {"label": "Vinny",                 "voice_id": "", "brief": "Adult man, grounded and observant, deadpan dark humour, low steady voice, slightly raspy."},
-    "justin":     {"label": "Justin",                "voice_id": "", "brief": "Adult man, sarcastic and expressive, higher-mid register, theatrical and quick."},
-    "corey":      {"label": "Corey",                 "voice_id": "", "brief": "Adult man, high-energy no-nonsense frontman, loud and expressive, sharp wit, confident."},
-    "ivan":       {"label": "Ivan",                  "voice_id": "", "brief": "Adult man, powerful, direct, very deep and rough, fierce but with warmth underneath."},
-    "yulia":      {"label": "Yulia",                 "voice_id": "", "brief": "Adult woman, bold, witty and passionate, bright confident mid register, quick and playful."},
-    "wandlewolf": {"label": "Wandlewolf",            "voice_id": "", "brief": "Adult, level-headed teacher from the Isle of Man, clear and warm, light Manx/northern British accent, patient with a dry wit. (Set the gender you prefer.)"},
-    "craig":      {"label": "Craig",                 "voice_id": "", "brief": "Adult man, sarcastic jokester, mischievous, slightly nasal and fast, one-liner timing."},
-    "englio":     {"label": "Englio",                "voice_id": "", "brief": "Adult man, serious and steady, calm low voice, protective, a teasing smile when he relaxes."},
-    "coma":       {"label": "Coma",                  "voice_id": "", "brief": "Adult man, smooth talker, charming and flirtatious, silky mid-low voice, relaxed pace."},
-    "henrik":     {"label": "Henrik (Danish family)","voice_id": "", "brief": "Older man, warm and polite, Danish accent in English, courteous and amused."},
-    "kirsten":    {"label": "Kirsten (Danish family)","voice_id": "", "brief": "Woman, gracious and dry, Danish accent in English, composed and observant."},
-    "anders":     {"label": "Anders (Danish family)","voice_id": "", "brief": "Younger man, easygoing and curious, Danish accent in English."},
-    "lorna":      {"label": "Tita Lorna (Filipino family)","voice_id": "", "brief": "Warm, lively aunt, Filipino accent in English, hospitable and teasing."},
-    "isabella":   {"label": "Isabella (Filipino family)","voice_id": "", "brief": "Young woman, bright and polite, Filipino accent in English."},
-    "maribel":    {"label": "Maribel (Filipino family)","voice_id": "", "brief": "Woman, kind and talkative, Filipino accent in English."},
-    "michael":    {"label": "Michael (Filipino family)","voice_id": "", "brief": "Man, friendly and a little shy, Filipino accent in English."},
-    "ernesto":    {"label": "Ernesto (Filipino family)","voice_id": "", "brief": "Older man, gentle and dignified, Filipino accent in English."},
-    "extra":      {"label": "Other speakers",        "voice_id": "", "brief": "Neutral adult voice for anyone not in the cast, clearly different from the narrator."}
+    "narrator": {
+      "label": "Narrator",
+      "voice_id": "",
+      "brief": "Warm, rich storyteller, calm British accent, gothic fairy-tale delivery with dry humour. Gender: any, a little low and unhurried."
+    },
+    "cyberhex": {
+      "label": "Cyberhex",
+      "voice_id": "",
+      "brief": "Adult woman, confident, seductive, commanding and witty. Low smoky alto with a slight playful edge. A light Danish and Filipino blend accent in English, mostly Danish melody with Filipino warmth in the vowels."
+    },
+    "chris": {
+      "label": "Chris",
+      "voice_id": "",
+      "brief": "Adult man, commanding frontman, intense and charismatic, deep and slightly gravelly, protective tone."
+    },
+    "ricky": {
+      "label": "Ricky",
+      "voice_id": "",
+      "brief": "Adult man, soft-spoken gothic romantic, artistic and earnest, mid-low, breathy and sincere."
+    },
+    "ryan": {
+      "label": "Ryan",
+      "voice_id": "",
+      "brief": "Adult man, calm, dry and analytical, measured pace, understated humour, mid register."
+    },
+    "vinny": {
+      "label": "Vinny",
+      "voice_id": "",
+      "brief": "Adult man, grounded and observant, deadpan dark humour, low steady voice, slightly raspy."
+    },
+    "justin": {
+      "label": "Justin",
+      "voice_id": "",
+      "brief": "Adult man, sarcastic and expressive, higher-mid register, theatrical and quick."
+    },
+    "corey": {
+      "label": "Corey",
+      "voice_id": "",
+      "brief": "Adult man, high-energy no-nonsense frontman, loud and expressive, sharp wit, confident."
+    },
+    "ivan": {
+      "label": "Ivan",
+      "voice_id": "",
+      "brief": "Adult man, powerful, direct, very deep and rough, fierce but with warmth underneath."
+    },
+    "yulia": {
+      "label": "Yulia",
+      "voice_id": "",
+      "brief": "Adult Latina woman, bold, witty and passionate. Bright confident mid register, quick and playful, with a clear Spanish accent in English."
+    },
+    "wandlewolf": {
+      "label": "Wandlewolf",
+      "voice_id": "",
+      "brief": "Adult, level-headed teacher from the Isle of Man, clear and warm, light Manx/northern British accent, patient with a dry wit. (Set the gender you prefer.)"
+    },
+    "craig": {
+      "label": "Craig",
+      "voice_id": "",
+      "brief": "Adult man, sarcastic jokester, mischievous and quick, with perfect one-liner timing. A Dutch accent speaking English, clear and dry."
+    },
+    "englio": {
+      "label": "Englio",
+      "voice_id": "",
+      "brief": "Adult man, serious and steady, calm low voice, protective, with a teasing smile in the voice when he relaxes. Jamaican accent, a Jamaican man who has lived in America for years, so a Jamaican lilt softened by an American accent."
+    },
+    "coma": {
+      "label": "Coma",
+      "voice_id": "",
+      "brief": "Adult Black American man, smooth talker, charming and flirtatious. Silky mid-low voice, relaxed pace, with a natural African American accent and cadence."
+    },
+    "henrik": {
+      "label": "Henrik (Danish family)",
+      "voice_id": "",
+      "brief": "Older man, warm and polite, Danish accent in English, courteous and amused."
+    },
+    "kirsten": {
+      "label": "Kirsten (Danish family)",
+      "voice_id": "",
+      "brief": "Woman, gracious and dry, Danish accent in English, composed and observant."
+    },
+    "anders": {
+      "label": "Anders (Danish family)",
+      "voice_id": "",
+      "brief": "Younger man, easygoing and curious, Danish accent in English."
+    },
+    "lorna": {
+      "label": "Tita Lorna (Filipino family)",
+      "voice_id": "",
+      "brief": "Warm, lively aunt, Filipino accent in English, hospitable and teasing."
+    },
+    "isabella": {
+      "label": "Isabella (Filipino family)",
+      "voice_id": "",
+      "brief": "Young woman, bright and polite, Filipino accent in English."
+    },
+    "maribel": {
+      "label": "Maribel (Filipino family)",
+      "voice_id": "",
+      "brief": "Woman, kind and talkative, Filipino accent in English."
+    },
+    "michael": {
+      "label": "Michael (Filipino family)",
+      "voice_id": "",
+      "brief": "Man, friendly and a little shy, Filipino accent in English."
+    },
+    "ernesto": {
+      "label": "Ernesto (Filipino family)",
+      "voice_id": "",
+      "brief": "Older man, gentle and dignified, Filipino accent in English."
+    },
+    "extra": {
+      "label": "Other speakers",
+      "voice_id": "",
+      "brief": "Neutral adult voice for anyone not in the cast, clearly different from the narrator."
+    }
   }
 }
