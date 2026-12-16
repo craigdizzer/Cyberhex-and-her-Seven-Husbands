@@ -39,7 +39,7 @@ details.pdfs{margin-top:10px}details.pdfs>summary{cursor:pointer;min-height:48px
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .cvl.isnew{position:relative;overflow:hidden;border-radius:8px;width:min(100%,230px);margin:0 auto}
 .cvl.isnew .cover{width:100%}
-.ribbon{position:absolute;top:34px;left:-58px;width:210px;transform:rotate(-45deg);text-align:center;padding:6px 0;background:linear-gradient(#ffe6b0,#c9953f);color:#241018;font:700 1.35rem/1 system-ui,sans-serif;letter-spacing:.3em;text-indent:.3em;box-shadow:0 3px 10px rgba(0,0,0,.6);border-top:1px solid #fff0cf;border-bottom:1px solid #8a6220}
+.ribbon{position:absolute;top:50%;left:50%;width:230%;transform:translate(-50%,-50%) rotate(56.3deg);text-align:center;padding:.28em 0;background:linear-gradient(rgba(255,230,176,.86),rgba(201,149,63,.86));color:#241018;font:800 2.3rem/1 system-ui,sans-serif;letter-spacing:.35em;text-indent:.35em;box-shadow:0 4px 14px rgba(0,0,0,.65);border-top:2px solid #fff0cf;border-bottom:2px solid #8a6220;pointer-events:none}
 .bk.soon{border-style:dashed}.bk.soon .cover{filter:saturate(.9)}
 .gr.two{grid-template-columns:1fr!important;justify-items:center}
 @media(min-width:700px){.gr.two{grid-template-columns:repeat(2,minmax(0,420px))!important;justify-content:center;align-items:start}}
