@@ -11,7 +11,7 @@ import sys,os,json,hashlib,subprocess,argparse,urllib.request,urllib.error,shuti
 ap=argparse.ArgumentParser();ap.add_argument('id');ap.add_argument('--dry-run',action='store_true');ap.add_argument('--mock',action='store_true');ap.add_argument('--scenes')
 a=ap.parse_args()
 root=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-V=json.load(open(os.path.join(root,'dev/audio/voices.json')));S=json.load(open(os.path.join(root,'dev/audio/script-%s.json'%a.id)))
+V=json.load(open(os.path.join(root,'dev/audio/voices.json'),encoding='utf-8'));S=json.load(open(os.path.join(root,'dev/audio/script-%s.json'%a.id),encoding='utf-8'))
 cache=os.path.join(root,'tools/audio/cache');os.makedirs(cache,exist_ok=True)
 out=os.path.join(root,'dev/audio',a.id);
 key=os.environ.get('ELEVENLABS_API_KEY','')
@@ -65,7 +65,7 @@ for sc in scenes:
             if gi<len(u['seg'])-1: parts.append(silence(.08));t+=.08
         marks.append([round(start,3),round(t,3)]);lens.append(len(u['t']))
         parts.append(silence(.3));t+=.3
-    lst=os.path.join(cache,'list.txt');open(lst,'w').write(''.join("file '%s'\n"%p.replace("'","'\\''") for p in parts))
+    lst=os.path.join(cache,'list.txt');open(lst,'w',encoding='utf-8').write(''.join("file '%s'\n"%p.replace("'","'\\''") for p in parts))
     dst=os.path.join(out,'s%d.mp3'%sc['s'])
     subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',lst,'-ac','1','-ar','44100','-b:a','56k',dst],check=True)
     # use the real length of the joined file to keep marks honest
@@ -73,5 +73,5 @@ for sc in scenes:
     marks=[[round(x*scale,3),round(y*scale,3)] for x,y in marks]
     idx['scenes'].append({'s':sc['s'],'file':'s%d.mp3'%sc['s'],'u':marks,'L':lens})
     print('scene %d: %d lines, %.0fs'%(sc['s'],len(marks),real))
-json.dump(idx,open(os.path.join(out,'index.json'),'w'))
+json.dump(idx,open(os.path.join(out,'index.json'),'w',encoding='utf-8'))
 print('done ->',out)

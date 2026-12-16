@@ -126,7 +126,7 @@ def main(files):
         p=P();p.feed(open(f,encoding='utf-8').read())
         sc,rep=tag(p.scenes);pid=os.path.basename(f)[:-5]
         out={'id':pid,'scenes':[{'s':i,'units':u} for i,u in enumerate(sc)]}
-        json.dump(out,open('dev/audio/script-%s.json'%pid,'w'),ensure_ascii=False,indent=0)
+        json.dump(out,open('dev/audio/script-%s.json'%pid,'w',encoding='utf-8'),ensure_ascii=False,indent=0)
         n=sum(len(u) for u in sc);ch=sum(len(g['t']) for u in sc for x in u for g in x['seg'])
         sp={};
         for u in sc:
