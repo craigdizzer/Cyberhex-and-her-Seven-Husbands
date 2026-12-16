@@ -17,4 +17,5 @@ window.CX_MANIFEST=[{id:'draft12',t:'Book 12 (draft)',grp:'books',ready:true,len
 {id:'sp-halloween',t:'Halloween (draft)',grp:'specials',ready:true,len:1},
 {id:'sp-undas',t:'Undas (draft)',grp:'specials',ready:true,len:1},
 {id:'sp-sinterklaas',t:'Sinterklaas (draft)',grp:'specials',ready:true,len:1},
+{id:'sp-enchanted-winter',t:'Enchanted Winter (draft)',grp:'specials',ready:true,len:1},
 {id:'sp-christmas',t:'Christmas 2027 (draft)',grp:'specials',ready:true,len:1}];
