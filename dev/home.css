@@ -1,4 +1,11 @@
 
+.rql{list-style:none;padding:0;margin:0 auto;max-width:760px}
+.rq{display:grid;grid-template-columns:2.2rem 56px 1fr;gap:12px;align-items:center;border:1px solid #3a2230;border-radius:12px;background:#120a12;padding:10px 12px;margin:8px 0}
+.rq .no{font:700 1.2rem system-ui,sans-serif;color:#ffd9a0;text-align:center}
+.rq .th img{display:block;border-radius:4px;width:56px;height:84px}
+.rq .rt{font-size:1.1rem;color:#ffc2cc;text-decoration:none;line-height:1.2;display:inline-block;min-height:44px;padding:8px 0 0}
+.rq .bn{margin:0}.rq .meta{margin:.2em 0 0}
+
 .wrap{max-width:1100px}.hero2 .sub,.hero2 h1{text-align:inherit}.devbar{text-align:center;background:#2a1220;border:1px solid #5a2a38;color:#ffb3c4;padding:.55em 1em;border-radius:8px;margin:0 0 1em;font-size:.9em}
 .hero2{display:grid;gap:18px;justify-items:center;text-align:center;padding:10px 0 20px}
 .hero2 .master{width:min(100%,230px);height:auto;border-radius:10px;box-shadow:0 8px 40px rgba(0,0,0,.6)}
