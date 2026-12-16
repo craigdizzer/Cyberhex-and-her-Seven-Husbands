@@ -1,0 +1,80 @@
+/* Dev only: read-aloud for the draft pages, using the browser's built-in voices.
+   Loads before the reader so it can capture each section's text first. Nothing is sent anywhere. */
+(function(){
+'use strict';
+var D=document,W=window,S=W.speechSynthesis;
+if(!S||!W.SpeechSynthesisUtterance)return;
+var secs=[].slice.call(D.querySelectorAll('main article.scene')).map(function(a,i){
+  var c=a.cloneNode(true);[].slice.call(c.querySelectorAll('figure,script,style')).forEach(function(n){n.remove()});
+  return{n:a.getAttribute('data-section')||String(i+1),t:(c.textContent||'').replace(/\s+/g,' ').trim()};
+}).filter(function(s){return s.t});
+if(!secs.length)return;
+var title=(D.querySelector('main h1')||{}).textContent||'';
+
+var st={rate:1,voice:'',sec:0},mem={};
+try{var r=JSON.parse(localStorage.getItem('cx-listen')||'null');if(r){st.rate=+r.rate||1;st.voice=r.voice||''}}catch(e){}
+function save(){try{localStorage.setItem('cx-listen',JSON.stringify({rate:st.rate,voice:st.voice}))}catch(e){}}
+
+var playing=false,paused=false,queue=[],qi=0,token=0;
+function chunks(t){var out=[],parts=t.match(/[^.!?…]+[.!?…]+["”’')\]]*\s*|[^.!?…]+$/g)||[t],cur='';
+  parts.forEach(function(p){if((cur+p).length>220&&cur){out.push(cur);cur=p}else cur+=p});if(cur)out.push(cur);return out}
+function voices(){return S.getVoices().filter(function(v){return /^en/i.test(v.lang)})}
+function pick(){var vs=voices();for(var i=0;i<vs.length;i++)if(vs[i].voiceURI===st.voice)return vs[i];
+  return vs.filter(function(v){return /en-GB/i.test(v.lang)})[0]||vs[0]||null}
+
+function speakNext(tk){
+  if(tk!==token)return;
+  if(qi>=queue.length){ // next section
+    if(st.sec+1<secs.length){st.sec++;sel.value=st.sec;load();speakNext(tk);return}
+    stop();info.textContent='Finished';return}
+  var u=new SpeechSynthesisUtterance(queue[qi++]);var v=pick();if(v){u.voice=v;u.lang=v.lang}else u.lang='en-GB';
+  u.rate=st.rate;u.onend=function(){speakNext(tk)};u.onerror=function(e){if(e.error==='canceled'||e.error==='interrupted')return;speakNext(tk)};
+  S.speak(u);
+}
+function load(){queue=chunks(secs[st.sec].t);qi=0;info.textContent='Section '+secs[st.sec].n+' of '+secs.length}
+function play(){token++;S.cancel();playing=true;paused=false;load();ui();speakNext(token)}
+function stop(){token++;S.cancel();playing=false;paused=false;ui()}
+function pause(){if(!playing)return;if(paused){S.resume();paused=false}else{S.pause();paused=true}ui()}
+function jump(d){if(!playing)return;var n=st.sec+d;if(n<0||n>=secs.length)return;st.sec=n;sel.value=n;play()}
+
+/* ---------- interface ---------- */
+var css=D.createElement('style');css.textContent=
+'#lsn{position:fixed;right:12px;top:calc(60px + env(safe-area-inset-top,0px));z-index:60;display:flex;flex-direction:column;align-items:flex-end;font:14px/1.3 system-ui,sans-serif;color:#f1dfe6}'+
+'#lsn button,#lsn select{font:inherit;color:inherit;background:#1a1019;border:1px solid #5a2a38;border-radius:8px;padding:.45em .7em;min-height:38px}'+
+'#lsn button:hover,#lsn button:focus-visible{border-color:#ff5c7a;outline:none}'+
+'#lsn .tog{border-radius:999px;background:#2a1220;box-shadow:0 2px 10px #0008}'+
+'#lsn .pn{display:none;margin-top:8px;padding:10px;background:#0c080ef2;border:1px solid #5a2a38;border-radius:12px;width:min(300px,calc(100vw - 24px));box-shadow:0 4px 18px #000a}'+
+'#lsn.open .pn{display:block}#lsn .row{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:6px 0}'+
+'#lsn label{display:flex;flex-direction:column;gap:2px;font-size:12px;opacity:.85;flex:1;min-width:110px}#lsn .inf{font-size:12px;opacity:.8}'+
+'@media print{#lsn{display:none}}';
+D.head.appendChild(css);
+var root=D.createElement('div');root.id='lsn';
+root.innerHTML='<button type="button" class="tog" aria-expanded="false">🎧 Listen</button>'+
+'<div class="pn" role="group" aria-label="Read aloud">'+
+'<div class="row"><button type="button" data-a="play" aria-label="Play">▶ Play</button><button type="button" data-a="pause" aria-label="Pause">⏸</button><button type="button" data-a="stop" aria-label="Stop">⏹</button>'+
+'<button type="button" data-a="prev" aria-label="Previous section">⏮</button><button type="button" data-a="next" aria-label="Next section">⏭</button></div>'+
+'<div class="row"><label>Start at<select id="lsn-s"></select></label><label>Speed<select id="lsn-r"></select></label></div>'+
+'<div class="row"><label>Voice<select id="lsn-v"></select></label></div>'+
+'<div class="inf" id="lsn-i" aria-live="polite">Uses your device voices</div></div>';
+var sel,info,vsel,rsel,tog;
+function ui(){var b=root.querySelector('[data-a=play]');b.textContent=playing?'↻ Restart':'▶ Play';
+  root.querySelector('[data-a=pause]').textContent=paused?'▶':'⏸';tog.textContent=(playing&&!paused?'🔊 ':'🎧 ')+'Listen'}
+function fillVoices(){var vs=voices();vsel.innerHTML='';vs.forEach(function(v){var o=D.createElement('option');o.value=v.voiceURI;o.textContent=v.name+' ('+v.lang+')';vsel.appendChild(o)});
+  var c=pick();if(c)vsel.value=c.voiceURI;if(!vs.length)info.textContent='No English voices found on this device'}
+function build(){
+  D.body.appendChild(root);sel=root.querySelector('#lsn-s');info=root.querySelector('#lsn-i');vsel=root.querySelector('#lsn-v');rsel=root.querySelector('#lsn-r');tog=root.querySelector('.tog');
+  secs.forEach(function(s,i){var o=D.createElement('option');o.value=i;o.textContent='Section '+s.n;sel.appendChild(o)});
+  [0.8,0.9,1,1.1,1.25,1.5,1.75].forEach(function(r){var o=D.createElement('option');o.value=r;o.textContent=r+'×';rsel.appendChild(o)});rsel.value=st.rate;
+  fillVoices();if(S.onvoiceschanged!==undefined)S.onvoiceschanged=fillVoices;
+  sel.onchange=function(){st.sec=+sel.value;if(playing)play()};
+  rsel.onchange=function(){st.rate=+rsel.value;save();if(playing)play()};
+  vsel.onchange=function(){st.voice=vsel.value;save();if(playing)play()};
+  tog.onclick=function(){var o=root.classList.toggle('open');tog.setAttribute('aria-expanded',o)};
+  root.addEventListener('click',function(e){var a=e.target.getAttribute&&e.target.getAttribute('data-a');
+    if(a==='play')play();else if(a==='pause')pause();else if(a==='stop')stop();else if(a==='prev')jump(-1);else if(a==='next')jump(1)});
+  D.addEventListener('keydown',function(e){if(e.key==='Escape'&&playing)stop()});
+  W.addEventListener('pagehide',function(){S.cancel()});
+  ui();
+}
+if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',build);else build();
+})();
