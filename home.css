@@ -35,3 +35,12 @@ details.arc>summary span{font-size:1.25rem;color:#ffd9a0}details.arc>summary sma
 .hero2 .master{border:2px solid #6d5c78}
 
 details.pdfs{margin-top:10px}details.pdfs>summary{cursor:pointer;min-height:48px;display:flex;align-items:center;justify-content:center;gap:.6em;list-style:none;color:#ffd9a0;border:1px solid #b8893c;border-radius:3px;max-width:320px;margin:0 auto}details.pdfs>summary::-webkit-details-marker{display:none}details.pdfs>summary::before{content:'\25B8'}details.pdfs[open]>summary::before{content:'\25BE'}
+
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.cvl.isnew{position:relative;overflow:hidden;border-radius:8px;width:min(100%,230px);margin:0 auto}
+.cvl.isnew .cover{width:100%}
+.ribbon{position:absolute;top:34px;left:-58px;width:210px;transform:rotate(-45deg);text-align:center;padding:6px 0;background:linear-gradient(#ffe6b0,#c9953f);color:#241018;font:700 1.35rem/1 system-ui,sans-serif;letter-spacing:.3em;text-indent:.3em;box-shadow:0 3px 10px rgba(0,0,0,.6);border-top:1px solid #fff0cf;border-bottom:1px solid #8a6220}
+.bk.soon{border-style:dashed}.bk.soon .cover{filter:saturate(.9)}
+.gr.two{grid-template-columns:1fr!important;justify-items:center}
+@media(min-width:700px){.gr.two{grid-template-columns:repeat(2,minmax(0,420px))!important;justify-content:center;align-items:start}}
+.bk.soon .cvl{display:flex;justify-content:center}
