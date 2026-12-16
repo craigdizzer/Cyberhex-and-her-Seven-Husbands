@@ -33,3 +33,5 @@ details.arc>summary span{font-size:1.25rem;color:#ffd9a0}details.arc>summary sma
 .gr.one{grid-template-columns:minmax(0,420px)!important;justify-content:center;margin-top:14px}
 .hero2 .tag{margin:.4em 0 1em}
 .hero2 .master{border:2px solid #6d5c78}
+
+details.pdfs{margin-top:10px}details.pdfs>summary{cursor:pointer;min-height:48px;display:flex;align-items:center;justify-content:center;gap:.6em;list-style:none;color:#ffd9a0;border:1px solid #b8893c;border-radius:3px;max-width:320px;margin:0 auto}details.pdfs>summary::-webkit-details-marker{display:none}details.pdfs>summary::before{content:'\25B8'}details.pdfs[open]>summary::before{content:'\25BE'}
