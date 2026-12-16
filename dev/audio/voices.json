@@ -25,102 +25,102 @@
     },
     "ricky": {
       "label": "Ricky",
-      "voice_id": "",
+      "voice_id": "1bWfDq9Lo8xWSx1wbqIa",
       "brief": "Soft, breathy mid-low voice; gothic romantic, earnest."
     },
     "ryan": {
       "label": "Ryan",
-      "voice_id": "",
+      "voice_id": "Nh7ADSOA0coH8YFE3eRD",
       "brief": "Clear, grounded, deadpan baritone; dry and analytical."
     },
     "vinny": {
       "label": "Vinny",
-      "voice_id": "",
+      "voice_id": "l1lH7Ha7ohKCmepoWDA8",
       "brief": "Bright, youthful tenor with a drummer's rhythm; quick, observant."
     },
     "justin": {
       "label": "Justin",
-      "voice_id": "",
+      "voice_id": "YJWKTBcNbiORxSMNP8uD",
       "brief": "Smooth, expressive mid-register with a light husky edge; sarcastic and theatrical."
     },
     "corey": {
       "label": "Corey",
-      "voice_id": "",
+      "voice_id": "ZnzhWDB2TYgNuB1oMlWO",
       "brief": "Powerful gravelly American baritone, Midwestern accent; high-energy, no-nonsense."
     },
     "ivan": {
       "label": "Ivan",
-      "voice_id": "",
+      "voice_id": "XxA7K32C2yWnBAEQEEO3",
       "brief": "Extremely deep, rough bass-baritone; direct, fierce with warmth underneath."
     },
     "yulia": {
       "label": "Yulia",
-      "voice_id": "",
+      "voice_id": "s42iPozNiUxlx5wq577W",
       "brief": "Latina mezzo with a subtle accent; bold, witty, passionate."
     },
     "wandlewolf": {
       "label": "Wandlewolf",
-      "voice_id": "",
+      "voice_id": "KOO07Yq2hP3xADnyodFb",
       "brief": "Female, Manx English accent; composed, teacher-like, clear and warm."
     },
     "craig": {
       "label": "Craig",
-      "voice_id": "",
+      "voice_id": "jgBUOCghuGO7RhHZIZmm",
       "brief": "Warm, slightly raspy medium-low baritone with a southern Dutch accent; deadpan, sarcastic."
     },
     "englio": {
       "label": "Englio",
-      "voice_id": "",
+      "voice_id": "Kr1OEjx5qxdWry4Y8AZI",
       "brief": "Deep, smooth baritone with natural Jamaican English; calm, protective."
     },
     "coma": {
       "label": "Coma",
-      "voice_id": "",
+      "voice_id": "fuZNyxV4fRkxaXSRlLcG",
       "brief": "Black American baritone, smooth and rhythmic; charming, flirtatious."
     },
     "henrik": {
       "label": "Henrik (Danish family)",
-      "voice_id": "",
+      "voice_id": "o64LmV8rzSzBCtmwK2Ek",
       "brief": "Danish uncle, weathered baritone, warm and polite, Danish accent in English."
     },
     "kirsten": {
       "label": "Kirsten (Danish family)",
-      "voice_id": "",
+      "voice_id": "xZlyIZXB66NDp7iGcitM",
       "brief": "Danish aunt, alto, gracious and dry, Danish accent in English."
     },
     "anders": {
       "label": "Anders (Danish family)",
-      "voice_id": "",
+      "voice_id": "3ornSukum38odnApPP8Y",
       "brief": "Young Danish man, easygoing and curious, Danish accent in English."
     },
     "lorna": {
       "label": "Tita Lorna (Filipino family)",
-      "voice_id": "",
+      "voice_id": "UBykTJ4ZzKezGHv6irHE",
       "brief": "Filipino aunt, warm and lively, Filipino accent in English."
     },
     "isabella": {
       "label": "Isabella (Filipino family)",
-      "voice_id": "",
+      "voice_id": "rEQ5xVkUVDkee9U2KlBH",
       "brief": "Young Filipina, bright and polite, Filipino accent in English."
     },
     "maribel": {
       "label": "Maribel (Filipino family)",
-      "voice_id": "",
+      "voice_id": "Lz6ajVXJgZKhIN4UeUai",
       "brief": "Cyberhex's mother: Filipina living in Denmark; kind and talkative, Filipino accent in English with a slight Danish softening."
     },
     "michael": {
       "label": "Michael (Filipino family)",
-      "voice_id": "",
+      "voice_id": "uKspl1ImJCqeoXIloc4x",
       "brief": "Cyberhex's father: Danish; Danish accent in English, deep, rough and deadpan."
     },
     "ernesto": {
       "label": "Ernesto (Filipino family)",
-      "voice_id": "",
+      "voice_id": "ihKD0rP1TyQaMk6z8sOq",
       "brief": "Filipino uncle, gentle and dignified, Filipino accent in English."
     },
     "extra": {
       "label": "Other speakers",
-      "voice_id": "",
+      "voice_id": "gsdes3xvsSGIixPzFok1",
       "brief": "Neutral adult voice for anyone not in the cast, clearly different from the narrator."
     }
   }
