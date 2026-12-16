@@ -11,112 +11,112 @@
     "narrator": {
       "label": "Narrator",
       "voice_id": "",
-      "brief": "Deep, mysterious storyteller with a rich low baritone and a calm British accent. Slow, velvety gothic delivery with a hint of menace, and perfect deadpan comic timing: pauses before the punchline, a dry knowing lift on funny words, like a dark fairy-tale narrator who finds everything slightly absurd."
+      "brief": "Distinguished mature British baritone, received pronunciation, dry humour and gravitas; deep, mysterious, perfect comic timing."
     },
     "cyberhex": {
       "label": "Cyberhex",
       "voice_id": "",
-      "brief": "Adult woman, confident, seductive, commanding and witty. Low smoky alto with a slight playful edge. A light Danish and Filipino blend accent in English, mostly Danish melody with Filipino warmth in the vowels."
+      "brief": "Silky, seductive feminine mezzo with a subtle Danish and Filipino influence; confident, witty, commanding."
     },
     "chris": {
       "label": "Chris",
       "voice_id": "",
-      "brief": "Adult man, commanding frontman, intense and charismatic, deep and slightly gravelly, protective tone."
+      "brief": "Deep velvety American baritone, smoky, Northeastern accent; charismatic frontman."
     },
     "ricky": {
       "label": "Ricky",
       "voice_id": "",
-      "brief": "Adult man, soft-spoken gothic romantic, artistic and earnest, mid-low, breathy and sincere."
+      "brief": "Soft, breathy mid-low voice; gothic romantic, earnest."
     },
     "ryan": {
       "label": "Ryan",
       "voice_id": "",
-      "brief": "Adult man, calm, dry and analytical, measured pace, understated humour, mid register."
+      "brief": "Clear, grounded, deadpan baritone; dry and analytical."
     },
     "vinny": {
       "label": "Vinny",
       "voice_id": "",
-      "brief": "Adult man, grounded and observant, deadpan dark humour, low steady voice, slightly raspy."
+      "brief": "Bright, youthful tenor with a drummer's rhythm; quick, observant."
     },
     "justin": {
       "label": "Justin",
       "voice_id": "",
-      "brief": "Adult man, sarcastic and expressive, higher-mid register, theatrical and quick."
+      "brief": "Smooth, expressive mid-register with a light husky edge; sarcastic and theatrical."
     },
     "corey": {
       "label": "Corey",
       "voice_id": "",
-      "brief": "Adult man, high-energy no-nonsense frontman, loud and expressive, sharp wit, confident."
+      "brief": "Powerful gravelly American baritone, Midwestern accent; high-energy, no-nonsense."
     },
     "ivan": {
       "label": "Ivan",
       "voice_id": "",
-      "brief": "Adult man, powerful, direct, very deep and rough, fierce but with warmth underneath."
+      "brief": "Extremely deep, rough bass-baritone; direct, fierce with warmth underneath."
     },
     "yulia": {
       "label": "Yulia",
       "voice_id": "",
-      "brief": "Adult Latina woman, bold, witty and passionate. Bright confident mid register, quick and playful, with a clear Spanish accent in English."
+      "brief": "Latina mezzo with a subtle accent; bold, witty, passionate."
     },
     "wandlewolf": {
       "label": "Wandlewolf",
       "voice_id": "",
-      "brief": "Adult, level-headed teacher from the Isle of Man, clear and warm, light Manx/northern British accent, patient with a dry wit. (Set the gender you prefer.)"
+      "brief": "Female, Manx English accent; composed, teacher-like, clear and warm."
     },
     "craig": {
       "label": "Craig",
       "voice_id": "",
-      "brief": "Adult man, sarcastic jokester, mischievous and quick, with perfect one-liner timing. A Dutch accent speaking English, clear and dry."
+      "brief": "Warm, slightly raspy medium-low baritone with a southern Dutch accent; deadpan, sarcastic."
     },
     "englio": {
       "label": "Englio",
       "voice_id": "",
-      "brief": "Adult man, serious and steady, calm low voice, protective, with a teasing smile in the voice when he relaxes. Jamaican accent, a Jamaican man who has lived in America for years, so a Jamaican lilt softened by an American accent."
+      "brief": "Deep, smooth baritone with natural Jamaican English; calm, protective."
     },
     "coma": {
       "label": "Coma",
       "voice_id": "",
-      "brief": "Adult Black American man, smooth talker, charming and flirtatious. Silky mid-low voice, relaxed pace, with a natural African American accent and cadence."
+      "brief": "Black American baritone, smooth and rhythmic; charming, flirtatious."
     },
     "henrik": {
       "label": "Henrik (Danish family)",
       "voice_id": "",
-      "brief": "Older man, warm and polite, Danish accent in English, courteous and amused."
+      "brief": "Danish uncle, weathered baritone, warm and polite, Danish accent in English."
     },
     "kirsten": {
       "label": "Kirsten (Danish family)",
       "voice_id": "",
-      "brief": "Woman, gracious and dry, Danish accent in English, composed and observant."
+      "brief": "Danish aunt, alto, gracious and dry, Danish accent in English."
     },
     "anders": {
       "label": "Anders (Danish family)",
       "voice_id": "",
-      "brief": "Younger man, easygoing and curious, Danish accent in English."
+      "brief": "Young Danish man, easygoing and curious, Danish accent in English."
     },
     "lorna": {
       "label": "Tita Lorna (Filipino family)",
       "voice_id": "",
-      "brief": "Warm, lively aunt, Filipino accent in English, hospitable and teasing."
+      "brief": "Filipino aunt, warm and lively, Filipino accent in English."
     },
     "isabella": {
       "label": "Isabella (Filipino family)",
       "voice_id": "",
-      "brief": "Young woman, bright and polite, Filipino accent in English."
+      "brief": "Young Filipina, bright and polite, Filipino accent in English."
     },
     "maribel": {
       "label": "Maribel (Filipino family)",
       "voice_id": "",
-      "brief": "Woman, kind and talkative, Filipino accent in English."
+      "brief": "Cyberhex's mother: Filipina living in Denmark; kind and talkative, Filipino accent in English with a slight Danish softening."
     },
     "michael": {
       "label": "Michael (Filipino family)",
       "voice_id": "",
-      "brief": "Man, friendly and a little shy, Filipino accent in English."
+      "brief": "Cyberhex's father: Danish; Danish accent in English, deep, rough and deadpan."
     },
     "ernesto": {
       "label": "Ernesto (Filipino family)",
       "voice_id": "",
-      "brief": "Older man, gentle and dignified, Filipino accent in English."
+      "brief": "Filipino uncle, gentle and dignified, Filipino accent in English."
     },
     "extra": {
       "label": "Other speakers",
