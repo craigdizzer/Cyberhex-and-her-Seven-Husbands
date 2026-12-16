@@ -1,0 +1,1242 @@
+{
+"id": "sp-sinterklaas",
+"scenes": [
+{
+"s": 0,
+"units": [
+{
+"t": "On a cold December afternoon, Craig arrived at Whispering Pine Manor with a bag of sweets and a mysterious parcel.",
+"seg": [
+{
+"sp": "narrator",
+"t": "On a cold December afternoon, Craig arrived at Whispering Pine Manor with a bag of sweets and a mysterious parcel."
+}
+]
+},
+{
+"t": "Cyberhex examined the parcel.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex examined the parcel."
+}
+]
+},
+{
+"t": "“Another business proposal?”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Another business proposal?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig shook his head.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig shook his head."
+}
+]
+},
+{
+"t": "“Sinterklaas.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Sinterklaas."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Chris looked at the enormous bag.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris looked at the enormous bag."
+}
+]
+},
+{
+"t": "“Does this involve food?”",
+"seg": [
+{
+"sp": "chris",
+"t": "Does this involve food?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Corey appeared in the doorway.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey appeared in the doorway."
+}
+]
+},
+{
+"t": "“I'm listening.”",
+"seg": [
+{
+"sp": "corey",
+"t": "I'm listening."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 1,
+"units": [
+{
+"t": "Craig explained the Dutch tradition of exchanging gifts, humorous poems and surprises.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig explained the Dutch tradition of exchanging gifts, humorous poems and surprises."
+}
+]
+},
+{
+"t": "Ryan suggested a simple gift exchange with an agreed budget.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan suggested a simple gift exchange with an agreed budget."
+}
+]
+},
+{
+"t": "Ivan asked whether the surprises could involve ceremonial armour.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan asked whether the surprises could involve ceremonial armour."
+}
+]
+},
+{
+"t": "Cyberhex shook her head.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex shook her head."
+}
+]
+},
+{
+"t": "“Paper and cardboard.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Paper and cardboard."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ivan looked disappointed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan looked disappointed."
+}
+]
+},
+{
+"t": "“Restricted materials.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "Restricted materials."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 2,
+"units": [
+{
+"t": "Yulia and Wandlewolf arrived carrying wrapping paper and small gifts.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia and Wandlewolf arrived carrying wrapping paper and small gifts."
+}
+]
+},
+{
+"t": "Yulia wore a fitted wine-red sweater and black trousers, while Wandlewolf had chosen jeans and a warm cream cardigan.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia wore a fitted wine-red sweater and black trousers, while Wandlewolf had chosen jeans and a warm cream cardigan."
+}
+]
+},
+{
+"t": "Englio and Coma followed with refreshments.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio and Coma followed with refreshments."
+}
+]
+},
+{
+"t": "Craig pointed at his parcel.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig pointed at his parcel."
+}
+]
+},
+{
+"t": "“Mine is going to be legendary.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Mine is going to be legendary."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Englio took off his coat.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio took off his coat."
+}
+]
+},
+{
+"t": "“That is rarely a reassuring announcement.”",
+"seg": [
+{
+"sp": "englio",
+"t": "That is rarely a reassuring announcement."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 3,
+"units": [
+{
+"t": "Justin had transformed one end of the dining table into a purple wrapping station.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin had transformed one end of the dining table into a purple wrapping station."
+}
+]
+},
+{
+"t": "Ricky worked beside him, decorating his gift with a careful silver pattern.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky worked beside him, decorating his gift with a careful silver pattern."
+}
+]
+},
+{
+"t": "Vinny discovered that rolls of wrapping paper could be used as percussion.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny discovered that rolls of wrapping paper could be used as percussion."
+}
+]
+},
+{
+"t": "Ryan removed two rolls from his reach.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan removed two rolls from his reach."
+}
+]
+},
+{
+"t": "“We need those intact.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "We need those intact."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 4,
+"units": [
+{
+"t": "Corey sampled a handful of kruidnoten from the bowl Craig had brought.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey sampled a handful of kruidnoten from the bowl Craig had brought."
+}
+]
+},
+{
+"t": "“What are these?”",
+"seg": [
+{
+"sp": "corey",
+"t": "What are these?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig explained that the little spiced biscuits were commonly called pepernoten, although traditional pepernoten were a different treat.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig explained that the little spiced biscuits were commonly called pepernoten, although traditional pepernoten were a different treat."
+}
+]
+},
+{
+"t": "Corey tried one of those too.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey tried one of those too."
+}
+]
+},
+{
+"t": "“Both excellent.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Both excellent."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Cyberhex moved the bowls to the centre of the table.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex moved the bowls to the centre of the table."
+}
+]
+}
+]
+},
+{
+"s": 5,
+"units": [
+{
+"t": "Everyone had prepared one gift for an assigned recipient.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Everyone had prepared one gift for an assigned recipient."
+}
+]
+},
+{
+"t": "The husbands had also written personal poems for Cyberhex.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The husbands had also written personal poems for Cyberhex."
+}
+]
+},
+{
+"t": "Ryan checked the labels while Ivan proudly displayed a cardboard package shaped like a tiny fortress.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan checked the labels while Ivan proudly displayed a cardboard package shaped like a tiny fortress."
+}
+]
+},
+{
+"t": "“Structural integrity.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "Structural integrity."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Wandlewolf gently pressed the roof.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf gently pressed the roof."
+}
+]
+},
+{
+"t": "It collapsed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "It collapsed."
+}
+]
+},
+{
+"t": "Ivan stared at it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan stared at it."
+}
+]
+},
+{
+"t": "“Temporary structural integrity.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "Temporary structural integrity."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 6,
+"units": [
+{
+"t": "Coma supplied a quiet rhythm as the presents were distributed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma supplied a quiet rhythm as the presents were distributed."
+}
+]
+},
+{
+"t": "Craig received a suspiciously ordinary cardboard box from Englio.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig received a suspiciously ordinary cardboard box from Englio."
+}
+]
+},
+{
+"t": "Inside was a properly fitting lid for a spare food container.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Inside was a properly fitting lid for a spare food container."
+}
+]
+},
+{
+"t": "Craig lifted it triumphantly.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig lifted it triumphantly."
+}
+]
+},
+{
+"t": "“Finally, respect.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Finally, respect."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Englio nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio nodded."
+}
+]
+},
+{
+"t": "“Read the poem.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Read the poem."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 7,
+"units": [
+{
+"t": "The poem was short: “You seek the snacks with great ambition; / A fitting lid completes your mission.”",
+"seg": [
+{
+"sp": "narrator",
+"t": "The poem was short:"
+},
+{
+"sp": "extra",
+"t": "You seek the snacks with great ambition; / A fitting lid completes your mission."
+}
+],
+"conf": "unk"
+},
+{
+"t": "Craig placed a hand over his heart.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig placed a hand over his heart."
+}
+]
+},
+{
+"t": "“Beautiful.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Beautiful."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Yulia pointed towards the empty container.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia pointed towards the empty container."
+}
+]
+},
+{
+"t": "“It doesn't automatically come with food.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "It doesn't automatically come with food."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig's smile faded slightly.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig's smile faded slightly."
+}
+]
+}
+]
+},
+{
+"s": 8,
+"units": [
+{
+"t": "Wandlewolf received a small notebook from Ricky with a carefully drawn floral cover.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf received a small notebook from Ricky with a carefully drawn floral cover."
+}
+]
+},
+{
+"t": "Yulia received a lovely decorative ribbon from Justin.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia received a lovely decorative ribbon from Justin."
+}
+]
+},
+{
+"t": "Coma opened a useful cable organizer from Ryan.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma opened a useful cable organizer from Ryan."
+}
+]
+},
+{
+"t": "Englio received a collection of spices from Corey.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio received a collection of spices from Corey."
+}
+]
+},
+{
+"t": "Each gift prompted thanks, jokes and a little conversation about why it had been chosen.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Each gift prompted thanks, jokes and a little conversation about why it had been chosen."
+}
+]
+}
+]
+},
+{
+"s": 9,
+"units": [
+{
+"t": "Vinny unwrapped a cardboard drum from Craig.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny unwrapped a cardboard drum from Craig."
+}
+]
+},
+{
+"t": "Inside were sweets and a pair of drumsticks.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Inside were sweets and a pair of drumsticks."
+}
+]
+},
+{
+"t": "Craig's poem rhymed percussion with discussion, which he regarded as literary genius.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig's poem rhymed percussion with discussion, which he regarded as literary genius."
+}
+]
+},
+{
+"t": "Vinny tapped the cardboard gently.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny tapped the cardboard gently."
+}
+]
+},
+{
+"t": "“It actually sounds good.”",
+"seg": [
+{
+"sp": "vinny",
+"t": "It actually sounds good."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ryan stared at Craig.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan stared at Craig."
+}
+]
+},
+{
+"t": "“You made something practical.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "You made something practical."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig bowed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig bowed."
+}
+]
+}
+]
+},
+{
+"s": 10,
+"units": [
+{
+"t": "Ivan received a small pink flamingo ornament from Wandlewolf.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan received a small pink flamingo ornament from Wandlewolf."
+}
+]
+},
+{
+"t": "Justin received a purple accessory from Yulia.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin received a purple accessory from Yulia."
+}
+]
+},
+{
+"t": "Ricky received a gardening journal from Chris.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky received a gardening journal from Chris."
+}
+]
+},
+{
+"t": "Ryan received a pen from Coma, Corey received a recipe notebook from Ivan, and Chris received a coffee mug from Vinny.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan received a pen from Coma, Corey received a recipe notebook from Ivan, and Chris received a coffee mug from Vinny."
+}
+]
+},
+{
+"t": "Cyberhex smiled as everyone opened the remaining little packages.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex smiled as everyone opened the remaining little packages."
+}
+]
+}
+]
+},
+{
+"s": 11,
+"units": [
+{
+"t": "Then the seven husbands gathered around Cyberhex.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Then the seven husbands gathered around Cyberhex."
+}
+]
+},
+{
+"t": "Chris offered his poem first, celebrating her affection and their shared coffee rituals.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris offered his poem first, celebrating her affection and their shared coffee rituals."
+}
+]
+},
+{
+"t": "She read it aloud, smiling at the final line about a queen who could turn any morning into an adventure.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She read it aloud, smiling at the final line about a queen who could turn any morning into an adventure."
+}
+]
+},
+{
+"t": "She kissed him gently.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She kissed him gently."
+}
+]
+},
+{
+"t": "“Beautiful.”",
+"seg": [
+{
+"sp": "chris",
+"t": "Beautiful."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 12,
+"units": [
+{
+"t": "Ricky's poem was quieter, describing the comfort of sitting together among flowers and shadows.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky's poem was quieter, describing the comfort of sitting together among flowers and shadows."
+}
+]
+},
+{
+"t": "Cyberhex held his hand and thanked him for remembering the peaceful moments.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex held his hand and thanked him for remembering the peaceful moments."
+}
+]
+},
+{
+"t": "Ryan's poem praised the way she made even his carefully planned days unpredictable.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan's poem praised the way she made even his carefully planned days unpredictable."
+}
+]
+},
+{
+"t": "“That's surprisingly romantic,” she said.",
+"seg": [
+{
+"sp": "ryan",
+"t": "That's surprisingly romantic,"
+},
+{
+"sp": "narrator",
+"t": "she said."
+}
+],
+"conf": "alt"
+},
+{
+"t": "He smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He smiled."
+}
+]
+},
+{
+"t": "“It took three drafts.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "It took three drafts."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 13,
+"units": [
+{
+"t": "Vinny's poem had a rhythm that practically demanded accompaniment.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny's poem had a rhythm that practically demanded accompaniment."
+}
+]
+},
+{
+"t": "Coma tapped along softly while Vinny read it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma tapped along softly while Vinny read it."
+}
+]
+},
+{
+"t": "Justin's poem rhymed crimson with an invented word that apparently meant emotionally purple.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin's poem rhymed crimson with an invented word that apparently meant emotionally purple."
+}
+]
+},
+{
+"t": "Cyberhex laughed and hugged both husbands.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex laughed and hugged both husbands."
+}
+]
+},
+{
+"t": "“Creative excellence.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Creative excellence."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 14,
+"units": [
+{
+"t": "Corey's poem compared her love to a banquet that never ran out.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey's poem compared her love to a banquet that never ran out."
+}
+]
+},
+{
+"t": "Ivan's described her as a queen worth defending, before admitting that she usually defended herself perfectly well.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan's described her as a queen worth defending, before admitting that she usually defended herself perfectly well."
+}
+]
+},
+{
+"t": "Cyberhex kissed each of them and carefully gathered all seven poems.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex kissed each of them and carefully gathered all seven poems."
+}
+]
+},
+{
+"t": "“These are going somewhere safe.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "These are going somewhere safe."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 15,
+"units": [
+{
+"t": "She then revealed eight small handwritten cards of her own: seven affectionate messages and a collective thank-you to their friends.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She then revealed eight small handwritten cards of her own: seven affectionate messages and a collective thank-you to their friends."
+}
+]
+},
+{
+"t": "The husbands read their individual notes quietly.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The husbands read their individual notes quietly."
+}
+]
+},
+{
+"t": "Yulia smiled at the scene, and Wandlewolf nudged Craig before he could interrupt it with a speech.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia smiled at the scene, and Wandlewolf nudged Craig before he could interrupt it with a speech."
+}
+]
+}
+]
+},
+{
+"s": 16,
+"units": [
+{
+"t": "The final surprise was Craig's legendary parcel.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The final surprise was Craig's legendary parcel."
+}
+]
+},
+{
+"t": "Cyberhex opened the cardboard wrapping to find a miniature refrigerator made from painted boxes.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex opened the cardboard wrapping to find a miniature refrigerator made from painted boxes."
+}
+]
+},
+{
+"t": "Inside were sweets and a poem about Corey's eternal investigations.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Inside were sweets and a poem about Corey's eternal investigations."
+}
+]
+},
+{
+"t": "Corey stared at it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey stared at it."
+}
+]
+},
+{
+"t": "“Does it have functioning shelves?”",
+"seg": [
+{
+"sp": "corey",
+"t": "Does it have functioning shelves?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "Craig nodded proudly.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig nodded proudly."
+}
+]
+},
+{
+"t": "“Two.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Two."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 17,
+"units": [
+{
+"t": "Everyone laughed as Corey opened the miniature door repeatedly.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Everyone laughed as Corey opened the miniature door repeatedly."
+}
+]
+},
+{
+"t": "Englio congratulated Craig on a genuinely successful surprise.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio congratulated Craig on a genuinely successful surprise."
+}
+]
+},
+{
+"t": "Craig looked delighted.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig looked delighted."
+}
+]
+},
+{
+"t": "“Should I start taking commissions?”",
+"seg": [
+{
+"sp": "corey",
+"t": "Should I start taking commissions?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Wandlewolf pointed towards the scraps of paper.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf pointed towards the scraps of paper."
+}
+]
+},
+{
+"t": "“Start by cleaning those up.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "Start by cleaning those up."
+}
+],
+"conf": "beat"
+},
+{
+"t": "He did.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He did."
+}
+]
+}
+]
+},
+{
+"s": 18,
+"units": [
+{
+"t": "They shared a warm supper before the allies departed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "They shared a warm supper before the allies departed."
+}
+]
+},
+{
+"t": "Cyberhex arranged the seven poems in a keepsake folder, and the husbands helped clear the room.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex arranged the seven poems in a keepsake folder, and the husbands helped clear the room."
+}
+]
+},
+{
+"t": "Ricky made sure no ribbons had found their way into Morticia's pot.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky made sure no ribbons had found their way into Morticia's pot."
+}
+]
+},
+{
+"t": "Ivan repaired the cardboard fortress with a little tape.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan repaired the cardboard fortress with a little tape."
+}
+]
+}
+]
+},
+{
+"s": 19,
+"units": [
+{
+"t": "Later, Corey approached the miniature refrigerator and discovered its shelves were empty.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Later, Corey approached the miniature refrigerator and discovered its shelves were empty."
+}
+]
+},
+{
+"t": "A tiny note inside read ONE PIECE.",
+"seg": [
+{
+"sp": "narrator",
+"t": "A tiny note inside read ONE PIECE."
+}
+]
+},
+{
+"t": "He looked towards Cyberhex.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He looked towards Cyberhex."
+}
+]
+},
+{
+"t": "She was already laughing.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She was already laughing."
+}
+]
+},
+{
+"t": "Chris raised his arm, and she settled beside him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris raised his arm, and she settled beside him."
+}
+]
+},
+{
+"t": "“A very successful evening.”",
+"seg": [
+{
+"sp": "chris",
+"t": "A very successful evening."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Corey looked at the empty cardboard fridge.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey looked at the empty cardboard fridge."
+}
+]
+},
+{
+"t": "“For some of us.”",
+"seg": [
+{
+"sp": "corey",
+"t": "For some of us."
+}
+],
+"conf": "beat"
+}
+]
+}
+]
+}

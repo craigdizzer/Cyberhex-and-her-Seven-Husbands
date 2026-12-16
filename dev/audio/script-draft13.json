@@ -1,0 +1,3291 @@
+{
+"id": "draft13",
+"scenes": [
+{
+"s": 0,
+"units": [
+{
+"t": "A little over a week had passed since the culinary triumph at Whispering Pine Manor.",
+"seg": [
+{
+"sp": "narrator",
+"t": "A little over a week had passed since the culinary triumph at Whispering Pine Manor."
+}
+]
+},
+{
+"t": "The refrigerator had been restocked, and Ricky Horror had spent the intervening days researching the perfect conditions for one unusually pampered orchid.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The refrigerator had been restocked, and Ricky Horror had spent the intervening days researching the perfect conditions for one unusually pampered orchid."
+}
+]
+},
+{
+"t": "On Tuesday morning, he had already moved Morticia three times in search of the perfect light.",
+"seg": [
+{
+"sp": "narrator",
+"t": "On Tuesday morning, he had already moved Morticia three times in search of the perfect light."
+}
+]
+},
+{
+"t": "Cyberhex found him measuring the distance between the blue-and-white pot and a Gothic window.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex found him measuring the distance between the blue-and-white pot and a Gothic window."
+}
+]
+},
+{
+"t": "“What are you doing?”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "What are you doing?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "“Optimizing her environment.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "Optimizing her environment."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Chris lowered his coffee.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris lowered his coffee."
+}
+]
+},
+{
+"t": "“He's been saying that since breakfast.”",
+"seg": [
+{
+"sp": "chris",
+"t": "He's been saying that since breakfast."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ricky adjusted the saucer by another centimetre.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky adjusted the saucer by another centimetre."
+}
+]
+},
+{
+"t": "Cyberhex looked at her husband, then at the orchid.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex looked at her husband, then at the orchid."
+}
+]
+},
+{
+"t": "“You're going to need a hobby.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "You're going to need a hobby."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ricky looked genuinely confused.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky looked genuinely confused."
+}
+]
+},
+{
+"t": "“This is my hobby.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "This is my hobby."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 1,
+"units": [
+{
+"t": "Ricky unveiled his proposal during breakfast: a winter garden in the manor's neglected conservatory.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky unveiled his proposal during breakfast: a winter garden in the manor's neglected conservatory."
+}
+]
+},
+{
+"t": "He had drawn a handsome arrangement of climbing plants, dark foliage and white flowers.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He had drawn a handsome arrangement of climbing plants, dark foliage and white flowers."
+}
+]
+},
+{
+"t": "Unfortunately, the title at the top read THE BOTANICAL SANCTUARY OF ETERNAL SHADOWS.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Unfortunately, the title at the top read THE BOTANICAL SANCTUARY OF ETERNAL SHADOWS."
+}
+]
+},
+{
+"t": "Corey leaned over the drawing.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey leaned over the drawing."
+}
+]
+},
+{
+"t": "“Can we grow tomatoes?”",
+"seg": [
+{
+"sp": "corey",
+"t": "Can we grow tomatoes?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "“It's a sanctuary.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "It's a sanctuary."
+}
+],
+"conf": "alt"
+},
+{
+"t": "“Tomatoes need sanctuary too.”",
+"seg": [
+{
+"sp": "corey",
+"t": "Tomatoes need sanctuary too."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ivan suggested a defensive hedge.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan suggested a defensive hedge."
+}
+]
+},
+{
+"t": "Justin wanted purple flowers.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin wanted purple flowers."
+}
+]
+},
+{
+"t": "Vinny wondered whether pumpkins could be grown large enough to use as drums.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny wondered whether pumpkins could be grown large enough to use as drums."
+}
+]
+},
+{
+"t": "Ryan took the drawing away before anyone could add a moat.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan took the drawing away before anyone could add a moat."
+}
+]
+},
+{
+"t": "Cyberhex smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex smiled."
+}
+]
+},
+{
+"t": "“Fine.",
+"seg": [
+{
+"sp": "ricky",
+"t": "Fine."
+}
+],
+"conf": "alt"
+},
+{
+"t": "One conservatory.",
+"seg": [
+{
+"sp": "ricky",
+"t": "One conservatory."
+}
+],
+"conf": "alt"
+},
+{
+"t": "No moat.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "No moat."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 2,
+"units": [
+{
+"t": "The conservatory stood at the far end of the east corridor, beyond a pair of tall glass doors.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The conservatory stood at the far end of the east corridor, beyond a pair of tall glass doors."
+}
+]
+},
+{
+"t": "Its iron framework was sound, but dusty shelves, empty clay pots and neglected gardening tools occupied the tiled floor.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Its iron framework was sound, but dusty shelves, empty clay pots and neglected gardening tools occupied the tiled floor."
+}
+]
+},
+{
+"t": "Outside, bare branches framed a winter garden beneath a pale sky.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Outside, bare branches framed a winter garden beneath a pale sky."
+}
+]
+},
+{
+"t": "Inside, the old heating pipes were still warm.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Inside, the old heating pipes were still warm."
+}
+]
+},
+{
+"t": "Ryan checked the thermometer while Chris opened the interior doors for better circulation.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan checked the thermometer while Chris opened the interior doors for better circulation."
+}
+]
+},
+{
+"t": "Ricky stepped into the room as though he had discovered a lost cathedral.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky stepped into the room as though he had discovered a lost cathedral."
+}
+]
+},
+{
+"t": "“Morticia will love this.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "Morticia will love this."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Chris inspected the dirty glass.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris inspected the dirty glass."
+}
+]
+},
+{
+"t": "“Morticia would probably prefer that we clean it first.”",
+"seg": [
+{
+"sp": "chris",
+"t": "Morticia would probably prefer that we clean it first."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 3,
+"units": [
+{
+"t": "Cyberhex summoned the allies with an invitation promising coffee and a small gardening project.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex summoned the allies with an invitation promising coffee and a small gardening project."
+}
+]
+},
+{
+"t": "Yulia arrived in a fitted plum knit dress, black thermal leggings and ankle boots beneath her winter coat.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia arrived in a fitted plum knit dress, black thermal leggings and ankle boots beneath her winter coat."
+}
+]
+},
+{
+"t": "Wandlewolf wore slim-fit jeans, a fitted charcoal long-sleeved top and warm boots.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf wore slim-fit jeans, a fitted charcoal long-sleeved top and warm boots."
+}
+]
+},
+{
+"t": "They found Ricky presenting a collection of sketches at the conservatory entrance.",
+"seg": [
+{
+"sp": "narrator",
+"t": "They found Ricky presenting a collection of sketches at the conservatory entrance."
+}
+]
+},
+{
+"t": "“Small?”",
+"seg": [
+{
+"sp": "ricky",
+"t": "Small?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "Yulia repeated.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia repeated."
+}
+]
+},
+{
+"t": "Wandlewolf unfolded the largest drawing.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf unfolded the largest drawing."
+}
+]
+},
+{
+"t": "“Why does your flowerbed have a ceremonial entrance?”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "Why does your flowerbed have a ceremonial entrance?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ricky pointed at it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky pointed at it."
+}
+]
+},
+{
+"t": "“Atmosphere.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "Atmosphere."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Yulia looked at Cyberhex.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia looked at Cyberhex."
+}
+]
+},
+{
+"t": "“You've given him permission to landscape, haven't you?”",
+"seg": [
+{
+"sp": "yulia",
+"t": "You've given him permission to landscape, haven't you?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Cyberhex nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex nodded."
+}
+]
+},
+{
+"t": "“I may have underestimated his enthusiasm.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "I may have underestimated his enthusiasm."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 4,
+"units": [
+{
+"t": "Englio arrived with Craig and Coma, bringing a bag of potting supplies and several practical tools.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio arrived with Craig and Coma, bringing a bag of potting supplies and several practical tools."
+}
+]
+},
+{
+"t": "Craig wore his usual black hoodie and jeans, while Englio and Coma removed their winter jackets.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig wore his usual black hoodie and jeans, while Englio and Coma removed their winter jackets."
+}
+]
+},
+{
+"t": "Craig looked through the glass at the rows of empty pots.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig looked through the glass at the rows of empty pots."
+}
+]
+},
+{
+"t": "“A cemetery for plants.”",
+"seg": [
+{
+"sp": "craig",
+"t": "A cemetery for plants."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ricky turned slowly.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky turned slowly."
+}
+]
+},
+{
+"t": "“A sanctuary.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "A sanctuary."
+}
+],
+"conf": "beat"
+},
+{
+"t": "“That's what they all say before the first funeral.”",
+"seg": [
+{
+"sp": "craig",
+"t": "That's what they all say before the first funeral."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Englio handed Craig a pair of gardening gloves.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio handed Craig a pair of gardening gloves."
+}
+]
+},
+{
+"t": "“You can start by carrying the soil.”",
+"seg": [
+{
+"sp": "englio",
+"t": "You can start by carrying the soil."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig examined them.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig examined them."
+}
+]
+},
+{
+"t": "“I was hoping for a supervisory position.”",
+"seg": [
+{
+"sp": "craig",
+"t": "I was hoping for a supervisory position."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Coma grinned.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma grinned."
+}
+]
+},
+{
+"t": "“You've been promoted to groundskeeper.”",
+"seg": [
+{
+"sp": "coma",
+"t": "You've been promoted to groundskeeper."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 5,
+"units": [
+{
+"t": "Ryan divided the conservatory into zones.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan divided the conservatory into zones."
+}
+]
+},
+{
+"t": "Wandlewolf would help Ricky choose plants and suitable locations.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf would help Ricky choose plants and suitable locations."
+}
+]
+},
+{
+"t": "Yulia and Englio would check containers and prepare soil.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia and Englio would check containers and prepare soil."
+}
+]
+},
+{
+"t": "Chris and Corey would clean the glass and shelves.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris and Corey would clean the glass and shelves."
+}
+]
+},
+{
+"t": "Ivan would move heavy planters.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan would move heavy planters."
+}
+]
+},
+{
+"t": "Justin would devise the colour scheme.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin would devise the colour scheme."
+}
+]
+},
+{
+"t": "Vinny and Coma would tackle the empty pot collection.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny and Coma would tackle the empty pot collection."
+}
+]
+},
+{
+"t": "Craig was assigned sweeping and carrying.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig was assigned sweeping and carrying."
+}
+]
+},
+{
+"t": "Cyberhex appointed herself creative director.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex appointed herself creative director."
+}
+]
+},
+{
+"t": "“Any questions?”",
+"seg": [
+{
+"sp": "ryan",
+"t": "Any questions?"
+}
+],
+"conf": "tag"
+},
+{
+"t": "Ryan asked.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan asked."
+}
+]
+},
+{
+"t": "Craig raised a hand.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig raised a hand."
+}
+]
+},
+{
+"t": "“Are the plants unionized?”",
+"seg": [
+{
+"sp": "craig",
+"t": "Are the plants unionized?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "“No.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "No."
+}
+],
+"conf": "alt"
+},
+{
+"t": "“Then I'd like to negotiate on their behalf.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Then I'd like to negotiate on their behalf."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Englio placed the first bag of soil beside him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio placed the first bag of soil beside him."
+}
+]
+},
+{
+"t": "“Start with this one.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Start with this one."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 6,
+"units": [
+{
+"t": "Wandlewolf examined Morticia's proposed position and moved the orchid away from the cold glass and the direct heat of a pipe.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf examined Morticia's proposed position and moved the orchid away from the cold glass and the direct heat of a pipe."
+}
+]
+},
+{
+"t": "“She needs bright, indirect light and a suitable temperature.",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "She needs bright, indirect light and a suitable temperature."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Not a dramatic death scene.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "Not a dramatic death scene."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ricky nodded gravely.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky nodded gravely."
+}
+]
+},
+{
+"t": "He took out a small plant label and wrote MORTICIA in elegant letters.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He took out a small plant label and wrote MORTICIA in elegant letters."
+}
+]
+},
+{
+"t": "Cyberhex appeared beside him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex appeared beside him."
+}
+]
+},
+{
+"t": "“Does she need a crown?”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "Does she need a crown?"
+}
+],
+"conf": "tag"
+},
+{
+"t": "Wandlewolf said no.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf said no."
+}
+]
+},
+{
+"t": "Ricky said yes.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky said yes."
+}
+]
+},
+{
+"t": "Cyberhex settled the dispute by placing a tiny decorative crown on the shelf beside the pot, nowhere near the plant.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex settled the dispute by placing a tiny decorative crown on the shelf beside the pot, nowhere near the plant."
+}
+]
+},
+{
+"t": "Wandlewolf sighed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf sighed."
+}
+]
+},
+{
+"t": "“At least it isn't attached to her leaves.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "At least it isn't attached to her leaves."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 7,
+"units": [
+{
+"t": "At the other end of the conservatory, Yulia discovered Craig attempting to carry two bags of potting soil at once.",
+"seg": [
+{
+"sp": "narrator",
+"t": "At the other end of the conservatory, Yulia discovered Craig attempting to carry two bags of potting soil at once."
+}
+]
+},
+{
+"t": "One slid sideways, and he caught it with his knee before it reached the floor.",
+"seg": [
+{
+"sp": "narrator",
+"t": "One slid sideways, and he caught it with his knee before it reached the floor."
+}
+]
+},
+{
+"t": "“Impressive,” Yulia said.",
+"seg": [
+{
+"sp": "yulia",
+"t": "Impressive,"
+},
+{
+"sp": "narrator",
+"t": "Yulia said."
+}
+],
+"conf": "tag"
+},
+{
+"t": "“Thank you.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Thank you."
+}
+],
+"conf": "alt"
+},
+{
+"t": "“Now carry one at a time.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "Now carry one at a time."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Craig obeyed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig obeyed."
+}
+]
+},
+{
+"t": "Englio watched with a satisfied expression.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio watched with a satisfied expression."
+}
+]
+},
+{
+"t": "“The man has finally discovered efficiency.”",
+"seg": [
+{
+"sp": "englio",
+"t": "The man has finally discovered efficiency."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig set the bag down and straightened.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig set the bag down and straightened."
+}
+]
+},
+{
+"t": "“I'm saving my energy for the intellectual part of gardening.”",
+"seg": [
+{
+"sp": "craig",
+"t": "I'm saving my energy for the intellectual part of gardening."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Yulia handed him a broom.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia handed him a broom."
+}
+]
+},
+{
+"t": "“Excellent.",
+"seg": [
+{
+"sp": "yulia",
+"t": "Excellent."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Think about this.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "Think about this."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 8,
+"units": [
+{
+"t": "Corey found a packet of herb seeds among the supplies.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey found a packet of herb seeds among the supplies."
+}
+]
+},
+{
+"t": "His interest in gardening increased dramatically.",
+"seg": [
+{
+"sp": "narrator",
+"t": "His interest in gardening increased dramatically."
+}
+]
+},
+{
+"t": "“Basil.",
+"seg": [
+{
+"sp": "corey",
+"t": "Basil."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Parsley.",
+"seg": [
+{
+"sp": "corey",
+"t": "Parsley."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Chives.",
+"seg": [
+{
+"sp": "corey",
+"t": "Chives."
+}
+],
+"conf": "beat"
+},
+{
+"t": "We could actually eat these.”",
+"seg": [
+{
+"sp": "corey",
+"t": "We could actually eat these."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Chris reminded him that they needed time to grow.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris reminded him that they needed time to grow."
+}
+]
+},
+{
+"t": "Corey studied the packet.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey studied the packet."
+}
+]
+},
+{
+"t": "“How much time?”",
+"seg": [
+{
+"sp": "chris",
+"t": "How much time?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "“Not until lunch.”",
+"seg": [
+{
+"sp": "corey",
+"t": "Not until lunch."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Corey looked disappointed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey looked disappointed."
+}
+]
+},
+{
+"t": "Cyberhex suggested a small kitchen-herb shelf, separate from Ricky's ornamental collection.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex suggested a small kitchen-herb shelf, separate from Ricky's ornamental collection."
+}
+]
+},
+{
+"t": "Ricky agreed on the condition that nobody tasted Morticia.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky agreed on the condition that nobody tasted Morticia."
+}
+]
+},
+{
+"t": "Corey stared at him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey stared at him."
+}
+]
+},
+{
+"t": "“I know what an orchid is.”",
+"seg": [
+{
+"sp": "chris",
+"t": "I know what an orchid is."
+}
+],
+"conf": "alt"
+},
+{
+"t": "“You also ate imported dried mangoes without permission.”",
+"seg": [
+{
+"sp": "corey",
+"t": "You also ate imported dried mangoes without permission."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Corey returned to cleaning the shelves.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey returned to cleaning the shelves."
+}
+]
+}
+]
+},
+{
+"s": 9,
+"units": [
+{
+"t": "Ivan approached the largest empty planter with the confidence of a man preparing to move a siege engine.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan approached the largest empty planter with the confidence of a man preparing to move a siege engine."
+}
+]
+},
+{
+"t": "He lifted one end, discovered that it was substantially heavier than expected and called for Englio.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He lifted one end, discovered that it was substantially heavier than expected and called for Englio."
+}
+]
+},
+{
+"t": "Together they moved it safely into position.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Together they moved it safely into position."
+}
+]
+},
+{
+"t": "Ivan stepped back.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan stepped back."
+}
+]
+},
+{
+"t": "“Fortification complete.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "Fortification complete."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Englio pointed to the empty container.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio pointed to the empty container."
+}
+]
+},
+{
+"t": "“It's a plant pot.”",
+"seg": [
+{
+"sp": "englio",
+"t": "It's a plant pot."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ivan inspected the rim.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan inspected the rim."
+}
+]
+},
+{
+"t": "“A remarkably defensible plant pot.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "A remarkably defensible plant pot."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig suggested installing a drawbridge.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig suggested installing a drawbridge."
+}
+]
+},
+{
+"t": "Cyberhex pointed at him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex pointed at him."
+}
+]
+},
+{
+"t": "“No moat, no drawbridge.”",
+"seg": [
+{
+"sp": "craig",
+"t": "No moat, no drawbridge."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ivan sighed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan sighed."
+}
+]
+},
+{
+"t": "“You remove all the interesting parts of gardening.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "You remove all the interesting parts of gardening."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 10,
+"units": [
+{
+"t": "Justin arranged paint swatches on a clean workbench: plum, deep burgundy, charcoal and muted green.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin arranged paint swatches on a clean workbench: plum, deep burgundy, charcoal and muted green."
+}
+]
+},
+{
+"t": "He had decided that the conservatory required a coherent visual identity.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He had decided that the conservatory required a coherent visual identity."
+}
+]
+},
+{
+"t": "Vinny held up an orange clay pot.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny held up an orange clay pot."
+}
+]
+},
+{
+"t": "“What's wrong with this?”",
+"seg": [
+{
+"sp": "vinny",
+"t": "What's wrong with this?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "Justin looked at it as though it had personally insulted him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin looked at it as though it had personally insulted him."
+}
+]
+},
+{
+"t": "“It's emotionally orange.”",
+"seg": [
+{
+"sp": "justin",
+"t": "It's emotionally orange."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Vinny nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny nodded."
+}
+]
+},
+{
+"t": "“We've moved on from emotionally purple.”",
+"seg": [
+{
+"sp": "vinny",
+"t": "We've moved on from emotionally purple."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Coma began a quiet dramatic beat.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma began a quiet dramatic beat."
+}
+]
+},
+{
+"t": "Justin selected a set of removable decorative pot sleeves instead of painting the plants' actual containers.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin selected a set of removable decorative pot sleeves instead of painting the plants' actual containers."
+}
+]
+},
+{
+"t": "Cyberhex approved the colours.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex approved the colours."
+}
+]
+},
+{
+"t": "Vinny put the orange pot aside.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny put the orange pot aside."
+}
+]
+},
+{
+"t": "“I'll keep this one for emotional diversity.”",
+"seg": [
+{
+"sp": "justin",
+"t": "I'll keep this one for emotional diversity."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 11,
+"units": [
+{
+"t": "Chris and Corey cleaned the inside glass while Ryan checked the old greenhouse fittings.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris and Corey cleaned the inside glass while Ryan checked the old greenhouse fittings."
+}
+]
+},
+{
+"t": "A particularly stubborn streak resisted Corey's cloth.",
+"seg": [
+{
+"sp": "narrator",
+"t": "A particularly stubborn streak resisted Corey's cloth."
+}
+]
+},
+{
+"t": "He polished it again, only to discover that the mark was on the other side of the pane.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He polished it again, only to discover that the mark was on the other side of the pane."
+}
+]
+},
+{
+"t": "Chris watched him for a moment.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris watched him for a moment."
+}
+]
+},
+{
+"t": "“You know that's outside?”",
+"seg": [
+{
+"sp": "chris",
+"t": "You know that's outside?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "Corey lowered the cloth.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey lowered the cloth."
+}
+]
+},
+{
+"t": "“I was testing your observational skills.”",
+"seg": [
+{
+"sp": "corey",
+"t": "I was testing your observational skills."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Chris handed him a fresh cloth for the shelves.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris handed him a fresh cloth for the shelves."
+}
+]
+},
+{
+"t": "Cyberhex approached with two mugs of coffee and performed a brief comfort sniff when Chris raised his arm.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex approached with two mugs of coffee and performed a brief comfort sniff when Chris raised his arm."
+}
+]
+},
+{
+"t": "“Fourteen.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Fourteen."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Chris smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris smiled."
+}
+]
+},
+{
+"t": "“I haven't even finished the windows.”",
+"seg": [
+{
+"sp": "chris",
+"t": "I haven't even finished the windows."
+}
+],
+"conf": "beat"
+},
+{
+"t": "“Excellent potential.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Excellent potential."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 12,
+"units": [
+{
+"t": "Vinny discovered that empty clay pots produced different notes when gently tapped with wooden spoons.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny discovered that empty clay pots produced different notes when gently tapped with wooden spoons."
+}
+]
+},
+{
+"t": "He arranged four on a padded workbench, leaving the fragile ones untouched.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He arranged four on a padded workbench, leaving the fragile ones untouched."
+}
+]
+},
+{
+"t": "Coma responded with a bass rhythm, and the conservatory briefly became a percussion studio.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma responded with a bass rhythm, and the conservatory briefly became a percussion studio."
+}
+]
+},
+{
+"t": "Justin added a theatrical flourish with his chains.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin added a theatrical flourish with his chains."
+}
+]
+},
+{
+"t": "Ryan appeared in the doorway.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan appeared in the doorway."
+}
+]
+},
+{
+"t": "“They're for plants.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "They're for plants."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Vinny struck a final note.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny struck a final note."
+}
+]
+},
+{
+"t": "“They're also in tune.”",
+"seg": [
+{
+"sp": "vinny",
+"t": "They're also in tune."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Coma supplied a tiny cymbal sound.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma supplied a tiny cymbal sound."
+}
+]
+},
+{
+"t": "Wandlewolf applauded despite herself.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf applauded despite herself."
+}
+]
+},
+{
+"t": "Ricky raised a finger.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky raised a finger."
+}
+]
+},
+{
+"t": "“Please don't play Morticia.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "Please don't play Morticia."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Everyone promised.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Everyone promised."
+}
+]
+}
+]
+},
+{
+"s": 13,
+"units": [
+{
+"t": "Craig found a small packet of plant labels and began writing names.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig found a small packet of plant labels and began writing names."
+}
+]
+},
+{
+"t": "When Wandlewolf returned, the herb shelf contained BASIL, PARSLEY, CHIVES and DAVE THE UNFORTUNATE.",
+"seg": [
+{
+"sp": "narrator",
+"t": "When Wandlewolf returned, the herb shelf contained BASIL, PARSLEY, CHIVES and DAVE THE UNFORTUNATE."
+}
+]
+},
+{
+"t": "“What's Dave?”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "What's Dave?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "she asked.",
+"seg": [
+{
+"sp": "narrator",
+"t": "she asked."
+}
+]
+},
+{
+"t": "Craig pointed at a completely empty pot.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig pointed at a completely empty pot."
+}
+]
+},
+{
+"t": "“An experimental plant.”",
+"seg": [
+{
+"sp": "craig",
+"t": "An experimental plant."
+}
+],
+"conf": "beat"
+},
+{
+"t": "“You haven't planted anything.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "You haven't planted anything."
+}
+],
+"conf": "alt"
+},
+{
+"t": "“He's going through a difficult period.”",
+"seg": [
+{
+"sp": "craig",
+"t": "He's going through a difficult period."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Englio handed him the proper labels.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio handed him the proper labels."
+}
+]
+},
+{
+"t": "“Try writing what actually goes in them.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Try writing what actually goes in them."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig looked at Cyberhex.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig looked at Cyberhex."
+}
+]
+},
+{
+"t": "“This workplace is hostile to creativity.”",
+"seg": [
+{
+"sp": "craig",
+"t": "This workplace is hostile to creativity."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Cyberhex picked up Dave's label.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex picked up Dave's label."
+}
+]
+},
+{
+"t": "“Keep it for the empty pot.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Keep it for the empty pot."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig bowed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig bowed."
+}
+]
+},
+{
+"t": "“Finally, artistic recognition.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Finally, artistic recognition."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 14,
+"units": [
+{
+"t": "Yulia and Englio began filling suitable containers with soil while Ryan checked that each had drainage.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia and Englio began filling suitable containers with soil while Ryan checked that each had drainage."
+}
+]
+},
+{
+"t": "Ricky unpacked the indoor plants Wandlewolf had selected: hardy foliage, a few flowering specimens and no mysterious specimens from the forest.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky unpacked the indoor plants Wandlewolf had selected: hardy foliage, a few flowering specimens and no mysterious specimens from the forest."
+}
+]
+},
+{
+"t": "Justin arranged the decorative sleeves.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin arranged the decorative sleeves."
+}
+]
+},
+{
+"t": "Ivan prepared the large planter.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan prepared the large planter."
+}
+]
+},
+{
+"t": "Chris carried the watering supplies.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris carried the watering supplies."
+}
+]
+},
+{
+"t": "Corey asked once more whether the herbs were edible yet.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey asked once more whether the herbs were edible yet."
+}
+]
+},
+{
+"t": "Wandlewolf looked at the seeds.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf looked at the seeds."
+}
+]
+},
+{
+"t": "“They haven't even germinated.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "They haven't even germinated."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Corey sighed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey sighed."
+}
+]
+},
+{
+"t": "“Gardening is an unnecessarily slow form of cooking.”",
+"seg": [
+{
+"sp": "corey",
+"t": "Gardening is an unnecessarily slow form of cooking."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 15,
+"units": [
+{
+"t": "The first accident happened when Craig stepped backwards into a nearly empty bag of soil.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The first accident happened when Craig stepped backwards into a nearly empty bag of soil."
+}
+]
+},
+{
+"t": "He regained his balance, but the bag tipped and left a small mound on the tiles.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He regained his balance, but the bag tipped and left a small mound on the tiles."
+}
+]
+},
+{
+"t": "The entire room fell silent.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The entire room fell silent."
+}
+]
+},
+{
+"t": "Craig inspected the floor.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig inspected the floor."
+}
+]
+},
+{
+"t": "“An indoor raised bed.”",
+"seg": [
+{
+"sp": "craig",
+"t": "An indoor raised bed."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Yulia handed him the dustpan.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia handed him the dustpan."
+}
+]
+},
+{
+"t": "Englio folded his arms.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio folded his arms."
+}
+]
+},
+{
+"t": "“No.”",
+"seg": [
+{
+"sp": "englio",
+"t": "No."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Coma produced a disappointed trombone sound.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma produced a disappointed trombone sound."
+}
+]
+},
+{
+"t": "Vinny laughed so hard that he nearly dropped his spoon.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny laughed so hard that he nearly dropped his spoon."
+}
+]
+},
+{
+"t": "Ryan wrote something in his notebook.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan wrote something in his notebook."
+}
+]
+},
+{
+"t": "Craig pointed at him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig pointed at him."
+}
+]
+},
+{
+"t": "“That had better not be another incident report.”",
+"seg": [
+{
+"sp": "craig",
+"t": "That had better not be another incident report."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ryan turned the page.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan turned the page."
+}
+]
+},
+{
+"t": "“It is now.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "It is now."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 16,
+"units": [
+{
+"t": "Ivan suggested creating a dark miniature garden with stone ornaments.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan suggested creating a dark miniature garden with stone ornaments."
+}
+]
+},
+{
+"t": "He retrieved a small decorative skull from the manor's collection, and Ricky placed it beside a leafy plant.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He retrieved a small decorative skull from the manor's collection, and Ricky placed it beside a leafy plant."
+}
+]
+},
+{
+"t": "Justin added a purple ribbon to the shelf, not to the plant.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin added a purple ribbon to the shelf, not to the plant."
+}
+]
+},
+{
+"t": "The result was unexpectedly elegant.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The result was unexpectedly elegant."
+}
+]
+},
+{
+"t": "Cyberhex admired it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex admired it."
+}
+]
+},
+{
+"t": "“A tiny graveyard without the inconvenience of actual graves.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "A tiny graveyard without the inconvenience of actual graves."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Wandlewolf moved the skull away from a drainage hole.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf moved the skull away from a drainage hole."
+}
+]
+},
+{
+"t": "“As long as the plants stay healthy.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "As long as the plants stay healthy."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ivan nodded approvingly.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan nodded approvingly."
+}
+]
+},
+{
+"t": "“A cemetery with excellent infrastructure.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "A cemetery with excellent infrastructure."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Corey pointed towards the herb shelf.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey pointed towards the herb shelf."
+}
+]
+},
+{
+"t": "“And catering.”",
+"seg": [
+{
+"sp": "corey",
+"t": "And catering."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 17,
+"units": [
+{
+"t": "The afternoon sunlight weakened beyond the glass, and Ryan adjusted the conservatory heating to its agreed setting.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The afternoon sunlight weakened beyond the glass, and Ryan adjusted the conservatory heating to its agreed setting."
+}
+]
+},
+{
+"t": "Wandlewolf showed Ricky how to assess the orchid's potting medium rather than watering on an arbitrary timetable.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf showed Ricky how to assess the orchid's potting medium rather than watering on an arbitrary timetable."
+}
+]
+},
+{
+"t": "Ricky listened with the concentration of a man receiving sacred instructions.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky listened with the concentration of a man receiving sacred instructions."
+}
+]
+},
+{
+"t": "Craig appeared holding a watering can.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig appeared holding a watering can."
+}
+]
+},
+{
+"t": "“Shall I baptize Dave?”",
+"seg": [
+{
+"sp": "craig",
+"t": "Shall I baptize Dave?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "“Dave is an empty pot,”",
+"seg": [
+{
+"sp": "ricky",
+"t": "Dave is an empty pot,"
+}
+],
+"conf": "alt"
+},
+{
+"t": "Englio reminded him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio reminded him."
+}
+]
+},
+{
+"t": "Ricky took the watering can away.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky took the watering can away."
+}
+]
+},
+{
+"t": "“No unauthorized watering.”",
+"seg": [
+{
+"sp": "englio",
+"t": "No unauthorized watering."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Cyberhex laughed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex laughed."
+}
+]
+},
+{
+"t": "“We've somehow developed a second security department.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "We've somehow developed a second security department."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ivan looked pleased.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan looked pleased."
+}
+]
+},
+{
+"t": "“I can provide training.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "I can provide training."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ryan immediately declined.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan immediately declined."
+}
+]
+}
+]
+},
+{
+"s": 18,
+"units": [
+{
+"t": "At the kitchen doorway, Chris and Corey returned with coffee, tea and a tray of fresh pastries.",
+"seg": [
+{
+"sp": "narrator",
+"t": "At the kitchen doorway, Chris and Corey returned with coffee, tea and a tray of fresh pastries."
+}
+]
+},
+{
+"t": "Corey insisted that he had personally verified the quality of every type.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey insisted that he had personally verified the quality of every type."
+}
+]
+},
+{
+"t": "Yulia looked at the noticeably empty corner of the tray.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia looked at the noticeably empty corner of the tray."
+}
+]
+},
+{
+"t": "“Several times, apparently.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "Several times, apparently."
+}
+],
+"conf": "alt"
+},
+{
+"t": "They sat on the conservatory benches for a break.",
+"seg": [
+{
+"sp": "narrator",
+"t": "They sat on the conservatory benches for a break."
+}
+]
+},
+{
+"t": "Wandlewolf admired the neat rows of newly planted containers.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf admired the neat rows of newly planted containers."
+}
+]
+},
+{
+"t": "Englio stretched his shoulders.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio stretched his shoulders."
+}
+]
+},
+{
+"t": "Coma rested his cap on his knee for a moment before putting it back on.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma rested his cap on his knee for a moment before putting it back on."
+}
+]
+},
+{
+"t": "Cyberhex looked around.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex looked around."
+}
+]
+},
+{
+"t": "“This is actually rather lovely.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "This is actually rather lovely."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ricky smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky smiled."
+}
+]
+},
+{
+"t": "“I told you.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "I told you."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 19,
+"units": [
+{
+"t": "Justin proposed naming the entire conservatory after Morticia.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin proposed naming the entire conservatory after Morticia."
+}
+]
+},
+{
+"t": "Ricky was delighted.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky was delighted."
+}
+]
+},
+{
+"t": "Ryan suggested a more practical name for the maintenance schedule.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan suggested a more practical name for the maintenance schedule."
+}
+]
+},
+{
+"t": "Vinny volunteered THE POT SHOP.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny volunteered THE POT SHOP."
+}
+]
+},
+{
+"t": "Corey voted for THE FUTURE SALAD BAR.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey voted for THE FUTURE SALAD BAR."
+}
+]
+},
+{
+"t": "Ivan offered THE FORTRESS OF FOLIAGE.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan offered THE FORTRESS OF FOLIAGE."
+}
+]
+},
+{
+"t": "Craig announced THE LAST RESTING PLACE OF DAVE.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig announced THE LAST RESTING PLACE OF DAVE."
+}
+]
+},
+{
+"t": "Wandlewolf covered her face.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf covered her face."
+}
+]
+},
+{
+"t": "Cyberhex settled the matter.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex settled the matter."
+}
+]
+},
+{
+"t": "“The Winter Garden.",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "The Winter Garden."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Morticia gets the best shelf.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Morticia gets the best shelf."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ricky accepted the decision with solemn dignity.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky accepted the decision with solemn dignity."
+}
+]
+},
+{
+"t": "“A reasonable compromise.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "A reasonable compromise."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Justin quietly began designing a tasteful sign.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin quietly began designing a tasteful sign."
+}
+]
+}
+]
+},
+{
+"s": 20,
+"units": [
+{
+"t": "While the others finished the room, Cyberhex and Wandlewolf stood beside the glass watching the winter garden outside.",
+"seg": [
+{
+"sp": "narrator",
+"t": "While the others finished the room, Cyberhex and Wandlewolf stood beside the glass watching the winter garden outside."
+}
+]
+},
+{
+"t": "Yulia joined them, carrying three cups of coffee.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia joined them, carrying three cups of coffee."
+}
+]
+},
+{
+"t": "“He's going to bring every plant he owns to dinner now,” Wandlewolf said.",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "He's going to bring every plant he owns to dinner now,"
+},
+{
+"sp": "narrator",
+"t": "Wandlewolf said."
+}
+],
+"conf": "tag"
+},
+{
+"t": "Cyberhex smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex smiled."
+}
+]
+},
+{
+"t": "“He already brought one.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "He already brought one."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Yulia looked at Ricky gently cleaning the orchid's pot.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia looked at Ricky gently cleaning the orchid's pot."
+}
+]
+},
+{
+"t": "“At least he's happy.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "At least he's happy."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Cyberhex nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex nodded."
+}
+]
+},
+{
+"t": "The strange household had room for all sorts of obsessions, and this one was considerably less destructive than most.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The strange household had room for all sorts of obsessions, and this one was considerably less destructive than most."
+}
+]
+},
+{
+"t": "Behind them, Craig announced that Dave had made excellent progress in remaining empty.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Behind them, Craig announced that Dave had made excellent progress in remaining empty."
+}
+]
+},
+{
+"t": "The three women laughed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The three women laughed."
+}
+]
+}
+]
+},
+{
+"s": 21,
+"units": [
+{
+"t": "Coma and Vinny cleared their instruments from the workbench, while Chris and Ryan put the last tools away.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma and Vinny cleared their instruments from the workbench, while Chris and Ryan put the last tools away."
+}
+]
+},
+{
+"t": "Englio and Ivan moved the unused soil bags into storage.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio and Ivan moved the unused soil bags into storage."
+}
+]
+},
+{
+"t": "Corey arranged the kitchen-herb labels correctly, and Justin fixed his new WINTER GARDEN sign above the doorway with Cyberhex's approval.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey arranged the kitchen-herb labels correctly, and Justin fixed his new WINTER GARDEN sign above the doorway with Cyberhex's approval."
+}
+]
+},
+{
+"t": "Ricky placed Morticia on her designated shelf, leaving room around her flowers.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky placed Morticia on her designated shelf, leaving room around her flowers."
+}
+]
+},
+{
+"t": "The conservatory glowed in the late-afternoon light.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The conservatory glowed in the late-afternoon light."
+}
+]
+},
+{
+"t": "Even Ryan admitted that the finished room exceeded his expectations.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Even Ryan admitted that the finished room exceeded his expectations."
+}
+]
+},
+{
+"t": "Craig raised his broom.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig raised his broom."
+}
+]
+},
+{
+"t": "“Another successful project under my supervision.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Another successful project under my supervision."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Yulia looked at him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia looked at him."
+}
+]
+},
+{
+"t": "“Your supervision is in the dustpan.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "Your supervision is in the dustpan."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 22,
+"units": [
+{
+"t": "Cyberhex invited everyone to inspect the result.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex invited everyone to inspect the result."
+}
+]
+},
+{
+"t": "Ivan admired the large planter.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan admired the large planter."
+}
+]
+},
+{
+"t": "Justin pointed out his colour scheme.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin pointed out his colour scheme."
+}
+]
+},
+{
+"t": "Vinny played one last imaginary drumroll against his knees.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny played one last imaginary drumroll against his knees."
+}
+]
+},
+{
+"t": "Wandlewolf checked the plant positions, and Englio complimented the practical layout.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf checked the plant positions, and Englio complimented the practical layout."
+}
+]
+},
+{
+"t": "Corey proudly displayed the herb shelf, even though it contained little more than soil and labels.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey proudly displayed the herb shelf, even though it contained little more than soil and labels."
+}
+]
+},
+{
+"t": "Ryan closed his notebook with unusual satisfaction.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan closed his notebook with unusual satisfaction."
+}
+]
+},
+{
+"t": "Cyberhex awarded the entire group a golden scorecard marked fourteen.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex awarded the entire group a golden scorecard marked fourteen."
+}
+]
+},
+{
+"t": "Craig leaned forward.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig leaned forward."
+}
+]
+},
+{
+"t": "“Collectively?”",
+"seg": [
+{
+"sp": "craig",
+"t": "Collectively?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "“Collectively.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Collectively."
+}
+],
+"conf": "alt"
+},
+{
+"t": "“So mathematically, my contribution is...”",
+"seg": [
+{
+"sp": "craig",
+"t": "So mathematically, my contribution is..."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Englio took the scorecard out of his reach.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio took the scorecard out of his reach."
+}
+]
+},
+{
+"t": "“Don't.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Don't."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 23,
+"units": [
+{
+"t": "By twilight, the allies prepared to leave.",
+"seg": [
+{
+"sp": "narrator",
+"t": "By twilight, the allies prepared to leave."
+}
+]
+},
+{
+"t": "Yulia put on her coat, and Wandlewolf reminded Ricky to check Morticia's conditions rather than smother her with attention.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia put on her coat, and Wandlewolf reminded Ricky to check Morticia's conditions rather than smother her with attention."
+}
+]
+},
+{
+"t": "Englio collected the spare tools, Coma gave the conservatory a musical farewell and Craig shook hands with the empty pot.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio collected the spare tools, Coma gave the conservatory a musical farewell and Craig shook hands with the empty pot."
+}
+]
+},
+{
+"t": "“Stay strong, Dave.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Stay strong, Dave."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ivan solemnly returned the salute.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan solemnly returned the salute."
+}
+]
+},
+{
+"t": "Cyberhex handed Craig his gloves.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex handed Craig his gloves."
+}
+]
+},
+{
+"t": "“You can come back when the herbs need attention.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "You can come back when the herbs need attention."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig smiled."
+}
+]
+},
+{
+"t": "“Finally, a long-term contract.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Finally, a long-term contract."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Englio opened the door.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio opened the door."
+}
+]
+},
+{
+"t": "“You're carrying the empty bags.”",
+"seg": [
+{
+"sp": "englio",
+"t": "You're carrying the empty bags."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Their laughter followed them into the cold evening.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Their laughter followed them into the cold evening."
+}
+]
+}
+]
+},
+{
+"s": 24,
+"units": [
+{
+"t": "Later, Cyberhex settled into her throne while Chris stood beside her.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Later, Cyberhex settled into her throne while Chris stood beside her."
+}
+]
+},
+{
+"t": "The husbands had gathered in the drawing room, tired but pleased.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The husbands had gathered in the drawing room, tired but pleased."
+}
+]
+},
+{
+"t": "Ricky checked the conservatory door once more.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky checked the conservatory door once more."
+}
+]
+},
+{
+"t": "Ryan assured him that the heating was working.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan assured him that the heating was working."
+}
+]
+},
+{
+"t": "Corey asked whether they could have something to eat.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey asked whether they could have something to eat."
+}
+]
+},
+{
+"t": "Justin admired the purple flowers visible through the adjoining doorway.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin admired the purple flowers visible through the adjoining doorway."
+}
+]
+},
+{
+"t": "Vinny put away his spoons, and Ivan proposed a night patrol.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny put away his spoons, and Ivan proposed a night patrol."
+}
+]
+},
+{
+"t": "“No patrols,” Cyberhex said.",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "No patrols,"
+},
+{
+"sp": "narrator",
+"t": "Cyberhex said."
+}
+],
+"conf": "tag"
+},
+{
+"t": "She leaned beneath Chris's raised arm.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She leaned beneath Chris's raised arm."
+}
+]
+},
+{
+"t": "“Fourteen.”",
+"seg": [
+{
+"sp": "chris",
+"t": "Fourteen."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Chris smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris smiled."
+}
+]
+},
+{
+"t": "“Official?”",
+"seg": [
+{
+"sp": "chris",
+"t": "Official?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "“Very.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Very."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 25,
+"units": [
+{
+"t": "At midnight, the manor was quiet.",
+"seg": [
+{
+"sp": "narrator",
+"t": "At midnight, the manor was quiet."
+}
+]
+},
+{
+"t": "Moonlight touched the conservatory's glass roof, and Morticia stood beneath the soft glow of the interior lights.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Moonlight touched the conservatory's glass roof, and Morticia stood beneath the soft glow of the interior lights."
+}
+]
+},
+{
+"t": "Beside her, a small empty clay pot carried a handwritten label.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Beside her, a small empty clay pot carried a handwritten label."
+}
+]
+},
+{
+"t": "Ricky had added a second line beneath Dave's name: RESERVED FOR FUTURE GROWTH.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky had added a second line beneath Dave's name: RESERVED FOR FUTURE GROWTH."
+}
+]
+},
+{
+"t": "Cyberhex discovered it the following morning and laughed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex discovered it the following morning and laughed."
+}
+]
+},
+{
+"t": "Whispering Pine Manor had acquired a winter garden, a new collection of plants and, somehow, an empty pot with a better reputation than Craig.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Whispering Pine Manor had acquired a winter garden, a new collection of plants and, somehow, an empty pot with a better reputation than Craig."
+}
+]
+},
+{
+"t": "For once, nobody had managed to destroy anything important.",
+"seg": [
+{
+"sp": "narrator",
+"t": "For once, nobody had managed to destroy anything important."
+}
+]
+},
+{
+"t": "It was a very good day.",
+"seg": [
+{
+"sp": "narrator",
+"t": "It was a very good day."
+}
+]
+}
+]
+}
+]
+}

@@ -1,6 +1,6 @@
-/* Dev only: read-aloud for the draft pages, using the browser's built-in voices.
+/* Dev only: read-aloud for the draft pages. Uses the full-cast recordings (audio/<page>/) when they exist, otherwise the browser's built-in voices.
    Starts from the exact sentence at the top of the page you are on, and follows your page turns and scrolling.
-   Nothing is sent anywhere. */
+   Nothing is sent anywhere except fetching the recordings from this same site. */
 (function(){
 'use strict';
 var D=document,W=window,S=W.speechSynthesis;
@@ -80,6 +80,36 @@ function showUnit(i){ // bring the sentence being read into view
   lastKey=key();
 }
 
+/* ---------- full-cast recordings (made by tools/audio/make_audio.py) ---------- */
+var pageId=(W.location.pathname.split('/').pop()||'').replace(/\.html$/,''),cast=null,castBad={},A=new Audio(),curScene=-1,tick=null,castTk=0,usingAudio=false;
+A.preload='auto';
+function loadCast(){
+  if(!pageId||!W.fetch)return;
+  fetch('audio/'+pageId+'/index.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(j){
+    if(!j||!j.scenes||!j.scenes.length)return;
+    cast={by:{},mock:!!j.mock};j.scenes.forEach(function(sc){cast.by[sc.s]=sc});
+    if(root&&vsel)fillVoices()}).catch(function(){})}
+function castOK(si){ // the recording must match the text on the page, line by line
+  var sc=cast&&cast.by[si];if(!sc)return false;if(castBad[si]!==undefined)return !castBad[si];
+  if(!units)buildUnits();
+  var a=secStart[si],b=(si+1<secStart.length)?secStart[si+1]:units.length,ok=(b-a)===sc.u.length;
+  for(var k=0;ok&&k<sc.u.length;k++)if(units[a+k].t.length!==sc.L[k])ok=false;
+  castBad[si]=!ok;return ok}
+function castMode(){return !!cast&&st.voice==='__cast'}
+function castGo(si,k,tk){
+  var sc=cast.by[si];castTk=tk;usingAudio=true;S.cancel();
+  var kc=-1;st.u=secStart[si]+k;showUnit(st.u);info.textContent='Reading section '+(units[st.u].s+1)+' of '+secEls.length+(cast.mock?' (test tones)':'');
+  function begin(){A.playbackRate=st.rate;try{A.currentTime=sc.u[k][0]}catch(e){}var p=A.play();if(p&&p.catch)p.catch(function(){})}
+  if(curScene!==si){curScene=si;A.onloadedmetadata=function(){A.onloadedmetadata=null;begin()};A.src='audio/'+pageId+'/'+sc.file;A.load()}else begin();
+  A.onended=function(){if(tk!==castTk||tk!==token)return;usingAudio=false;clearInterval(tick);
+    if(si+1>=secEls.length){stop();info.textContent='Finished';return}
+    st.u=secStart[si+1];
+    if(castOK(si+1))castGo(si+1,0,tk);else speakUnit(tk)};
+  clearInterval(tick);
+  tick=setInterval(function(){if(tk!==castTk||tk!==token){clearInterval(tick);return}
+    var t=A.currentTime,j=0;for(var q=0;q<sc.u.length;q++){if(t+0.02>=sc.u[q][0])j=q;else break}
+    if(j!==kc&&!A.paused){kc=j;var ni=secStart[si]+j;if(ni!==st.u){st.u=ni;showUnit(st.u)}}},120)}
+
 /* ---------- speech ---------- */
 var lastKey='',touched=0,playing=false,paused=false,token=0;
 function voices(){return S.getVoices().filter(function(v){return /^en/i.test(v.lang)})}
@@ -90,7 +120,9 @@ function speakParts(t){ // keep each utterance short so mobile browsers don't cu
 function speakUnit(tk){
   if(tk!==token)return;
   if(st.u>=units.length){stop();info.textContent='Finished';return}
-  var u=units[st.u];showUnit(st.u);
+  var u=units[st.u];
+  if(castMode()&&st.u===secStart[u.s]&&castOK(u.s)){castGo(u.s,0,tk);return}
+  usingAudio=false;showUnit(st.u);
   info.textContent='Reading section '+(u.s+1)+' of '+secEls.length;
   var parts=speakParts(u.t),pi=0;
   (function next(){
@@ -101,11 +133,13 @@ function speakUnit(tk){
     S.speak(ut)})();
 }
 function play(from){
-  token++;S.cancel();if(!units)buildUnits();if(!units.length)return;
+  token++;S.cancel();A.pause();clearInterval(tick);usingAudio=false;if(!units)buildUnits();if(!units.length)return;
   st.u=(typeof from==='number')?from:(sel.value==='-1'?unitHere():secStart[+sel.value]||0);
-  playing=true;paused=false;lastKey=key();ui();speakUnit(token)}
-function stop(){token++;S.cancel();playing=false;paused=false;ui()}
-function pause(){if(!playing)return;if(paused){S.resume();paused=false}else{S.pause();paused=true}ui()}
+  playing=true;paused=false;lastKey=key();ui();
+  var cu=units[st.u];if(castMode()&&cu&&castOK(cu.s))castGo(cu.s,st.u-secStart[cu.s],token);else speakUnit(token)}
+function stop(){token++;S.cancel();A.pause();clearInterval(tick);usingAudio=false;playing=false;paused=false;ui()}
+function pause(){if(!playing)return;if(usingAudio){if(paused){A.play();paused=false}else{A.pause();paused=true}}
+  else if(paused){S.resume();paused=false}else{S.pause();paused=true}ui()}
 function jump(d){if(!playing)return;var s=units[st.u].s+d;if(s<0||s>=secEls.length)return;play(secStart[s])}
 
 /* ---------- interface ---------- */
@@ -135,7 +169,9 @@ function fillVoices(){var vs=voices();vsel.innerHTML='';
   vs.forEach(function(v){var o=D.createElement('option');o.value=v.voiceURI;o.textContent=v.name+' ('+v.lang+')';vsel.appendChild(o)});
   var o0=D.createElement('option');o0.value='';o0.textContent='Device default';vsel.insertBefore(o0,vsel.firstChild);
   var c=pick();vsel.value=c?c.voiceURI:'';
-  if(!playing)info.textContent=vs.length?'Uses your device voices':'Using your device\'s default voice'}
+  if(cast){var oc=D.createElement('option');oc.value='__cast';oc.textContent='Full cast: narrator and character voices';vsel.insertBefore(oc,vsel.firstChild);
+    if(st.voice===''||st.voice==='__cast'){st.voice='__cast';vsel.value='__cast'}}
+  if(!playing)info.textContent=castMode()?'Full cast recording':(vs.length?'Uses your device voices':'Using your device\'s default voice')}
 function build(){
   D.body.appendChild(root);sel=root.querySelector('#lsn-s');info=root.querySelector('#lsn-i');vsel=root.querySelector('#lsn-v');rsel=root.querySelector('#lsn-r');tog=root.querySelector('.tog');
   secEls.forEach(function(a,i){var o=D.createElement('option');o.value=i;o.textContent='Section '+(a.getAttribute('data-section')||(i+1));sel.appendChild(o)});
@@ -144,8 +180,8 @@ function build(){
   setTimeout(fillVoices,600);setTimeout(fillVoices,2000);
   fillVoices();if(S.onvoiceschanged!==undefined)S.onvoiceschanged=fillVoices;
   sel.onchange=function(){if(playing)play()};
-  rsel.onchange=function(){st.rate=+rsel.value;save();if(playing)play(st.u)};
-  vsel.onchange=function(){st.voice=vsel.value;save();if(playing)play(st.u)};
+  rsel.onchange=function(){st.rate=+rsel.value;save();A.playbackRate=st.rate;if(playing&&!usingAudio)play(st.u)};
+  vsel.onchange=function(){st.voice=vsel.value;save();if(playing)play(st.u);else if(!playing)info.textContent=castMode()?'Full cast recording':'Uses your device voices'};
   tog.onclick=function(){var o=root.classList.toggle('open');tog.setAttribute('aria-expanded',o)};
   root.addEventListener('click',function(e){var a=e.target.getAttribute&&e.target.getAttribute('data-a');
     if(a==='play')play();else if(a==='pause')pause();else if(a==='stop')stop();else if(a==='prev')jump(-1);else if(a==='next')jump(1)});
@@ -155,7 +191,7 @@ function build(){
   setInterval(function(){ // you turned the page or scrolled: carry on from the top of where you are
     if(!playing||paused)return;var k=key();if(!k||k===lastKey)return;
     if(Date.now()-touched<3000)play(unitHere());else lastKey=k},400);
-  ui();
+  ui();loadCast();
 }
 if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',build);else build();
 })();

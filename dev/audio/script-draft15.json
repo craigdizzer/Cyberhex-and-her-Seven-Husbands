@@ -1,0 +1,2842 @@
+{
+"id": "draft15",
+"scenes": [
+{
+"s": 0,
+"units": [
+{
+"t": "Three weeks after game night, on a Saturday morning, Cyberhex announced that everyone deserved the weekend holiday they had been planning.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Three weeks after game night, on a Saturday morning, Cyberhex announced that everyone deserved the weekend holiday they had been planning."
+}
+]
+},
+{
+"t": "Ryan asked where they would be going.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan asked where they would be going."
+}
+]
+},
+{
+"t": "“Somewhere peaceful.",
+"seg": [
+{
+"sp": "ryan",
+"t": "Somewhere peaceful."
+}
+],
+"conf": "alt"
+},
+{
+"t": "A winter lodge in the hills, with a fireplace, good food and absolutely no responsibilities.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "A winter lodge in the hills, with a fireplace, good food and absolutely no responsibilities."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Corey immediately approved.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey immediately approved."
+}
+]
+},
+{
+"t": "Ivan asked about the lodge's defensive capabilities.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan asked about the lodge's defensive capabilities."
+}
+]
+},
+{
+"t": "Justin wanted to know whether the bedrooms had mirrors.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin wanted to know whether the bedrooms had mirrors."
+}
+]
+},
+{
+"t": "Ricky glanced towards Morticia.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky glanced towards Morticia."
+}
+]
+},
+{
+"t": "Chris looked at Cyberhex.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris looked at Cyberhex."
+}
+]
+},
+{
+"t": "“You realize we're bringing the reason we need a holiday with us?”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "You realize we're bringing the reason we need a holiday with us?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "She smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She smiled."
+}
+]
+},
+{
+"t": "“That's the best part.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "That's the best part."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 1,
+"units": [
+{
+"t": "Ryan printed the booking details and placed them on the dining table.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan printed the booking details and placed them on the dining table."
+}
+]
+},
+{
+"t": "The lodge had enough bedrooms for the household and the five invited friends, a large kitchen and a covered terrace.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The lodge had enough bedrooms for the household and the five invited friends, a large kitchen and a covered terrace."
+}
+]
+},
+{
+"t": "The booking was for two nights, with arrival that afternoon.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The booking was for two nights, with arrival that afternoon."
+}
+]
+},
+{
+"t": "Ryan began a list of essential supplies.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan began a list of essential supplies."
+}
+]
+},
+{
+"t": "Vinny added his wooden spoons.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny added his wooden spoons."
+}
+]
+},
+{
+"t": "Ivan added a decorative helmet.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan added a decorative helmet."
+}
+]
+},
+{
+"t": "Corey added snacks.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey added snacks."
+}
+]
+},
+{
+"t": "Justin added three different hair products.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin added three different hair products."
+}
+]
+},
+{
+"t": "Ricky added orchid care instructions.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky added orchid care instructions."
+}
+]
+},
+{
+"t": "Cyberhex looked over the list.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex looked over the list."
+}
+]
+},
+{
+"t": "“We're going for a weekend, not founding a civilization.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "We're going for a weekend, not founding a civilization."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ryan silently removed the helmet.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan silently removed the helmet."
+}
+]
+}
+]
+},
+{
+"s": 2,
+"units": [
+{
+"t": "Ricky was reluctant to leave Morticia behind.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky was reluctant to leave Morticia behind."
+}
+]
+},
+{
+"t": "Wandlewolf, who arrived early with Yulia, explained that the orchid would be better off remaining in its familiar heated environment than travelling through the cold.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf, who arrived early with Yulia, explained that the orchid would be better off remaining in its familiar heated environment than travelling through the cold."
+}
+]
+},
+{
+"t": "The manor's heating would stay on, and the plant had been checked before departure.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The manor's heating would stay on, and the plant had been checked before departure."
+}
+]
+},
+{
+"t": "Ricky placed a handwritten note beside the pot.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky placed a handwritten note beside the pot."
+}
+]
+},
+{
+"t": "“I'll be back soon.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "I'll be back soon."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Wandlewolf gently closed the conservatory door.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf gently closed the conservatory door."
+}
+]
+},
+{
+"t": "Yulia, wearing a fitted burgundy knit dress, thermal leggings and winter boots under her coat, smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia, wearing a fitted burgundy knit dress, thermal leggings and winter boots under her coat, smiled."
+}
+]
+},
+{
+"t": "“You're going to miss her more than she'll miss you.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "You're going to miss her more than she'll miss you."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ricky looked wounded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky looked wounded."
+}
+]
+},
+{
+"t": "“That's not the point.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "That's not the point."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 3,
+"units": [
+{
+"t": "Upstairs, Justin had packed an enormous suitcase for a two-night trip.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Upstairs, Justin had packed an enormous suitcase for a two-night trip."
+}
+]
+},
+{
+"t": "Chris lifted it experimentally.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris lifted it experimentally."
+}
+]
+},
+{
+"t": "“What have you got in here?”",
+"seg": [
+{
+"sp": "chris",
+"t": "What have you got in here?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Justin opened it to reveal carefully arranged outfits, cosmetics, hair products and several purple accessories.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin opened it to reveal carefully arranged outfits, cosmetics, hair products and several purple accessories."
+}
+]
+},
+{
+"t": "“Options.”",
+"seg": [
+{
+"sp": "justin",
+"t": "Options."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Chris pointed at a second bag.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris pointed at a second bag."
+}
+]
+},
+{
+"t": "“And that?”",
+"seg": [
+{
+"sp": "chris",
+"t": "And that?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "“Emergency options.”",
+"seg": [
+{
+"sp": "justin",
+"t": "Emergency options."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Cyberhex appeared with a modest overnight case.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex appeared with a modest overnight case."
+}
+]
+},
+{
+"t": "“Darling, if we get snowed in, you'll be the only one with a complete fashion collection.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Darling, if we get snowed in, you'll be the only one with a complete fashion collection."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Justin nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin nodded."
+}
+]
+},
+{
+"t": "“Exactly.",
+"seg": [
+{
+"sp": "justin",
+"t": "Exactly."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Preparation.”",
+"seg": [
+{
+"sp": "justin",
+"t": "Preparation."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 4,
+"units": [
+{
+"t": "Corey occupied the kitchen, filling a travel cooler with sandwiches, pastries and snacks.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey occupied the kitchen, filling a travel cooler with sandwiches, pastries and snacks."
+}
+]
+},
+{
+"t": "Ivan stood beside him wearing a heavy black winter jacket over his usual dark clothes.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan stood beside him wearing a heavy black winter jacket over his usual dark clothes."
+}
+]
+},
+{
+"t": "“We need emergency rations.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "We need emergency rations."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Corey placed another packet into the cooler.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey placed another packet into the cooler."
+}
+]
+},
+{
+"t": "“Already covered.”",
+"seg": [
+{
+"sp": "corey",
+"t": "Already covered."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ivan inspected it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan inspected it."
+}
+]
+},
+{
+"t": "“What if the journey takes longer?”",
+"seg": [
+{
+"sp": "ivan",
+"t": "What if the journey takes longer?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Corey added two more sandwiches.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey added two more sandwiches."
+}
+]
+},
+{
+"t": "Ryan entered.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan entered."
+}
+]
+},
+{
+"t": "“It's a couple of hours.”",
+"seg": [
+{
+"sp": "corey",
+"t": "It's a couple of hours."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Corey closed the lid.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey closed the lid."
+}
+]
+},
+{
+"t": "“We don't know what could happen.”",
+"seg": [
+{
+"sp": "corey",
+"t": "We don't know what could happen."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ryan looked at the mountain of food.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan looked at the mountain of food."
+}
+]
+},
+{
+"t": "“I know what will happen.",
+"seg": [
+{
+"sp": "ryan",
+"t": "I know what will happen."
+}
+],
+"conf": "beat"
+},
+{
+"t": "You'll eat it.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "You'll eat it."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 5,
+"units": [
+{
+"t": "Englio arrived with Craig and Coma.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio arrived with Craig and Coma."
+}
+]
+},
+{
+"t": "Englio had a sensible overnight bag, Coma carried a portable speaker and his own luggage, and Craig appeared with a backpack and a large empty food container.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio had a sensible overnight bag, Coma carried a portable speaker and his own luggage, and Craig appeared with a backpack and a large empty food container."
+}
+]
+},
+{
+"t": "Wandlewolf, in a fitted cream sweater, slim-fit jeans and winter boots, examined the container.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf, in a fitted cream sweater, slim-fit jeans and winter boots, examined the container."
+}
+]
+},
+{
+"t": "“Seriously?”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "Seriously?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "Craig nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig nodded."
+}
+]
+},
+{
+"t": "“I learned from previous experiences.”",
+"seg": [
+{
+"sp": "craig",
+"t": "I learned from previous experiences."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Englio looked at him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio looked at him."
+}
+]
+},
+{
+"t": "“You learned nothing from previous experiences.”",
+"seg": [
+{
+"sp": "englio",
+"t": "You learned nothing from previous experiences."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Yulia opened the backpack.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia opened the backpack."
+}
+]
+},
+{
+"t": "Inside were clothes, toiletries and a packet of biscuits.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Inside were clothes, toiletries and a packet of biscuits."
+}
+]
+},
+{
+"t": "“At least he remembered socks.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "At least he remembered socks."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig smiled."
+}
+]
+},
+{
+"t": "“I'm evolving.”",
+"seg": [
+{
+"sp": "craig",
+"t": "I'm evolving."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 6,
+"units": [
+{
+"t": "Ryan divided the group between three vehicles, with Chris, Englio and Ryan driving.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan divided the group between three vehicles, with Chris, Englio and Ryan driving."
+}
+]
+},
+{
+"t": "Cyberhex travelled with Chris, Ricky and Justin.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex travelled with Chris, Ricky and Justin."
+}
+]
+},
+{
+"t": "Englio took Craig, Coma and Yulia.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio took Craig, Coma and Yulia."
+}
+]
+},
+{
+"t": "Ryan's vehicle carried Wandlewolf, Vinny, Corey and Ivan.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan's vehicle carried Wandlewolf, Vinny, Corey and Ivan."
+}
+]
+},
+{
+"t": "Everyone had a proper seat and seat belt.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Everyone had a proper seat and seat belt."
+}
+]
+},
+{
+"t": "Luggage was secured before departure.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Luggage was secured before departure."
+}
+]
+},
+{
+"t": "Craig attempted to claim the front passenger seat in Englio's car.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig attempted to claim the front passenger seat in Englio's car."
+}
+]
+},
+{
+"t": "Yulia was already sitting there.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia was already sitting there."
+}
+]
+},
+{
+"t": "“I need to assist with navigation,” Craig explained.",
+"seg": [
+{
+"sp": "craig",
+"t": "I need to assist with navigation,"
+},
+{
+"sp": "narrator",
+"t": "Craig explained."
+}
+],
+"conf": "tag"
+},
+{
+"t": "Englio started the engine.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio started the engine."
+}
+]
+},
+{
+"t": "“That's exactly why you're sitting in the back.”",
+"seg": [
+{
+"sp": "englio",
+"t": "That's exactly why you're sitting in the back."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 7,
+"units": [
+{
+"t": "The convoy left Whispering Pine Manor beneath a pale winter sky.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The convoy left Whispering Pine Manor beneath a pale winter sky."
+}
+]
+},
+{
+"t": "Chris followed the agreed route, Ryan kept the booking address handy, and Englio followed the navigation instructions.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris followed the agreed route, Ryan kept the booking address handy, and Englio followed the navigation instructions."
+}
+]
+},
+{
+"t": "In Englio's car, Coma quietly provided a soundtrack while Craig offered commentary on every roadside landmark.",
+"seg": [
+{
+"sp": "narrator",
+"t": "In Englio's car, Coma quietly provided a soundtrack while Craig offered commentary on every roadside landmark."
+}
+]
+},
+{
+"t": "Yulia eventually handed him a packet of biscuits.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia eventually handed him a packet of biscuits."
+}
+]
+},
+{
+"t": "“Here.",
+"seg": [
+{
+"sp": "yulia",
+"t": "Here."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Occupational therapy.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "Occupational therapy."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Craig accepted it gratefully.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig accepted it gratefully."
+}
+]
+},
+{
+"t": "Englio glanced at the road ahead.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio glanced at the road ahead."
+}
+]
+},
+{
+"t": "“That's the quietest he's been all morning.”",
+"seg": [
+{
+"sp": "englio",
+"t": "That's the quietest he's been all morning."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Coma began a tiny victory fanfare from the back seat.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma began a tiny victory fanfare from the back seat."
+}
+]
+}
+]
+},
+{
+"s": 8,
+"units": [
+{
+"t": "In Ryan's vehicle, Corey opened the cooler before they had even left the surrounding countryside.",
+"seg": [
+{
+"sp": "narrator",
+"t": "In Ryan's vehicle, Corey opened the cooler before they had even left the surrounding countryside."
+}
+]
+},
+{
+"t": "Wandlewolf looked over her shoulder.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf looked over her shoulder."
+}
+]
+},
+{
+"t": "“Those are for the journey.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "Those are for the journey."
+}
+],
+"conf": "beat"
+},
+{
+"t": "“We're on the journey.”",
+"seg": [
+{
+"sp": "corey",
+"t": "We're on the journey."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ivan requested a sandwich.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan requested a sandwich."
+}
+]
+},
+{
+"t": "Corey handed him one.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey handed him one."
+}
+]
+},
+{
+"t": "Vinny tapped a rhythm against his knees.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny tapped a rhythm against his knees."
+}
+]
+},
+{
+"t": "Ryan reminded everyone that the actual driving was his responsibility and that the back-seat orchestra needed to remain quiet enough not to distract him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan reminded everyone that the actual driving was his responsibility and that the back-seat orchestra needed to remain quiet enough not to distract him."
+}
+]
+},
+{
+"t": "Vinny immediately stopped.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny immediately stopped."
+}
+]
+},
+{
+"t": "Wandlewolf turned the conversation towards the lodge.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf turned the conversation towards the lodge."
+}
+]
+},
+{
+"t": "By the time they reached the first planned stop, half the sandwiches had disappeared.",
+"seg": [
+{
+"sp": "narrator",
+"t": "By the time they reached the first planned stop, half the sandwiches had disappeared."
+}
+]
+}
+]
+},
+{
+"s": 9,
+"units": [
+{
+"t": "At a roadside rest area, the three cars parked together.",
+"seg": [
+{
+"sp": "narrator",
+"t": "At a roadside rest area, the three cars parked together."
+}
+]
+},
+{
+"t": "Cyberhex emerged from Chris's vehicle wearing her black-and-crimson winter coat and signature jewellery.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex emerged from Chris's vehicle wearing her black-and-crimson winter coat and signature jewellery."
+}
+]
+},
+{
+"t": "She stretched, then leaned beneath Chris's raised arm for a comfort sniff.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She stretched, then leaned beneath Chris's raised arm for a comfort sniff."
+}
+]
+},
+{
+"t": "“Sixteen.”",
+"seg": [
+{
+"sp": "chris",
+"t": "Sixteen."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Chris smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris smiled."
+}
+]
+},
+{
+"t": "“A travelling inspection.”",
+"seg": [
+{
+"sp": "chris",
+"t": "A travelling inspection."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Justin stepped out behind them, adjusting his hair in the window reflection.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin stepped out behind them, adjusting his hair in the window reflection."
+}
+]
+},
+{
+"t": "Ricky checked his phone, despite knowing that Morticia had no means of contacting him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky checked his phone, despite knowing that Morticia had no means of contacting him."
+}
+]
+},
+{
+"t": "Craig approached with an empty biscuit packet.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig approached with an empty biscuit packet."
+}
+]
+},
+{
+"t": "“We've suffered a supply shortage.”",
+"seg": [
+{
+"sp": "craig",
+"t": "We've suffered a supply shortage."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Yulia pointed towards the waste bin.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia pointed towards the waste bin."
+}
+]
+},
+{
+"t": "“And yet you've survived.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "And yet you've survived."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 10,
+"units": [
+{
+"t": "The final stretch involved narrow rural roads, frosted hedges and quiet wooded hills.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The final stretch involved narrow rural roads, frosted hedges and quiet wooded hills."
+}
+]
+},
+{
+"t": "The group reached the lodge in the early afternoon without incident, although Craig insisted that a brief navigation recalculation had constituted an expedition.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The group reached the lodge in the early afternoon without incident, although Craig insisted that a brief navigation recalculation had constituted an expedition."
+}
+]
+},
+{
+"t": "Ryan parked and checked the address.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan parked and checked the address."
+}
+]
+},
+{
+"t": "The building was a handsome timber-and-stone retreat, with warm windows, a covered terrace and a small clearing surrounded by trees.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The building was a handsome timber-and-stone retreat, with warm windows, a covered terrace and a small clearing surrounded by trees."
+}
+]
+},
+{
+"t": "Cyberhex stepped onto the gravel and smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex stepped onto the gravel and smiled."
+}
+]
+},
+{
+"t": "“Perfect.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Perfect."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ivan inspected the surroundings.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan inspected the surroundings."
+}
+]
+},
+{
+"t": "“Good visibility.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "Good visibility."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Wandlewolf looked at him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf looked at him."
+}
+]
+},
+{
+"t": "“It's a holiday home, not a military outpost.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "It's a holiday home, not a military outpost."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 11,
+"units": [
+{
+"t": "Inside, the lodge smelled of clean wood and freshly prepared linens.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Inside, the lodge smelled of clean wood and freshly prepared linens."
+}
+]
+},
+{
+"t": "A large stone fireplace occupied the living room, and a long table stood beside the kitchen.",
+"seg": [
+{
+"sp": "narrator",
+"t": "A large stone fireplace occupied the living room, and a long table stood beside the kitchen."
+}
+]
+},
+{
+"t": "Ryan distributed the room assignments.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan distributed the room assignments."
+}
+]
+},
+{
+"t": "Cyberhex and the husbands occupied the larger adjoining bedrooms according to the agreed arrangement; the allies had their own rooms or beds.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex and the husbands occupied the larger adjoining bedrooms according to the agreed arrangement; the allies had their own rooms or beds."
+}
+]
+},
+{
+"t": "Justin immediately inspected the mirror in his room.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin immediately inspected the mirror in his room."
+}
+]
+},
+{
+"t": "Corey inspected the refrigerator.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey inspected the refrigerator."
+}
+]
+},
+{
+"t": "Ivan inspected the firewood basket.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan inspected the firewood basket."
+}
+]
+},
+{
+"t": "Ricky inspected the windowsill.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky inspected the windowsill."
+}
+]
+},
+{
+"t": "Craig inspected the kitchen cupboards.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig inspected the kitchen cupboards."
+}
+]
+},
+{
+"t": "Englio stood in the hallway.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio stood in the hallway."
+}
+]
+},
+{
+"t": "“Everyone has priorities, apparently.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Everyone has priorities, apparently."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 12,
+"units": [
+{
+"t": "The first afternoon activity was a gentle winter walk on the marked path near the lodge.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The first afternoon activity was a gentle winter walk on the marked path near the lodge."
+}
+]
+},
+{
+"t": "Everyone put on suitable boots and warm outerwear.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Everyone put on suitable boots and warm outerwear."
+}
+]
+},
+{
+"t": "Yulia and Wandlewolf led the way with Cyberhex, enjoying the crisp air and the quiet trees.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia and Wandlewolf led the way with Cyberhex, enjoying the crisp air and the quiet trees."
+}
+]
+},
+{
+"t": "Ryan carried the route information, while Chris kept the group together.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan carried the route information, while Chris kept the group together."
+}
+]
+},
+{
+"t": "Vinny and Coma invented a walking rhythm.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny and Coma invented a walking rhythm."
+}
+]
+},
+{
+"t": "Corey carried a snack.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey carried a snack."
+}
+]
+},
+{
+"t": "Ivan declared himself rear guard.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan declared himself rear guard."
+}
+]
+},
+{
+"t": "Craig began describing the walk as an expedition into the unknown.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig began describing the walk as an expedition into the unknown."
+}
+]
+},
+{
+"t": "Englio pointed at the signpost.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio pointed at the signpost."
+}
+]
+},
+{
+"t": "“The path is marked.”",
+"seg": [
+{
+"sp": "englio",
+"t": "The path is marked."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Craig nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig nodded."
+}
+]
+},
+{
+"t": "“A highly organized unknown.”",
+"seg": [
+{
+"sp": "craig",
+"t": "A highly organized unknown."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 13,
+"units": [
+{
+"t": "A little farther along the trail, Ricky stopped to admire a particularly beautiful evergreen branch against the winter sky.",
+"seg": [
+{
+"sp": "narrator",
+"t": "A little farther along the trail, Ricky stopped to admire a particularly beautiful evergreen branch against the winter sky."
+}
+]
+},
+{
+"t": "Justin suggested that the colours would look wonderful in the conservatory.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin suggested that the colours would look wonderful in the conservatory."
+}
+]
+},
+{
+"t": "Wandlewolf reminded them to leave the living plants where they belonged.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf reminded them to leave the living plants where they belonged."
+}
+]
+},
+{
+"t": "Ricky took a photograph instead.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky took a photograph instead."
+}
+]
+},
+{
+"t": "Cyberhex approved.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex approved."
+}
+]
+},
+{
+"t": "Meanwhile, Craig attempted to pose dramatically beside a tree for a photograph.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Meanwhile, Craig attempted to pose dramatically beside a tree for a photograph."
+}
+]
+},
+{
+"t": "Yulia took the picture just as he slipped slightly on a patch of frost and caught himself against the trunk.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia took the picture just as he slipped slightly on a patch of frost and caught himself against the trunk."
+}
+]
+},
+{
+"t": "“Perfect,” she said.",
+"seg": [
+{
+"sp": "yulia",
+"t": "Perfect,"
+},
+{
+"sp": "narrator",
+"t": "she said."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Craig straightened.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig straightened."
+}
+]
+},
+{
+"t": "“That was an artistic choice.”",
+"seg": [
+{
+"sp": "craig",
+"t": "That was an artistic choice."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Englio laughed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio laughed."
+}
+]
+},
+{
+"t": "“Of course it was.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Of course it was."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 14,
+"units": [
+{
+"t": "At a viewpoint, the group stopped to enjoy the quiet landscape.",
+"seg": [
+{
+"sp": "narrator",
+"t": "At a viewpoint, the group stopped to enjoy the quiet landscape."
+}
+]
+},
+{
+"t": "The distant hills were softened by winter mist, and the cold air made the trees smell wonderfully fresh.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The distant hills were softened by winter mist, and the cold air made the trees smell wonderfully fresh."
+}
+]
+},
+{
+"t": "Chris stood beside Cyberhex, their coats touching.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris stood beside Cyberhex, their coats touching."
+}
+]
+},
+{
+"t": "She looked at the seven husbands and five friends gathered around her.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She looked at the seven husbands and five friends gathered around her."
+}
+]
+},
+{
+"t": "“This is what I wanted.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "This is what I wanted."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ryan checked that everyone was accounted for.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan checked that everyone was accounted for."
+}
+]
+},
+{
+"t": "Coma lowered his speaker volume.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma lowered his speaker volume."
+}
+]
+},
+{
+"t": "Even Ivan seemed content.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Even Ivan seemed content."
+}
+]
+},
+{
+"t": "Corey opened another snack.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey opened another snack."
+}
+]
+},
+{
+"t": "Craig watched him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig watched him."
+}
+]
+},
+{
+"t": "“How many of those did you bring?”",
+"seg": [
+{
+"sp": "craig",
+"t": "How many of those did you bring?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Corey looked at the packet.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey looked at the packet."
+}
+]
+},
+{
+"t": "“Not enough.”",
+"seg": [
+{
+"sp": "corey",
+"t": "Not enough."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 15,
+"units": [
+{
+"t": "Back at the lodge, Englio and Yulia prepared a simple warming dinner while Wandlewolf and Chris organized the table.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Back at the lodge, Englio and Yulia prepared a simple warming dinner while Wandlewolf and Chris organized the table."
+}
+]
+},
+{
+"t": "Corey helped with the food under supervision.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey helped with the food under supervision."
+}
+]
+},
+{
+"t": "Ivan was entrusted with plates rather than knives.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan was entrusted with plates rather than knives."
+}
+]
+},
+{
+"t": "Justin arranged the napkins, Ricky lit the electric decorative candles and Ryan checked that the fireplace was being used according to the lodge's instructions.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin arranged the napkins, Ricky lit the electric decorative candles and Ryan checked that the fireplace was being used according to the lodge's instructions."
+}
+]
+},
+{
+"t": "Vinny and Coma supplied music at a reasonable volume.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny and Coma supplied music at a reasonable volume."
+}
+]
+},
+{
+"t": "Craig offered to help.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig offered to help."
+}
+]
+},
+{
+"t": "Wandlewolf handed him the cutlery.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf handed him the cutlery."
+}
+]
+},
+{
+"t": "“A task worthy of your experience.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "A task worthy of your experience."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Craig nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig nodded."
+}
+]
+},
+{
+"t": "“Finally, a position with silverware.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Finally, a position with silverware."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 16,
+"units": [
+{
+"t": "Dinner was a comforting stew with bread and a generous selection of snacks.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Dinner was a comforting stew with bread and a generous selection of snacks."
+}
+]
+},
+{
+"t": "Cyberhex sat between Chris and Ricky, listening to the others talk.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex sat between Chris and Ricky, listening to the others talk."
+}
+]
+},
+{
+"t": "Englio explained a seasoning choice to Corey, while Yulia and Wandlewolf discussed the day's photographs.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio explained a seasoning choice to Corey, while Yulia and Wandlewolf discussed the day's photographs."
+}
+]
+},
+{
+"t": "Justin admired the warm lighting.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin admired the warm lighting."
+}
+]
+},
+{
+"t": "Ivan asked whether there would be more bread.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan asked whether there would be more bread."
+}
+]
+},
+{
+"t": "Craig reached towards Englio's plate out of habit.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig reached towards Englio's plate out of habit."
+}
+]
+},
+{
+"t": "Englio moved it away without looking.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio moved it away without looking."
+}
+]
+},
+{
+"t": "The entire table laughed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The entire table laughed."
+}
+]
+},
+{
+"t": "“Even on holiday?”",
+"seg": [
+{
+"sp": "craig",
+"t": "Even on holiday?"
+}
+],
+"conf": "tag"
+},
+{
+"t": "Craig asked.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig asked."
+}
+]
+},
+{
+"t": "Englio nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio nodded."
+}
+]
+},
+{
+"t": "“Especially on holiday.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Especially on holiday."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 17,
+"units": [
+{
+"t": "After dinner, the group gathered by the fireplace.",
+"seg": [
+{
+"sp": "narrator",
+"t": "After dinner, the group gathered by the fireplace."
+}
+]
+},
+{
+"t": "Coma provided a quiet rhythm, Vinny tapped his spoons against his knees and Corey told a story that somehow involved three separate meals.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma provided a quiet rhythm, Vinny tapped his spoons against his knees and Corey told a story that somehow involved three separate meals."
+}
+]
+},
+{
+"t": "Ricky showed Cyberhex his photographs from the walk.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky showed Cyberhex his photographs from the walk."
+}
+]
+},
+{
+"t": "Justin suggested a winter-inspired colour palette.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin suggested a winter-inspired colour palette."
+}
+]
+},
+{
+"t": "Ryan finally put his notebook away.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan finally put his notebook away."
+}
+]
+},
+{
+"t": "Wandlewolf challenged Yulia to a game of cards.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf challenged Yulia to a game of cards."
+}
+]
+},
+{
+"t": "Ivan watched the flames with surprising contentment.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan watched the flames with surprising contentment."
+}
+]
+},
+{
+"t": "Craig leaned towards Englio.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig leaned towards Englio."
+}
+]
+},
+{
+"t": "“This is suspiciously peaceful.”",
+"seg": [
+{
+"sp": "englio",
+"t": "This is suspiciously peaceful."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Englio smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio smiled."
+}
+]
+},
+{
+"t": "“Try not to fix it.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Try not to fix it."
+}
+],
+"conf": "beat"
+},
+{
+"t": "For once, Craig listened.",
+"seg": [
+{
+"sp": "narrator",
+"t": "For once, Craig listened."
+}
+]
+},
+{
+"t": "Later that evening, when the others had drifted towards their rooms, Cyberhex and Chris lingered beside the lodge fireplace.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Later that evening, when the others had drifted towards their rooms, Cyberhex and Chris lingered beside the lodge fireplace."
+}
+]
+},
+{
+"t": "Beyond the windows, the dark woodland lay still.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Beyond the windows, the dark woodland lay still."
+}
+]
+},
+{
+"t": "She slipped her fingers around the collar of his shirt.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She slipped her fingers around the collar of his shirt."
+}
+]
+},
+{
+"t": "“You know, this holiday was supposed to be romantic as well.”",
+"seg": [
+{
+"sp": "chris",
+"t": "You know, this holiday was supposed to be romantic as well."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Chris smiled and drew her closer.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris smiled and drew her closer."
+}
+]
+},
+{
+"t": "“I was hoping you would say that.”",
+"seg": [
+{
+"sp": "chris",
+"t": "I was hoping you would say that."
+}
+],
+"conf": "beat"
+},
+{
+"t": "She kissed him, and he returned the kiss, his arms resting around her waist.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She kissed him, and he returned the kiss, his arms resting around her waist."
+}
+]
+},
+{
+"t": "They lingered together, exchanging slow, affectionate kisses between smiles, until the fire had settled into glowing embers.",
+"seg": [
+{
+"sp": "narrator",
+"t": "They lingered together, exchanging slow, affectionate kisses between smiles, until the fire had settled into glowing embers."
+}
+]
+},
+{
+"t": "Cyberhex rested her forehead against his.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex rested her forehead against his."
+}
+]
+},
+{
+"t": "“Finally.",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Finally."
+}
+],
+"conf": "alt"
+},
+{
+"t": "No interruptions.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "No interruptions."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Chris glanced towards the kitchen.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris glanced towards the kitchen."
+}
+]
+},
+{
+"t": "“We should probably not say that too loudly.”",
+"seg": [
+{
+"sp": "chris",
+"t": "We should probably not say that too loudly."
+}
+],
+"conf": "beat"
+},
+{
+"t": "She laughed softly and kissed him again.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She laughed softly and kissed him again."
+}
+]
+}
+]
+},
+{
+"s": 18,
+"units": [
+{
+"t": "The next morning, Corey discovered that the lodge's refrigerator was still full.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The next morning, Corey discovered that the lodge's refrigerator was still full."
+}
+]
+},
+{
+"t": "He stood before it in silent appreciation.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He stood before it in silent appreciation."
+}
+]
+},
+{
+"t": "Ryan appeared behind him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan appeared behind him."
+}
+]
+},
+{
+"t": "“Don't.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "Don't."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Corey looked offended.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey looked offended."
+}
+]
+},
+{
+"t": "“I was admiring the organization.”",
+"seg": [
+{
+"sp": "corey",
+"t": "I was admiring the organization."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ivan entered with his coffee.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan entered with his coffee."
+}
+]
+},
+{
+"t": "“Emergency rations intact?”",
+"seg": [
+{
+"sp": "ivan",
+"t": "Emergency rations intact?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "“For now,” Ryan replied.",
+"seg": [
+{
+"sp": "ryan",
+"t": "For now,"
+},
+{
+"sp": "narrator",
+"t": "Ryan replied."
+}
+],
+"conf": "tag"
+},
+{
+"t": "Cyberhex arrived in her warm robe with Chris.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex arrived in her warm robe with Chris."
+}
+]
+},
+{
+"t": "She performed her morning comfort sniff and declared that holidays had excellent standards.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She performed her morning comfort sniff and declared that holidays had excellent standards."
+}
+]
+},
+{
+"t": "Justin wandered in with perfectly arranged hair, while Vinny and Coma began a breakfast rhythm.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin wandered in with perfectly arranged hair, while Vinny and Coma began a breakfast rhythm."
+}
+]
+},
+{
+"t": "Wandlewolf appeared at the doorway.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf appeared at the doorway."
+}
+]
+},
+{
+"t": "“Not before coffee.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "Not before coffee."
+}
+],
+"conf": "alt"
+},
+{
+"t": "The musicians obeyed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The musicians obeyed."
+}
+]
+}
+]
+},
+{
+"s": 19,
+"units": [
+{
+"t": "The group spent Sunday making hot drinks, taking photographs and enjoying the lodge.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The group spent Sunday making hot drinks, taking photographs and enjoying the lodge."
+}
+]
+},
+{
+"t": "Yulia and Wandlewolf organized a friendly card tournament, with Englio keeping score.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia and Wandlewolf organized a friendly card tournament, with Englio keeping score."
+}
+]
+},
+{
+"t": "Craig attempted to introduce his alternate-universe strategy from game night and was immediately overruled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig attempted to introduce his alternate-universe strategy from game night and was immediately overruled."
+}
+]
+},
+{
+"t": "Corey and Ivan prepared lunch, while Chris and Ryan helped tidy the kitchen.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey and Ivan prepared lunch, while Chris and Ryan helped tidy the kitchen."
+}
+]
+},
+{
+"t": "Ricky wrote down ideas for the winter garden, and Justin sketched a new outfit.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky wrote down ideas for the winter garden, and Justin sketched a new outfit."
+}
+]
+},
+{
+"t": "Coma and Vinny created a gentle tune inspired by the trip.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma and Vinny created a gentle tune inspired by the trip."
+}
+]
+},
+{
+"t": "Cyberhex listened to the music and decided that the manor needed a proper concert someday.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex listened to the music and decided that the manor needed a proper concert someday."
+}
+]
+}
+]
+},
+{
+"s": 20,
+"units": [
+{
+"t": "In the afternoon, everyone gathered on the covered terrace in winter coats, holding steaming mugs.",
+"seg": [
+{
+"sp": "narrator",
+"t": "In the afternoon, everyone gathered on the covered terrace in winter coats, holding steaming mugs."
+}
+]
+},
+{
+"t": "The woodland beyond the clearing was quiet.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The woodland beyond the clearing was quiet."
+}
+]
+},
+{
+"t": "Cyberhex asked them to stand together for a group photograph.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex asked them to stand together for a group photograph."
+}
+]
+},
+{
+"t": "Ryan set the camera on a stable surface and joined the others before the timer expired.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan set the camera on a stable surface and joined the others before the timer expired."
+}
+]
+},
+{
+"t": "Exactly thirteen friends and family members crowded into the frame, laughing as Craig attempted a dignified expression and Ivan raised his mug like a ceremonial trophy.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Exactly thirteen friends and family members crowded into the frame, laughing as Craig attempted a dignified expression and Ivan raised his mug like a ceremonial trophy."
+}
+]
+},
+{
+"t": "Chris stood beside Cyberhex.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris stood beside Cyberhex."
+}
+]
+},
+{
+"t": "Yulia and Wandlewolf leaned towards each other.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia and Wandlewolf leaned towards each other."
+}
+]
+},
+{
+"t": "Englio shook his head at Craig.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio shook his head at Craig."
+}
+]
+},
+{
+"t": "The photograph captured them exactly as they were: ridiculous, affectionate and happy.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The photograph captured them exactly as they were: ridiculous, affectionate and happy."
+}
+]
+}
+]
+},
+{
+"s": 21,
+"units": [
+{
+"t": "On Monday morning, Ryan organized the departure while everyone packed and checked their rooms.",
+"seg": [
+{
+"sp": "narrator",
+"t": "On Monday morning, Ryan organized the departure while everyone packed and checked their rooms."
+}
+]
+},
+{
+"t": "Justin somehow needed both his original suitcases.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin somehow needed both his original suitcases."
+}
+]
+},
+{
+"t": "Corey emptied the cooler only after sharing the remaining snacks.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey emptied the cooler only after sharing the remaining snacks."
+}
+]
+},
+{
+"t": "Ivan returned every borrowed item to its proper place.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan returned every borrowed item to its proper place."
+}
+]
+},
+{
+"t": "Wandlewolf and Yulia checked the kitchen, Englio secured the luggage and Coma switched off the speaker.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf and Yulia checked the kitchen, Englio secured the luggage and Coma switched off the speaker."
+}
+]
+},
+{
+"t": "Craig held up his empty food container.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig held up his empty food container."
+}
+]
+},
+{
+"t": "“A tragic failure of planning.”",
+"seg": [
+{
+"sp": "craig",
+"t": "A tragic failure of planning."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Cyberhex handed him a wrapped sandwich.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex handed him a wrapped sandwich."
+}
+]
+},
+{
+"t": "“One piece.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "One piece."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Justin burst into laughter.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin burst into laughter."
+}
+]
+},
+{
+"t": "Craig accepted his fate with dignity.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig accepted his fate with dignity."
+}
+]
+}
+]
+},
+{
+"s": 22,
+"units": [
+{
+"t": "The return journey passed without any major incident.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The return journey passed without any major incident."
+}
+]
+},
+{
+"t": "The drivers followed the agreed route, taking a planned rest stop along the way.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The drivers followed the agreed route, taking a planned rest stop along the way."
+}
+]
+},
+{
+"t": "When Whispering Pine Manor finally appeared beyond the trees, Cyberhex felt a familiar sense of relief.",
+"seg": [
+{
+"sp": "narrator",
+"t": "When Whispering Pine Manor finally appeared beyond the trees, Cyberhex felt a familiar sense of relief."
+}
+]
+},
+{
+"t": "The lodge had been wonderful, but the manor was home.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The lodge had been wonderful, but the manor was home."
+}
+]
+},
+{
+"t": "Ricky was the first through the door after the cars were unloaded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky was the first through the door after the cars were unloaded."
+}
+]
+},
+{
+"t": "He hurried to the conservatory and found Morticia exactly where he had left her.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He hurried to the conservatory and found Morticia exactly where he had left her."
+}
+]
+},
+{
+"t": "“I'm back.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "I'm back."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Wandlewolf smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf smiled."
+}
+]
+},
+{
+"t": "“She looks remarkably unsurprised.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "She looks remarkably unsurprised."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ricky inspected the flowers.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky inspected the flowers."
+}
+]
+},
+{
+"t": "“She's very composed.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "She's very composed."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 23,
+"units": [
+{
+"t": "That evening, after the allies departed, Cyberhex and her seven husbands gathered in the drawing room.",
+"seg": [
+{
+"sp": "narrator",
+"t": "That evening, after the allies departed, Cyberhex and her seven husbands gathered in the drawing room."
+}
+]
+},
+{
+"t": "Corey checked the refrigerator, Ryan put away the booking details, Vinny and Justin discussed the photographs, Ivan announced that the holiday had been a strategic success, and Ricky returned from the conservatory.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey checked the refrigerator, Ryan put away the booking details, Vinny and Justin discussed the photographs, Ivan announced that the holiday had been a strategic success, and Ricky returned from the conservatory."
+}
+]
+},
+{
+"t": "Chris stood beside Cyberhex's throne.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris stood beside Cyberhex's throne."
+}
+]
+},
+{
+"t": "She leaned beneath his arm.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She leaned beneath his arm."
+}
+]
+},
+{
+"t": "“Sixteen.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Sixteen."
+}
+],
+"conf": "alt"
+},
+{
+"t": "He smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He smiled."
+}
+]
+},
+{
+"t": "“Worth travelling for?”",
+"seg": [
+{
+"sp": "chris",
+"t": "Worth travelling for?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "“Definitely.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Definitely."
+}
+],
+"conf": "alt"
+},
+{
+"t": "She showed him the group photograph on her phone.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She showed him the group photograph on her phone."
+}
+]
+},
+{
+"t": "“Next time, let's bring music to the manor instead of taking the manor everywhere.”",
+"seg": [
+{
+"sp": "chris",
+"t": "Next time, let's bring music to the manor instead of taking the manor everywhere."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Chris looked at Vinny.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris looked at Vinny."
+}
+]
+},
+{
+"t": "“That sounds dangerous.”",
+"seg": [
+{
+"sp": "chris",
+"t": "That sounds dangerous."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Cyberhex grinned.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex grinned."
+}
+]
+},
+{
+"t": "“Exactly.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Exactly."
+}
+],
+"conf": "beat"
+}
+]
+}
+]
+}

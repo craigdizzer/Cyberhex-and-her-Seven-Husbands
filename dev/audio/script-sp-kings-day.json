@@ -1,0 +1,1405 @@
+{
+"id": "sp-kings-day",
+"scenes": [
+{
+"s": 0,
+"units": [
+{
+"t": "On a bright April morning, Craig arrived at Whispering Pine Manor wearing an orange scarf over his black hoodie.",
+"seg": [
+{
+"sp": "narrator",
+"t": "On a bright April morning, Craig arrived at Whispering Pine Manor wearing an orange scarf over his black hoodie."
+}
+]
+},
+{
+"t": "Cyberhex regarded him from her throne.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex regarded him from her throne."
+}
+]
+},
+{
+"t": "“Have you suffered a wardrobe emergency?”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Have you suffered a wardrobe emergency?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig shook his head.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig shook his head."
+}
+]
+},
+{
+"t": "“It's King's Day.”",
+"seg": [
+{
+"sp": "craig",
+"t": "It's King's Day."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ivan stood immediately.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan stood immediately."
+}
+]
+},
+{
+"t": "“Where's the king?”",
+"seg": [
+{
+"sp": "ivan",
+"t": "Where's the king?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "“Not here.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Not here."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ivan sat down again.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan sat down again."
+}
+]
+}
+]
+},
+{
+"s": 1,
+"units": [
+{
+"t": "Craig explained the Dutch tradition of celebrating with orange clothing, music and street markets.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig explained the Dutch tradition of celebrating with orange clothing, music and street markets."
+}
+]
+},
+{
+"t": "Cyberhex looked down at her black-and-crimson dress.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex looked down at her black-and-crimson dress."
+}
+]
+},
+{
+"t": "“Orange is not in my constitution.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Orange is not in my constitution."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Chris offered her a small orange ribbon.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris offered her a small orange ribbon."
+}
+]
+},
+{
+"t": "She examined it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She examined it."
+}
+]
+},
+{
+"t": "“A diplomatic concession.”",
+"seg": [
+{
+"sp": "chris",
+"t": "A diplomatic concession."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 2,
+"units": [
+{
+"t": "Justin had stronger objections.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin had stronger objections."
+}
+]
+},
+{
+"t": "Orange, in his opinion, required careful negotiations with purple.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Orange, in his opinion, required careful negotiations with purple."
+}
+]
+},
+{
+"t": "Yulia arrived in a contemporary cream top with an orange accessory and demonstrated that the two colours could coexist.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia arrived in a contemporary cream top with an orange accessory and demonstrated that the two colours could coexist."
+}
+]
+},
+{
+"t": "Justin studied her outfit.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin studied her outfit."
+}
+]
+},
+{
+"t": "“Emotionally challenging, but acceptable.”",
+"seg": [
+{
+"sp": "justin",
+"t": "Emotionally challenging, but acceptable."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 3,
+"units": [
+{
+"t": "Wandlewolf brought a cloth shopping bag.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf brought a cloth shopping bag."
+}
+]
+},
+{
+"t": "Englio reminded Craig that they were visiting a public market, not acquiring an empire.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio reminded Craig that they were visiting a public market, not acquiring an empire."
+}
+]
+},
+{
+"t": "Coma checked that his phone was charged for photographs.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma checked that his phone was charged for photographs."
+}
+]
+},
+{
+"t": "Ryan laid out the practical arrangements.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan laid out the practical arrangements."
+}
+]
+},
+{
+"t": "“Stay together in small groups.",
+"seg": [
+{
+"sp": "ryan",
+"t": "Stay together in small groups."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Agree where to meet.",
+"seg": [
+{
+"sp": "ryan",
+"t": "Agree where to meet."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Buy only things you actually want.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "Buy only things you actually want."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Craig nodded at the last instruction with unconvincing enthusiasm.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig nodded at the last instruction with unconvincing enthusiasm."
+}
+]
+}
+]
+},
+{
+"s": 4,
+"units": [
+{
+"t": "At the market, orange flags fluttered above tables of books, toys, clothing and household objects.",
+"seg": [
+{
+"sp": "narrator",
+"t": "At the market, orange flags fluttered above tables of books, toys, clothing and household objects."
+}
+]
+},
+{
+"t": "Music drifted through the streets.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Music drifted through the streets."
+}
+]
+},
+{
+"t": "Cyberhex held Chris's hand as they walked, enjoying the lively atmosphere.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex held Chris's hand as they walked, enjoying the lively atmosphere."
+}
+]
+},
+{
+"t": "Ricky stopped beside a collection of second-hand gardening books.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky stopped beside a collection of second-hand gardening books."
+}
+]
+},
+{
+"t": "Corey stopped beside a food stall.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey stopped beside a food stall."
+}
+]
+},
+{
+"t": "Nobody was surprised.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Nobody was surprised."
+}
+]
+}
+]
+},
+{
+"s": 5,
+"units": [
+{
+"t": "Vinny discovered a little wooden percussion instrument on a stall.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny discovered a little wooden percussion instrument on a stall."
+}
+]
+},
+{
+"t": "He tested it gently with permission, and Coma answered with a quiet rhythm against his own palm.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He tested it gently with permission, and Coma answered with a quiet rhythm against his own palm."
+}
+]
+},
+{
+"t": "The seller smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The seller smiled."
+}
+]
+},
+{
+"t": "Vinny bought the instrument and thanked them.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny bought the instrument and thanked them."
+}
+]
+},
+{
+"t": "Craig suggested a street performance.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig suggested a street performance."
+}
+]
+},
+{
+"t": "Englio pointed towards the busy walkway.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio pointed towards the busy walkway."
+}
+]
+},
+{
+"t": "“Not in the middle of that.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Not in the middle of that."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 6,
+"units": [
+{
+"t": "Justin found a vintage purple brooch.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin found a vintage purple brooch."
+}
+]
+},
+{
+"t": "Wandlewolf helped him examine the clasp.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf helped him examine the clasp."
+}
+]
+},
+{
+"t": "Yulia discovered a lovely small framed print.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia discovered a lovely small framed print."
+}
+]
+},
+{
+"t": "Cyberhex admired both purchases.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex admired both purchases."
+}
+]
+},
+{
+"t": "“Now that's proper treasure hunting.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "Now that's proper treasure hunting."
+}
+],
+"conf": "tag"
+},
+{
+"t": "Ivan called from another table.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan called from another table."
+}
+]
+},
+{
+"t": "“FOUND SOMETHING.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "FOUND SOMETHING."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ryan closed his eyes.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan closed his eyes."
+}
+]
+}
+]
+},
+{
+"s": 7,
+"units": [
+{
+"t": "Ivan stood before a decorative pink garden flamingo with a removable little crown.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan stood before a decorative pink garden flamingo with a removable little crown."
+}
+]
+},
+{
+"t": "He held it carefully.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He held it carefully."
+}
+]
+},
+{
+"t": "“Royal heritage.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "Royal heritage."
+}
+],
+"conf": "beat"
+},
+{
+"t": "The seller explained that it had been a garden decoration.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The seller explained that it had been a garden decoration."
+}
+]
+},
+{
+"t": "Ivan nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan nodded."
+}
+]
+},
+{
+"t": "“A distinguished retirement.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "A distinguished retirement."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Cyberhex laughed and agreed that it would look amusing beside the terrace, not among Ricky's delicate plants.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex laughed and agreed that it would look amusing beside the terrace, not among Ricky's delicate plants."
+}
+]
+}
+]
+},
+{
+"s": 8,
+"units": [
+{
+"t": "Craig attempted to bargain for a box of assorted kitchen utensils.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig attempted to bargain for a box of assorted kitchen utensils."
+}
+]
+},
+{
+"t": "Englio asked which utensils he needed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio asked which utensils he needed."
+}
+]
+},
+{
+"t": "Craig pointed at the box.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig pointed at the box."
+}
+]
+},
+{
+"t": "“Potential.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Potential."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Englio removed a broken plastic lid from the top.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio removed a broken plastic lid from the top."
+}
+]
+},
+{
+"t": "“That's a lid without a container.”",
+"seg": [
+{
+"sp": "englio",
+"t": "That's a lid without a container."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Corey appeared.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey appeared."
+}
+]
+},
+{
+"t": "“Where's the container?”",
+"seg": [
+{
+"sp": "corey",
+"t": "Where's the container?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig looked personally vindicated.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig looked personally vindicated."
+}
+]
+}
+]
+},
+{
+"s": 9,
+"units": [
+{
+"t": "Ryan found a second-hand book about local architecture and bought it after inspecting its condition.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan found a second-hand book about local architecture and bought it after inspecting its condition."
+}
+]
+},
+{
+"t": "Cyberhex tucked her arm through his.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex tucked her arm through his."
+}
+]
+},
+{
+"t": "“Something for you, not for managing us.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Something for you, not for managing us."
+}
+],
+"conf": "beat"
+},
+{
+"t": "He smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He smiled."
+}
+]
+},
+{
+"t": "“A surprisingly pleasant distinction.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "A surprisingly pleasant distinction."
+}
+],
+"conf": "alt"
+},
+{
+"t": "She kissed his cheek before they moved on.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She kissed his cheek before they moved on."
+}
+]
+}
+]
+},
+{
+"s": 10,
+"units": [
+{
+"t": "Ricky bought one gardening book and a small intact ceramic saucer.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky bought one gardening book and a small intact ceramic saucer."
+}
+]
+},
+{
+"t": "He rejected three unnecessary pots.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He rejected three unnecessary pots."
+}
+]
+},
+{
+"t": "Wandlewolf congratulated him on his restraint.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf congratulated him on his restraint."
+}
+]
+},
+{
+"t": "Ricky looked at her.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky looked at her."
+}
+]
+},
+{
+"t": "“Morticia has standards.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "Morticia has standards."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Justin lifted a decorative purple pot.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin lifted a decorative purple pot."
+}
+]
+},
+{
+"t": "“Dave might appreciate this.”",
+"seg": [
+{
+"sp": "justin",
+"t": "Dave might appreciate this."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ricky shook his head.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky shook his head."
+}
+]
+},
+{
+"t": "“Dave has a perfectly good existential crisis already.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "Dave has a perfectly good existential crisis already."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 11,
+"units": [
+{
+"t": "The group regrouped for refreshments.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The group regrouped for refreshments."
+}
+]
+},
+{
+"t": "Corey proudly presented a bag of orange-topped pastries to share.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey proudly presented a bag of orange-topped pastries to share."
+}
+]
+},
+{
+"t": "Ivan placed his flamingo beside his chair.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan placed his flamingo beside his chair."
+}
+]
+},
+{
+"t": "Craig suggested that the flamingo deserved its own seat.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig suggested that the flamingo deserved its own seat."
+}
+]
+},
+{
+"t": "Yulia moved it out of the walkway.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia moved it out of the walkway."
+}
+]
+},
+{
+"t": "“It can stand.",
+"seg": [
+{
+"sp": "yulia",
+"t": "It can stand."
+}
+],
+"conf": "alt"
+},
+{
+"t": "It's a bird.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "It's a bird."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 12,
+"units": [
+{
+"t": "Coma and Vinny experimented with their new little instrument in a quiet seating area, keeping the sound unobtrusive.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma and Vinny experimented with their new little instrument in a quiet seating area, keeping the sound unobtrusive."
+}
+]
+},
+{
+"t": "Chris listened and hummed an original melody.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris listened and hummed an original melody."
+}
+]
+},
+{
+"t": "Cyberhex smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex smiled."
+}
+]
+},
+{
+"t": "“We can't even go shopping without forming a band.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "We can't even go shopping without forming a band."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Englio looked at Craig.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio looked at Craig."
+}
+]
+},
+{
+"t": "“At least they're doing something productive.”",
+"seg": [
+{
+"sp": "englio",
+"t": "At least they're doing something productive."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 13,
+"units": [
+{
+"t": "Craig finally found a small, intact food container with an orange lid.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig finally found a small, intact food container with an orange lid."
+}
+]
+},
+{
+"t": "He held it aloft as if he had discovered a national treasure.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He held it aloft as if he had discovered a national treasure."
+}
+]
+},
+{
+"t": "Wandlewolf inspected the lid.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf inspected the lid."
+}
+]
+},
+{
+"t": "“It actually fits.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "It actually fits."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Craig grinned.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig grinned."
+}
+]
+},
+{
+"t": "“My reputation has been restored.”",
+"seg": [
+{
+"sp": "craig",
+"t": "My reputation has been restored."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Englio shook his head.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio shook his head."
+}
+]
+},
+{
+"t": "“You bought a box.”",
+"seg": [
+{
+"sp": "englio",
+"t": "You bought a box."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 14,
+"units": [
+{
+"t": "Before leaving, Cyberhex bought seven tiny orange paper crowns from a craft stall.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Before leaving, Cyberhex bought seven tiny orange paper crowns from a craft stall."
+}
+]
+},
+{
+"t": "Back at the manor, she distributed them to her husbands.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Back at the manor, she distributed them to her husbands."
+}
+]
+},
+{
+"t": "Ivan accepted his with great ceremony.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan accepted his with great ceremony."
+}
+]
+},
+{
+"t": "Justin tilted his at a fashionable angle.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin tilted his at a fashionable angle."
+}
+]
+},
+{
+"t": "Ricky balanced his on his head without disturbing his hair.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky balanced his on his head without disturbing his hair."
+}
+]
+},
+{
+"t": "Chris looked at Cyberhex.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris looked at Cyberhex."
+}
+]
+},
+{
+"t": "“And yours?”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "And yours?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "She pointed to her throne.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She pointed to her throne."
+}
+]
+},
+{
+"t": "“Permanent appointment.”",
+"seg": [
+{
+"sp": "chris",
+"t": "Permanent appointment."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 15,
+"units": [
+{
+"t": "Yulia and Wandlewolf helped arrange the market finds on the table.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia and Wandlewolf helped arrange the market finds on the table."
+}
+]
+},
+{
+"t": "Craig's container stood beside Vinny's instrument, Ricky's book and Justin's brooch.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig's container stood beside Vinny's instrument, Ricky's book and Justin's brooch."
+}
+]
+},
+{
+"t": "Ryan recorded the expenses only for his own purchases, not the entire household.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan recorded the expenses only for his own purchases, not the entire household."
+}
+]
+},
+{
+"t": "Cyberhex noticed and gave him an approving smile.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex noticed and gave him an approving smile."
+}
+]
+}
+]
+},
+{
+"s": 16,
+"units": [
+{
+"t": "The flamingo received a place on the terrace.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The flamingo received a place on the terrace."
+}
+]
+},
+{
+"t": "Ivan adjusted its crown while Englio checked that it stood securely.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan adjusted its crown while Englio checked that it stood securely."
+}
+]
+},
+{
+"t": "Ricky inspected the distance from the conservatory.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky inspected the distance from the conservatory."
+}
+]
+},
+{
+"t": "“Acceptable.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "Acceptable."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Justin suggested purple sunglasses.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin suggested purple sunglasses."
+}
+]
+},
+{
+"t": "Ivan looked horrified.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan looked horrified."
+}
+]
+},
+{
+"t": "“It's a royal flamingo.”",
+"seg": [
+{
+"sp": "justin",
+"t": "It's a royal flamingo."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 17,
+"units": [
+{
+"t": "Everyone enjoyed a simple supper of shared market treats and food from the kitchen.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Everyone enjoyed a simple supper of shared market treats and food from the kitchen."
+}
+]
+},
+{
+"t": "Cyberhex thanked Craig for introducing them to the celebration.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex thanked Craig for introducing them to the celebration."
+}
+]
+},
+{
+"t": "Craig straightened proudly.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig straightened proudly."
+}
+]
+},
+{
+"t": "“Cultural ambassador.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Cultural ambassador."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Wandlewolf nodded towards the dishes.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf nodded towards the dishes."
+}
+]
+},
+{
+"t": "“Ambassador, your assistance is required.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "Ambassador, your assistance is required."
+}
+],
+"conf": "beat"
+},
+{
+"t": "He stood and carried the plates away.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He stood and carried the plates away."
+}
+]
+}
+]
+},
+{
+"s": 18,
+"units": [
+{
+"t": "Later, after the allies departed, Cyberhex sat beside her seven husbands, her orange ribbon still pinned neatly against her black dress.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Later, after the allies departed, Cyberhex sat beside her seven husbands, her orange ribbon still pinned neatly against her black dress."
+}
+]
+},
+{
+"t": "Chris raised his arm for her customary comfort sniff.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris raised his arm for her customary comfort sniff."
+}
+]
+},
+{
+"t": "“A royal inspection?”",
+"seg": [
+{
+"sp": "chris",
+"t": "A royal inspection?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "“International standards.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "International standards."
+}
+],
+"conf": "alt"
+},
+{
+"t": "She kissed him and rested her head against his shoulder.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She kissed him and rested her head against his shoulder."
+}
+]
+}
+]
+},
+{
+"s": 19,
+"units": [
+{
+"t": "Ivan looked out towards the terrace.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan looked out towards the terrace."
+}
+]
+},
+{
+"t": "The flamingo's crown gleamed in the last light.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The flamingo's crown gleamed in the last light."
+}
+]
+},
+{
+"t": "“A successful royal visit.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "A successful royal visit."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Corey opened the refrigerator and discovered Craig had left his new container behind.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey opened the refrigerator and discovered Craig had left his new container behind."
+}
+]
+},
+{
+"t": "Inside was a note: RESERVED FOR FUTURE DIPLOMATIC SUPPLIES.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Inside was a note: RESERVED FOR FUTURE DIPLOMATIC SUPPLIES."
+}
+]
+},
+{
+"t": "Cyberhex laughed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex laughed."
+}
+]
+},
+{
+"t": "“At least he finally owns a lid.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "At least he finally owns a lid."
+}
+],
+"conf": "alt"
+}
+]
+}
+]
+}

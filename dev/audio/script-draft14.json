@@ -1,0 +1,3226 @@
+{
+"id": "draft14",
+"scenes": [
+{
+"s": 0,
+"units": [
+{
+"t": "A little over two weeks after the winter garden's completion, Friday evening arrived with frost on the gravel driveway and an unusually peaceful drawing room.",
+"seg": [
+{
+"sp": "narrator",
+"t": "A little over two weeks after the winter garden's completion, Friday evening arrived with frost on the gravel driveway and an unusually peaceful drawing room."
+}
+]
+},
+{
+"t": "Cyberhex had arranged snacks, blankets and several board games around the grand oak table.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex had arranged snacks, blankets and several board games around the grand oak table."
+}
+]
+},
+{
+"t": "“A friendly game night,” she announced.",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "A friendly game night,"
+},
+{
+"sp": "narrator",
+"t": "she announced."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ryan looked up from his notebook.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan looked up from his notebook."
+}
+]
+},
+{
+"t": "“Define friendly.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "Define friendly."
+}
+],
+"conf": "beat"
+},
+{
+"t": "“Nobody gets hurt, nobody breaks furniture, and nobody declares war.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Nobody gets hurt, nobody breaks furniture, and nobody declares war."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ivan set down his coffee.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan set down his coffee."
+}
+]
+},
+{
+"t": "“Then what's the point?”",
+"seg": [
+{
+"sp": "ivan",
+"t": "Then what's the point?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Chris smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris smiled."
+}
+]
+},
+{
+"t": "Ricky moved Morticia a little farther from the table.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky moved Morticia a little farther from the table."
+}
+]
+},
+{
+"t": "He had learned that any activity involving all seven husbands required a protective perimeter for the orchid.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He had learned that any activity involving all seven husbands required a protective perimeter for the orchid."
+}
+]
+}
+]
+},
+{
+"s": 1,
+"units": [
+{
+"t": "Cyberhex's invitation had been remarkably simple: bring yourself, your sense of humour and absolutely no grudges from previous games.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex's invitation had been remarkably simple: bring yourself, your sense of humour and absolutely no grudges from previous games."
+}
+]
+},
+{
+"t": "Yulia arrived wearing a fitted wine-red knit dress, black leggings and boots.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia arrived wearing a fitted wine-red knit dress, black leggings and boots."
+}
+]
+},
+{
+"t": "Wandlewolf followed in a fitted forest-green top and slim-fit jeans.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf followed in a fitted forest-green top and slim-fit jeans."
+}
+]
+},
+{
+"t": "They removed their winter coats and inspected the table.",
+"seg": [
+{
+"sp": "narrator",
+"t": "They removed their winter coats and inspected the table."
+}
+]
+},
+{
+"t": "“You've invited Craig, haven't you?”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "You've invited Craig, haven't you?"
+}
+],
+"conf": "tag"
+},
+{
+"t": "Wandlewolf asked.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf asked."
+}
+]
+},
+{
+"t": "Cyberhex nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex nodded."
+}
+]
+},
+{
+"t": "Yulia selected a comfortable chair.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia selected a comfortable chair."
+}
+]
+},
+{
+"t": "“Then the no-grudges rule is already optimistic.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Then the no-grudges rule is already optimistic."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Chris brought them coffee.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris brought them coffee."
+}
+]
+},
+{
+"t": "Ryan silently added a fresh sheet of paper to his notebook.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan silently added a fresh sheet of paper to his notebook."
+}
+]
+}
+]
+},
+{
+"s": 2,
+"units": [
+{
+"t": "Englio, Craig and Coma arrived together.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio, Craig and Coma arrived together."
+}
+]
+},
+{
+"t": "Englio brought snacks, Coma brought a compact speaker, and Craig carried a small notebook labelled TOTALLY LEGITIMATE STRATEGIES.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio brought snacks, Coma brought a compact speaker, and Craig carried a small notebook labelled TOTALLY LEGITIMATE STRATEGIES."
+}
+]
+},
+{
+"t": "Wandlewolf reached for it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf reached for it."
+}
+]
+},
+{
+"t": "Craig held it against his chest.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig held it against his chest."
+}
+]
+},
+{
+"t": "“Confidential.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Confidential."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Englio looked at Cyberhex.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio looked at Cyberhex."
+}
+]
+},
+{
+"t": "“He wrote it in the car.”",
+"seg": [
+{
+"sp": "englio",
+"t": "He wrote it in the car."
+}
+],
+"conf": "beat"
+},
+{
+"t": "“Years of experience condensed into a short document,” Craig explained.",
+"seg": [
+{
+"sp": "craig",
+"t": "Years of experience condensed into a short document,"
+},
+{
+"sp": "narrator",
+"t": "Craig explained."
+}
+],
+"conf": "tag"
+},
+{
+"t": "Yulia raised an eyebrow.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia raised an eyebrow."
+}
+]
+},
+{
+"t": "“How many pages?”",
+"seg": [
+{
+"sp": "yulia",
+"t": "How many pages?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "“Two.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Two."
+}
+],
+"conf": "alt"
+},
+{
+"t": "“And one is the cover,” Englio added.",
+"seg": [
+{
+"sp": "englio",
+"t": "And one is the cover,"
+},
+{
+"sp": "narrator",
+"t": "Englio added."
+}
+],
+"conf": "tag"
+},
+{
+"t": "Coma supplied a musical flourish as Craig took his seat.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma supplied a musical flourish as Craig took his seat."
+}
+]
+}
+]
+},
+{
+"s": 3,
+"units": [
+{
+"t": "The first game involved building an imaginary kingdom using coloured tiles, wooden roads and resource cards.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The first game involved building an imaginary kingdom using coloured tiles, wooden roads and resource cards."
+}
+]
+},
+{
+"t": "Ryan read the rules aloud.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan read the rules aloud."
+}
+]
+},
+{
+"t": "Justin selected the purple pieces.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin selected the purple pieces."
+}
+]
+},
+{
+"t": "Ricky chose black.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky chose black."
+}
+]
+},
+{
+"t": "Ivan took red and announced that his kingdom required strong defences.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan took red and announced that his kingdom required strong defences."
+}
+]
+},
+{
+"t": "Corey examined the illustrated food tokens.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey examined the illustrated food tokens."
+}
+]
+},
+{
+"t": "Vinny stacked his wooden roads into a miniature tower.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny stacked his wooden roads into a miniature tower."
+}
+]
+},
+{
+"t": "Chris selected blue.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris selected blue."
+}
+]
+},
+{
+"t": "Cyberhex reserved the gold pieces and appointed herself ruler of the most attractive territory.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex reserved the gold pieces and appointed herself ruler of the most attractive territory."
+}
+]
+},
+{
+"t": "Englio asked whether everyone understood the rules.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio asked whether everyone understood the rules."
+}
+]
+},
+{
+"t": "Craig raised his hand.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig raised his hand."
+}
+]
+},
+{
+"t": "“Are loopholes considered resources?”",
+"seg": [
+{
+"sp": "craig",
+"t": "Are loopholes considered resources?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ryan took a long breath.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan took a long breath."
+}
+]
+},
+{
+"t": "“No.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "No."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 4,
+"units": [
+{
+"t": "Yulia and Wandlewolf decided to play as independent competitors rather than form an automatic alliance.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia and Wandlewolf decided to play as independent competitors rather than form an automatic alliance."
+}
+]
+},
+{
+"t": "Yulia placed her first settlement beside a valuable trade route.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia placed her first settlement beside a valuable trade route."
+}
+]
+},
+{
+"t": "Wandlewolf quietly secured access to several resources.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf quietly secured access to several resources."
+}
+]
+},
+{
+"t": "Craig looked between their positions.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig looked between their positions."
+}
+]
+},
+{
+"t": "“So we're all friends until the first profitable opportunity?”",
+"seg": [
+{
+"sp": "craig",
+"t": "So we're all friends until the first profitable opportunity?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "Yulia smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia smiled."
+}
+]
+},
+{
+"t": "“Of course.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "Of course."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Wandlewolf placed another road.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf placed another road."
+}
+]
+},
+{
+"t": "“You taught us well.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "You taught us well."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Englio watched the board.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio watched the board."
+}
+]
+},
+{
+"t": "“They were perfectly capable before you arrived.”",
+"seg": [
+{
+"sp": "englio",
+"t": "They were perfectly capable before you arrived."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig nodded."
+}
+]
+},
+{
+"t": "“I'm choosing to interpret that as a compliment.”",
+"seg": [
+{
+"sp": "craig",
+"t": "I'm choosing to interpret that as a compliment."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 5,
+"units": [
+{
+"t": "Ivan had misunderstood the purpose of the wooden roads.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan had misunderstood the purpose of the wooden roads."
+}
+]
+},
+{
+"t": "His pieces formed a defensive circle around one small settlement, with no route connecting it to the rest of the board.",
+"seg": [
+{
+"sp": "narrator",
+"t": "His pieces formed a defensive circle around one small settlement, with no route connecting it to the rest of the board."
+}
+]
+},
+{
+"t": "Corey pointed out that his imaginary citizens would need supplies.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey pointed out that his imaginary citizens would need supplies."
+}
+]
+},
+{
+"t": "Ivan tapped the ring.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan tapped the ring."
+}
+]
+},
+{
+"t": "“They have security.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "They have security."
+}
+],
+"conf": "alt"
+},
+{
+"t": "“They don't have food.”",
+"seg": [
+{
+"sp": "corey",
+"t": "They don't have food."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ivan considered this and proposed an alliance.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan considered this and proposed an alliance."
+}
+]
+},
+{
+"t": "Corey agreed in exchange for grain.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey agreed in exchange for grain."
+}
+]
+},
+{
+"t": "Ricky, meanwhile, created a beautiful symmetrical kingdom with a tiny black wooden tower at its centre.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky, meanwhile, created a beautiful symmetrical kingdom with a tiny black wooden tower at its centre."
+}
+]
+},
+{
+"t": "Ryan admired the design before pointing out that the tower belonged to a different game.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan admired the design before pointing out that the tower belonged to a different game."
+}
+]
+},
+{
+"t": "Ricky removed it reluctantly.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky removed it reluctantly."
+}
+]
+}
+]
+},
+{
+"s": 6,
+"units": [
+{
+"t": "Coma offered to provide a soundtrack for negotiations.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma offered to provide a soundtrack for negotiations."
+}
+]
+},
+{
+"t": "Every successful trade received a cheerful beat, while failed negotiations earned a miniature funeral march.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Every successful trade received a cheerful beat, while failed negotiations earned a miniature funeral march."
+}
+]
+},
+{
+"t": "Vinny began tapping the table in rhythm.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny began tapping the table in rhythm."
+}
+]
+},
+{
+"t": "Justin traded two resource cards for a purple decorative token with no strategic value.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin traded two resource cards for a purple decorative token with no strategic value."
+}
+]
+},
+{
+"t": "“It matches my kingdom.”",
+"seg": [
+{
+"sp": "justin",
+"t": "It matches my kingdom."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Chris laughed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris laughed."
+}
+]
+},
+{
+"t": "Cyberhex agreed that aesthetics mattered.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex agreed that aesthetics mattered."
+}
+]
+},
+{
+"t": "Ryan tried to explain that decoration did not award points.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan tried to explain that decoration did not award points."
+}
+]
+},
+{
+"t": "Justin held up his token.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin held up his token."
+}
+]
+},
+{
+"t": "“It awards emotional points.”",
+"seg": [
+{
+"sp": "vinny",
+"t": "It awards emotional points."
+}
+],
+"conf": "tag"
+},
+{
+"t": "Vinny immediately asked whether emotional points were transferable.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny immediately asked whether emotional points were transferable."
+}
+]
+},
+{
+"t": "Ryan refused to answer.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan refused to answer."
+}
+]
+}
+]
+},
+{
+"s": 7,
+"units": [
+{
+"t": "Craig offered Englio a deal involving two resource cards and a promise of future assistance.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig offered Englio a deal involving two resource cards and a promise of future assistance."
+}
+]
+},
+{
+"t": "Englio examined the board and declined.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio examined the board and declined."
+}
+]
+},
+{
+"t": "Craig added another card.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig added another card."
+}
+]
+},
+{
+"t": "Englio declined again.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio declined again."
+}
+]
+},
+{
+"t": "“You're trying to make me fund a road that blocks Yulia.”",
+"seg": [
+{
+"sp": "englio",
+"t": "You're trying to make me fund a road that blocks Yulia."
+}
+],
+"conf": "alt"
+},
+{
+"t": "“I'm creating infrastructure.”",
+"seg": [
+{
+"sp": "craig",
+"t": "I'm creating infrastructure."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Yulia leaned over the table.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia leaned over the table."
+}
+]
+},
+{
+"t": "“Try it.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "Try it."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig reconsidered his route.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig reconsidered his route."
+}
+]
+},
+{
+"t": "Wandlewolf offered Englio a fair trade, which he accepted immediately.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf offered Englio a fair trade, which he accepted immediately."
+}
+]
+},
+{
+"t": "Craig looked personally betrayed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig looked personally betrayed."
+}
+]
+},
+{
+"t": "Englio shrugged.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio shrugged."
+}
+]
+},
+{
+"t": "“She has an actual business plan.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "She has an actual business plan."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Coma played the sound of a tiny cash register.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma played the sound of a tiny cash register."
+}
+]
+}
+]
+},
+{
+"s": 8,
+"units": [
+{
+"t": "Cyberhex noticed that Chris was quietly accumulating points while everyone else argued.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex noticed that Chris was quietly accumulating points while everyone else argued."
+}
+]
+},
+{
+"t": "“You're suspiciously good at this.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "You're suspiciously good at this."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Chris smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris smiled."
+}
+]
+},
+{
+"t": "“I'm following the rules.”",
+"seg": [
+{
+"sp": "chris",
+"t": "I'm following the rules."
+}
+],
+"conf": "beat"
+},
+{
+"t": "She leaned beneath his raised arm for a comfort sniff.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She leaned beneath his raised arm for a comfort sniff."
+}
+]
+},
+{
+"t": "“Fifteen.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Fifteen."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Chris looked at the board.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris looked at the board."
+}
+]
+},
+{
+"t": "“Does that count towards my score?”",
+"seg": [
+{
+"sp": "chris",
+"t": "Does that count towards my score?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "“Different department.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Different department."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Across the table, Craig demanded clarification about the scoring system.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Across the table, Craig demanded clarification about the scoring system."
+}
+]
+},
+{
+"t": "Wandlewolf told him that he was not eligible for that department.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf told him that he was not eligible for that department."
+}
+]
+},
+{
+"t": "Ryan finally put his head in his hands.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan finally put his head in his hands."
+}
+]
+},
+{
+"t": "The first round had not yet finished.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The first round had not yet finished."
+}
+]
+}
+]
+},
+{
+"s": 9,
+"units": [
+{
+"t": "Wandlewolf won the kingdom game by completing a carefully planned network of routes.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf won the kingdom game by completing a carefully planned network of routes."
+}
+]
+},
+{
+"t": "Yulia finished a close second.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia finished a close second."
+}
+]
+},
+{
+"t": "Englio congratulated them both, and Chris revealed that he had been one turn away from catching up.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio congratulated them both, and Chris revealed that he had been one turn away from catching up."
+}
+]
+},
+{
+"t": "Ivan admired his impregnable but economically unsuccessful settlement.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan admired his impregnable but economically unsuccessful settlement."
+}
+]
+},
+{
+"t": "Corey had used most of his resources in trades for food tokens.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey had used most of his resources in trades for food tokens."
+}
+]
+},
+{
+"t": "Justin's purple kingdom looked magnificent and scored very little.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin's purple kingdom looked magnificent and scored very little."
+}
+]
+},
+{
+"t": "Ricky's kingdom remained beautiful.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky's kingdom remained beautiful."
+}
+]
+},
+{
+"t": "Craig opened his notebook.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig opened his notebook."
+}
+]
+},
+{
+"t": "“I was pursuing a long-term strategy.”",
+"seg": [
+{
+"sp": "craig",
+"t": "I was pursuing a long-term strategy."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Wandlewolf smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf smiled."
+}
+]
+},
+{
+"t": "“The game ended.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "The game ended."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig closed it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig closed it."
+}
+]
+},
+{
+"t": "“Very long-term.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Very long-term."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 10,
+"units": [
+{
+"t": "The second game involved guessing unusual words from drawings.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The second game involved guessing unusual words from drawings."
+}
+]
+},
+{
+"t": "Cyberhex divided everyone into two teams of six, keeping herself as host and timekeeper.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex divided everyone into two teams of six, keeping herself as host and timekeeper."
+}
+]
+},
+{
+"t": "Yulia, Ricky, Corey, Coma, Chris and Craig formed one team; Wandlewolf, Ryan, Justin, Vinny, Ivan and Englio formed the other.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia, Ricky, Corey, Coma, Chris and Craig formed one team; Wandlewolf, Ryan, Justin, Vinny, Ivan and Englio formed the other."
+}
+]
+},
+{
+"t": "Ryan checked the rules.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan checked the rules."
+}
+]
+},
+{
+"t": "Cyberhex held up the timer.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex held up the timer."
+}
+]
+},
+{
+"t": "“No talking while drawing.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "No talking while drawing."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Craig nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig nodded."
+}
+]
+},
+{
+"t": "“Can I communicate through expressive disappointment?”",
+"seg": [
+{
+"sp": "craig",
+"t": "Can I communicate through expressive disappointment?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "“No.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "No."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Coma began an exaggerated countdown, and both teams leaned forward.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma began an exaggerated countdown, and both teams leaned forward."
+}
+]
+}
+]
+},
+{
+"s": 11,
+"units": [
+{
+"t": "Ricky drew a magnificent Gothic archway, intricate shadows and what appeared to be a small gravestone.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky drew a magnificent Gothic archway, intricate shadows and what appeared to be a small gravestone."
+}
+]
+},
+{
+"t": "His teammates guessed cathedral, crypt, cemetery and haunted mansion.",
+"seg": [
+{
+"sp": "narrator",
+"t": "His teammates guessed cathedral, crypt, cemetery and haunted mansion."
+}
+]
+},
+{
+"t": "Ricky shook his head frantically.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky shook his head frantically."
+}
+]
+},
+{
+"t": "Corey shouted “ORCHID!”",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey shouted"
+},
+{
+"sp": "corey",
+"t": "ORCHID!"
+}
+],
+"conf": "tag"
+},
+{
+"t": "just as the timer expired.",
+"seg": [
+{
+"sp": "narrator",
+"t": "just as the timer expired."
+}
+]
+},
+{
+"t": "The answer was greenhouse.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The answer was greenhouse."
+}
+]
+},
+{
+"t": "Ricky looked disappointed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky looked disappointed."
+}
+]
+},
+{
+"t": "“I thought the architectural detail made it obvious.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "I thought the architectural detail made it obvious."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Yulia held up the drawing.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia held up the drawing."
+}
+]
+},
+{
+"t": "“You drew a funeral home.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "You drew a funeral home."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Cyberhex laughed so hard she had to reset the timer.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex laughed so hard she had to reset the timer."
+}
+]
+},
+{
+"t": "Ricky insisted the drawing was going into his conservatory planning folder.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky insisted the drawing was going into his conservatory planning folder."
+}
+]
+}
+]
+},
+{
+"s": 12,
+"units": [
+{
+"t": "Ivan's word was flamingo.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan's word was flamingo."
+}
+]
+},
+{
+"t": "He drew a long-legged bird with an impressive helmet and something resembling an axe.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He drew a long-legged bird with an impressive helmet and something resembling an axe."
+}
+]
+},
+{
+"t": "His team immediately shouted “IVAN!”",
+"seg": [
+{
+"sp": "narrator",
+"t": "His team immediately shouted"
+},
+{
+"sp": "ivan",
+"t": "IVAN!"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Englio then guessed flamingo, winning the round.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio then guessed flamingo, winning the round."
+}
+]
+},
+{
+"t": "Craig applauded enthusiastically.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig applauded enthusiastically."
+}
+]
+},
+{
+"t": "“An astonishingly accurate self-portrait.”",
+"seg": [
+{
+"sp": "craig",
+"t": "An astonishingly accurate self-portrait."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ivan held the drawing up.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan held the drawing up."
+}
+]
+},
+{
+"t": "“It's a bird.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "It's a bird."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Wandlewolf pointed at the helmet.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf pointed at the helmet."
+}
+]
+},
+{
+"t": "“A heavily armed bird.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "A heavily armed bird."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Cyberhex awarded the point.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex awarded the point."
+}
+]
+},
+{
+"t": "Ivan carefully folded the drawing and put it in his pocket.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan carefully folded the drawing and put it in his pocket."
+}
+]
+},
+{
+"t": "“For future reference.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "For future reference."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 13,
+"units": [
+{
+"t": "Yulia drew a pancake flying towards a man's shoulder.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia drew a pancake flying towards a man's shoulder."
+}
+]
+},
+{
+"t": "Corey guessed breakfast, Chris guessed kitchen accident, and Coma immediately shouted Craig.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey guessed breakfast, Chris guessed kitchen accident, and Coma immediately shouted Craig."
+}
+]
+},
+{
+"t": "The actual word was disaster.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The actual word was disaster."
+}
+]
+},
+{
+"t": "Craig looked offended.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig looked offended."
+}
+]
+},
+{
+"t": "“Why am I the visual definition of disaster?”",
+"seg": [
+{
+"sp": "craig",
+"t": "Why am I the visual definition of disaster?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "Yulia smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia smiled."
+}
+]
+},
+{
+"t": "“You made the reference material very accessible.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "You made the reference material very accessible."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Wandlewolf laughed from the other team.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf laughed from the other team."
+}
+]
+},
+{
+"t": "Englio tapped the table.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio tapped the table."
+}
+]
+},
+{
+"t": "“Technically, she's not wrong.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "Technically, she's not wrong."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig attempted to appeal the drawing.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig attempted to appeal the drawing."
+}
+]
+},
+{
+"t": "Cyberhex refused.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex refused."
+}
+]
+},
+{
+"t": "“It's excellent documentary art.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "It's excellent documentary art."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 14,
+"units": [
+{
+"t": "Justin's word was rainbow.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin's word was rainbow."
+}
+]
+},
+{
+"t": "His drawing contained pink, purple and a tiny black cloud.",
+"seg": [
+{
+"sp": "narrator",
+"t": "His drawing contained pink, purple and a tiny black cloud."
+}
+]
+},
+{
+"t": "Vinny guessed Justin's wardrobe.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny guessed Justin's wardrobe."
+}
+]
+},
+{
+"t": "Wandlewolf guessed a sunset.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf guessed a sunset."
+}
+]
+},
+{
+"t": "Ryan stared at the image.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan stared at the image."
+}
+]
+},
+{
+"t": "“Where are the other colours?”",
+"seg": [
+{
+"sp": "ryan",
+"t": "Where are the other colours?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "Justin pointed at the pink.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin pointed at the pink."
+}
+]
+},
+{
+"t": "“The important ones are there.”",
+"seg": [
+{
+"sp": "justin",
+"t": "The important ones are there."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Englio finally guessed rainbow before the timer expired.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio finally guessed rainbow before the timer expired."
+}
+]
+},
+{
+"t": "Cyberhex awarded the point.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex awarded the point."
+}
+]
+},
+{
+"t": "Justin added another purple line to the drawing.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin added another purple line to the drawing."
+}
+]
+},
+{
+"t": "“Now it's finished.”",
+"seg": [
+{
+"sp": "justin",
+"t": "Now it's finished."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Vinny looked at him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny looked at him."
+}
+]
+},
+{
+"t": "“Emotionally?”",
+"seg": [
+{
+"sp": "vinny",
+"t": "Emotionally?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Justin nodded solemnly.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin nodded solemnly."
+}
+]
+}
+]
+},
+{
+"s": 15,
+"units": [
+{
+"t": "The next game required each player to act out a word without speaking.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The next game required each player to act out a word without speaking."
+}
+]
+},
+{
+"t": "Coma received the word vacuum cleaner and performed such a convincing silent imitation that everyone guessed it immediately.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma received the word vacuum cleaner and performed such a convincing silent imitation that everyone guessed it immediately."
+}
+]
+},
+{
+"t": "Vinny followed with an imaginary drummer who looked suspiciously like himself.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny followed with an imaginary drummer who looked suspiciously like himself."
+}
+]
+},
+{
+"t": "Corey was assigned refrigerator and responded by opening an invisible door, looking inside and collapsing in despair.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey was assigned refrigerator and responded by opening an invisible door, looking inside and collapsing in despair."
+}
+]
+},
+{
+"t": "Cyberhex shouted the answer before anyone else.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex shouted the answer before anyone else."
+}
+]
+},
+{
+"t": "Chris laughed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris laughed."
+}
+]
+},
+{
+"t": "Corey pointed towards the kitchen.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey pointed towards the kitchen."
+}
+]
+},
+{
+"t": "“It's not acting.",
+"seg": [
+{
+"sp": "corey",
+"t": "It's not acting."
+}
+],
+"conf": "alt"
+},
+{
+"t": "It's trauma.”",
+"seg": [
+{
+"sp": "corey",
+"t": "It's trauma."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ryan checked that the timer was still running.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan checked that the timer was still running."
+}
+]
+}
+]
+},
+{
+"s": 16,
+"units": [
+{
+"t": "Chris received the word perfume.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris received the word perfume."
+}
+]
+},
+{
+"t": "He pretended to spray his wrist, but Cyberhex immediately called out “Comfort sniff!”",
+"seg": [
+{
+"sp": "narrator",
+"t": "He pretended to spray his wrist, but Cyberhex immediately called out"
+},
+{
+"sp": "cyberhex",
+"t": "Comfort sniff!"
+}
+],
+"conf": "tag"
+},
+{
+"t": "The entire room burst into laughter.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The entire room burst into laughter."
+}
+]
+},
+{
+"t": "Chris tried again.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris tried again."
+}
+]
+},
+{
+"t": "Yulia finally guessed perfume.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia finally guessed perfume."
+}
+]
+},
+{
+"t": "Cyberhex awarded the point with considerable reluctance.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex awarded the point with considerable reluctance."
+}
+]
+},
+{
+"t": "“Mine was a better answer.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Mine was a better answer."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Wandlewolf pointed at the card.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf pointed at the card."
+}
+]
+},
+{
+"t": "“Unfortunately, the card disagrees.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "Unfortunately, the card disagrees."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig started to suggest an alternative charades category.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig started to suggest an alternative charades category."
+}
+]
+},
+{
+"t": "Englio raised one finger.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio raised one finger."
+}
+]
+},
+{
+"t": "Craig stopped.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig stopped."
+}
+]
+},
+{
+"t": "Coma supplied a brief drumroll for the successfully prevented disaster.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma supplied a brief drumroll for the successfully prevented disaster."
+}
+]
+}
+]
+},
+{
+"s": 17,
+"units": [
+{
+"t": "Ryan announced a short break, during which Corey and Englio organized the snacks.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan announced a short break, during which Corey and Englio organized the snacks."
+}
+]
+},
+{
+"t": "Yulia and Wandlewolf compared their strategies over coffee.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia and Wandlewolf compared their strategies over coffee."
+}
+]
+},
+{
+"t": "Justin admired his decorative purple token, Ivan showed Ricky his flamingo drawing, and Vinny asked Coma whether a board game could have a theme song.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin admired his decorative purple token, Ivan showed Ricky his flamingo drawing, and Vinny asked Coma whether a board game could have a theme song."
+}
+]
+},
+{
+"t": "Cyberhex sat beside Chris and watched everyone talking.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex sat beside Chris and watched everyone talking."
+}
+]
+},
+{
+"t": "For all their competitiveness, the group was enjoying itself.",
+"seg": [
+{
+"sp": "narrator",
+"t": "For all their competitiveness, the group was enjoying itself."
+}
+]
+},
+{
+"t": "Then Craig discovered the last spring roll on the snack tray.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Then Craig discovered the last spring roll on the snack tray."
+}
+]
+},
+{
+"t": "Every conversation stopped simultaneously.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Every conversation stopped simultaneously."
+}
+]
+},
+{
+"t": "“What?”",
+"seg": [
+{
+"sp": "craig",
+"t": "What?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "he asked.",
+"seg": [
+{
+"sp": "narrator",
+"t": "he asked."
+}
+]
+},
+{
+"t": "Corey reached it first.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey reached it first."
+}
+]
+},
+{
+"t": "“Nothing.”",
+"seg": [
+{
+"sp": "corey",
+"t": "Nothing."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig sighed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig sighed."
+}
+]
+},
+{
+"t": "“The surveillance in this house is incredible.”",
+"seg": [
+{
+"sp": "craig",
+"t": "The surveillance in this house is incredible."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 18,
+"units": [
+{
+"t": "The final game was a fictional mystery involving a missing jewel, a collection of illustrated rooms and several absurd suspects.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The final game was a fictional mystery involving a missing jewel, a collection of illustrated rooms and several absurd suspects."
+}
+]
+},
+{
+"t": "Ryan distributed the cards and explained that the answer could only be established from evidence.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan distributed the cards and explained that the answer could only be established from evidence."
+}
+]
+},
+{
+"t": "Craig immediately accused Ivan.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig immediately accused Ivan."
+}
+]
+},
+{
+"t": "“Why?”",
+"seg": [
+{
+"sp": "ivan",
+"t": "Why?"
+}
+],
+"conf": "tag"
+},
+{
+"t": "Ivan demanded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan demanded."
+}
+]
+},
+{
+"t": "“You're holding a red piece.”",
+"seg": [
+{
+"sp": "craig",
+"t": "You're holding a red piece."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ryan shook his head.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan shook his head."
+}
+]
+},
+{
+"t": "“That's your own piece.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "That's your own piece."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig looked at it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig looked at it."
+}
+]
+},
+{
+"t": "“I've been framed.”",
+"seg": [
+{
+"sp": "craig",
+"t": "I've been framed."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Wandlewolf quietly began recording the cards she had seen.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf quietly began recording the cards she had seen."
+}
+]
+},
+{
+"t": "Yulia watched everyone's reactions.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia watched everyone's reactions."
+}
+]
+},
+{
+"t": "Englio took the game seriously enough to become genuinely formidable.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio took the game seriously enough to become genuinely formidable."
+}
+]
+}
+]
+},
+{
+"s": 19,
+"units": [
+{
+"t": "Ricky's suspect sheet was immaculate.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky's suspect sheet was immaculate."
+}
+]
+},
+{
+"t": "He had drawn tiny architectural sketches of the imaginary rooms, while Justin had highlighted the clues in purple.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He had drawn tiny architectural sketches of the imaginary rooms, while Justin had highlighted the clues in purple."
+}
+]
+},
+{
+"t": "Vinny kept forgetting whose turn it was because he was inventing a suspense rhythm with Coma.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny kept forgetting whose turn it was because he was inventing a suspense rhythm with Coma."
+}
+]
+},
+{
+"t": "Corey repeatedly questioned whether the fictional kitchen contained real snacks.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey repeatedly questioned whether the fictional kitchen contained real snacks."
+}
+]
+},
+{
+"t": "Chris quietly gathered information.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris quietly gathered information."
+}
+]
+},
+{
+"t": "Ivan accused the imaginary gardener on the grounds that Dave the empty pot looked suspicious.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan accused the imaginary gardener on the grounds that Dave the empty pot looked suspicious."
+}
+]
+},
+{
+"t": "Cyberhex reminded him that Dave was not a suspect.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex reminded him that Dave was not a suspect."
+}
+]
+},
+{
+"t": "Ivan considered this.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan considered this."
+}
+]
+},
+{
+"t": "“Then he's an excellent criminal.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "Then he's an excellent criminal."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 20,
+"units": [
+{
+"t": "Halfway through the mystery, Craig announced that he had solved the case.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Halfway through the mystery, Craig announced that he had solved the case."
+}
+]
+},
+{
+"t": "He presented a dramatic explanation involving the conservatory, an ornamental spoon and an elaborate alliance between two fictional suspects.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He presented a dramatic explanation involving the conservatory, an ornamental spoon and an elaborate alliance between two fictional suspects."
+}
+]
+},
+{
+"t": "Ryan opened the rules booklet.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan opened the rules booklet."
+}
+]
+},
+{
+"t": "“The spoon isn't one of the possible objects.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "The spoon isn't one of the possible objects."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Craig looked at Vinny.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig looked at Vinny."
+}
+]
+},
+{
+"t": "“Then why is he holding two?”",
+"seg": [
+{
+"sp": "craig",
+"t": "Then why is he holding two?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Vinny raised his wooden spoons.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny raised his wooden spoons."
+}
+]
+},
+{
+"t": "“Musical purposes.”",
+"seg": [
+{
+"sp": "vinny",
+"t": "Musical purposes."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Englio stared at Craig.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio stared at Craig."
+}
+]
+},
+{
+"t": "“You're confusing the game with the room you're sitting in.”",
+"seg": [
+{
+"sp": "englio",
+"t": "You're confusing the game with the room you're sitting in."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Yulia laughed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia laughed."
+}
+]
+},
+{
+"t": "Wandlewolf calmly made another note.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf calmly made another note."
+}
+]
+},
+{
+"t": "Craig returned to his cards.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig returned to his cards."
+}
+]
+}
+]
+},
+{
+"s": 21,
+"units": [
+{
+"t": "Cyberhex began questioning the suspects in a theatrical detective voice.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex began questioning the suspects in a theatrical detective voice."
+}
+]
+},
+{
+"t": "Chris played along, delivering every response with the seriousness of a Gothic crime drama.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris played along, delivering every response with the seriousness of a Gothic crime drama."
+}
+]
+},
+{
+"t": "Justin insisted that the missing jewel was probably purple.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin insisted that the missing jewel was probably purple."
+}
+]
+},
+{
+"t": "Ricky suggested that the conservatory was too beautiful to be a crime scene.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky suggested that the conservatory was too beautiful to be a crime scene."
+}
+]
+},
+{
+"t": "Corey suspected the fictional cook.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey suspected the fictional cook."
+}
+]
+},
+{
+"t": "Ivan suspected everyone except himself.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan suspected everyone except himself."
+}
+]
+},
+{
+"t": "Coma played a suspenseful rhythm.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma played a suspenseful rhythm."
+}
+]
+},
+{
+"t": "Ryan reminded the players that evidence was more useful than personality analysis.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan reminded the players that evidence was more useful than personality analysis."
+}
+]
+},
+{
+"t": "Wandlewolf looked at Yulia.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf looked at Yulia."
+}
+]
+},
+{
+"t": "“I think I know.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "I think I know."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Yulia smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia smiled."
+}
+]
+},
+{
+"t": "“So do I.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "So do I."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 22,
+"units": [
+{
+"t": "Wandlewolf made her final accusation first, correctly identifying the fictional culprit, room and object.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf made her final accusation first, correctly identifying the fictional culprit, room and object."
+}
+]
+},
+{
+"t": "Yulia revealed that she had reached the same conclusion but had been waiting for one last confirmation.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia revealed that she had reached the same conclusion but had been waiting for one last confirmation."
+}
+]
+},
+{
+"t": "Englio congratulated them.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio congratulated them."
+}
+]
+},
+{
+"t": "Ryan looked relieved.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan looked relieved."
+}
+]
+},
+{
+"t": "Craig opened his notebook.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig opened his notebook."
+}
+]
+},
+{
+"t": "“My theory was also correct in an alternate universe.”",
+"seg": [
+{
+"sp": "craig",
+"t": "My theory was also correct in an alternate universe."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Chris laughed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris laughed."
+}
+]
+},
+{
+"t": "Ivan demanded a rematch.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan demanded a rematch."
+}
+]
+},
+{
+"t": "Cyberhex raised her golden scorecard.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex raised her golden scorecard."
+}
+]
+},
+{
+"t": "“Fifteen points for Wandlewolf, fourteen for Yulia, and one for Craig's alternate universe.”",
+"seg": [
+{
+"sp": "chris",
+"t": "Fifteen points for Wandlewolf, fourteen for Yulia, and one for Craig's alternate universe."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig stared at the scorecard.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig stared at the scorecard."
+}
+]
+},
+{
+"t": "“At least it exists.”",
+"seg": [
+{
+"sp": "craig",
+"t": "At least it exists."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 23,
+"units": [
+{
+"t": "As the games were packed away, Ricky discovered that one black wooden token was missing.",
+"seg": [
+{
+"sp": "narrator",
+"t": "As the games were packed away, Ricky discovered that one black wooden token was missing."
+}
+]
+},
+{
+"t": "The entire room instinctively looked at Craig.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The entire room instinctively looked at Craig."
+}
+]
+},
+{
+"t": "“Again?”",
+"seg": [
+{
+"sp": "craig",
+"t": "Again?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "he protested.",
+"seg": [
+{
+"sp": "narrator",
+"t": "he protested."
+}
+]
+},
+{
+"t": "Englio checked the floor.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio checked the floor."
+}
+]
+},
+{
+"t": "Yulia looked beneath the table.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia looked beneath the table."
+}
+]
+},
+{
+"t": "Wandlewolf found the piece balanced on the edge of Justin's purple token collection.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf found the piece balanced on the edge of Justin's purple token collection."
+}
+]
+},
+{
+"t": "Justin examined it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin examined it."
+}
+]
+},
+{
+"t": "“It matched.”",
+"seg": [
+{
+"sp": "justin",
+"t": "It matched."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ricky retrieved it with dignity.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky retrieved it with dignity."
+}
+]
+},
+{
+"t": "Craig raised both hands.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig raised both hands."
+}
+]
+},
+{
+"t": "“A second successful acquittal!”",
+"seg": [
+{
+"sp": "craig",
+"t": "A second successful acquittal!"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Cyberhex smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex smiled."
+}
+]
+},
+{
+"t": "“Congratulations.",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Congratulations."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Your reputation is now slightly less terrible.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Your reputation is now slightly less terrible."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Coma supplied a triumphant fanfare.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma supplied a triumphant fanfare."
+}
+]
+}
+]
+},
+{
+"s": 24,
+"units": [
+{
+"t": "The allies collected their winter coats shortly before midnight.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The allies collected their winter coats shortly before midnight."
+}
+]
+},
+{
+"t": "Cyberhex handed Wandlewolf a small paper crown made from spare game-night decorations.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex handed Wandlewolf a small paper crown made from spare game-night decorations."
+}
+]
+},
+{
+"t": "Yulia promised a rematch.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia promised a rematch."
+}
+]
+},
+{
+"t": "Englio gathered the snack containers, and Coma offered to compose an official victory theme.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio gathered the snack containers, and Coma offered to compose an official victory theme."
+}
+]
+},
+{
+"t": "Craig attempted to reclaim his confidential strategy notebook.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig attempted to reclaim his confidential strategy notebook."
+}
+]
+},
+{
+"t": "Wandlewolf handed it back with a third page added.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf handed it back with a third page added."
+}
+]
+},
+{
+"t": "It read: STEP ONE: READ THE RULES.",
+"seg": [
+{
+"sp": "narrator",
+"t": "It read: STEP ONE: READ THE RULES."
+}
+]
+},
+{
+"t": "Craig inspected the addition.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig inspected the addition."
+}
+]
+},
+{
+"t": "“Harsh, but professionally presented.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Harsh, but professionally presented."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Englio opened the door.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio opened the door."
+}
+]
+},
+{
+"t": "“Next time, I'm coming alone.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Next time, I'm coming alone."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig laughed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig laughed."
+}
+]
+},
+{
+"t": "“You keep saying that.”",
+"seg": [
+{
+"sp": "craig",
+"t": "You keep saying that."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 25,
+"units": [
+{
+"t": "Cyberhex and her seven husbands gathered around the fireplace after the guests had departed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex and her seven husbands gathered around the fireplace after the guests had departed."
+}
+]
+},
+{
+"t": "Ryan put the games away.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan put the games away."
+}
+]
+},
+{
+"t": "Ivan proudly displayed his flamingo drawing.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan proudly displayed his flamingo drawing."
+}
+]
+},
+{
+"t": "Ricky checked on Morticia.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky checked on Morticia."
+}
+]
+},
+{
+"t": "Justin organized his purple pieces, Vinny and Corey debated the evening's snacks, and Chris stood beside Cyberhex's throne.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin organized his purple pieces, Vinny and Corey debated the evening's snacks, and Chris stood beside Cyberhex's throne."
+}
+]
+},
+{
+"t": "She leaned against him with a satisfied smile.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She leaned against him with a satisfied smile."
+}
+]
+},
+{
+"t": "“Fifteen.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Fifteen."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Chris looked at her.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris looked at her."
+}
+]
+},
+{
+"t": "“Do I finally win something?”",
+"seg": [
+{
+"sp": "chris",
+"t": "Do I finally win something?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "She handed him a cup of coffee.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She handed him a cup of coffee."
+}
+]
+},
+{
+"t": "“You win me.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "You win me."
+}
+],
+"conf": "alt"
+},
+{
+"t": "He smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He smiled."
+}
+]
+},
+{
+"t": "She set his coffee on the side table, caught his hand and drew him down for a warm kiss.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She set his coffee on the side table, caught his hand and drew him down for a warm kiss."
+}
+]
+},
+{
+"t": "Chris kissed her back, smiling against her lips.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris kissed her back, smiling against her lips."
+}
+]
+},
+{
+"t": "“Best prize of the evening.”",
+"seg": [
+{
+"sp": "chris",
+"t": "Best prize of the evening."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Cyberhex returned his coffee with a regal nod.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex returned his coffee with a regal nod."
+}
+]
+},
+{
+"t": "Across the room, Ivan asked whether next week's game could involve a real fortress.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Across the room, Ivan asked whether next week's game could involve a real fortress."
+}
+]
+},
+{
+"t": "Ryan immediately turned off the table lamp.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan immediately turned off the table lamp."
+}
+]
+},
+{
+"t": "The meeting was adjourned.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The meeting was adjourned."
+}
+]
+}
+]
+}
+]
+}

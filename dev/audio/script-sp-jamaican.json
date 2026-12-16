@@ -1,0 +1,1789 @@
+{
+"id": "sp-jamaican",
+"scenes": [
+{
+"s": 0,
+"units": [
+{
+"t": "On 6 August, Cyberhex welcomed Englio into Whispering Pine Manor with a small Jamaican flag displayed neatly on a stand beside the entrance.",
+"seg": [
+{
+"sp": "narrator",
+"t": "On 6 August, Cyberhex welcomed Englio into Whispering Pine Manor with a small Jamaican flag displayed neatly on a stand beside the entrance."
+}
+]
+},
+{
+"t": "“Today, you decide what we do.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Today, you decide what we do."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Englio smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio smiled."
+}
+]
+},
+{
+"t": "As a Jamaican, he was pleased to share Independence Day with the people who had become such good friends.",
+"seg": [
+{
+"sp": "narrator",
+"t": "As a Jamaican, he was pleased to share Independence Day with the people who had become such good friends."
+}
+]
+},
+{
+"t": "Chris looked towards the kitchen.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris looked towards the kitchen."
+}
+]
+},
+{
+"t": "“You might want to start by deciding what Corey doesn't do.”",
+"seg": [
+{
+"sp": "chris",
+"t": "You might want to start by deciding what Corey doesn't do."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 1,
+"units": [
+{
+"t": "Englio explained that Jamaica became independent from British colonial rule on 6 August 1962.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio explained that Jamaica became independent from British colonial rule on 6 August 1962."
+}
+]
+},
+{
+"t": "It was a day to celebrate the country's achievements, culture and freedom, not simply an excuse to eat.",
+"seg": [
+{
+"sp": "narrator",
+"t": "It was a day to celebrate the country's achievements, culture and freedom, not simply an excuse to eat."
+}
+]
+},
+{
+"t": "Ivan nodded thoughtfully.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan nodded thoughtfully."
+}
+]
+},
+{
+"t": "Ryan put his notebook aside to listen properly.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan put his notebook aside to listen properly."
+}
+]
+},
+{
+"t": "Cyberhex raised her coffee.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex raised her coffee."
+}
+]
+},
+{
+"t": "“Then today is about Jamaica, and you're our guest of honour.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Then today is about Jamaica, and you're our guest of honour."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 2,
+"units": [
+{
+"t": "Yulia arrived in a green summer top and light trousers, while Wandlewolf chose a pale blouse and jeans.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia arrived in a green summer top and light trousers, while Wandlewolf chose a pale blouse and jeans."
+}
+]
+},
+{
+"t": "Justin displayed three ribbons in black, green and gold.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin displayed three ribbons in black, green and gold."
+}
+]
+},
+{
+"t": "“I've finally found an occasion where purple can take a day off.”",
+"seg": [
+{
+"sp": "justin",
+"t": "I've finally found an occasion where purple can take a day off."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Englio laughed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio laughed."
+}
+]
+},
+{
+"t": "“You don't need to dress up as anything.”",
+"seg": [
+{
+"sp": "englio",
+"t": "You don't need to dress up as anything."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Justin settled for a little ribbon on the table arrangement.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin settled for a little ribbon on the table arrangement."
+}
+]
+}
+]
+},
+{
+"s": 3,
+"units": [
+{
+"t": "Coma brought a compact speaker and Vinny carried his practice pad.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma brought a compact speaker and Vinny carried his practice pad."
+}
+]
+},
+{
+"t": "Craig appeared with a clipboard marked KITCHEN MANAGEMENT.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig appeared with a clipboard marked KITCHEN MANAGEMENT."
+}
+]
+},
+{
+"t": "Englio read the heading and handed him a clean apron.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio read the heading and handed him a clean apron."
+}
+]
+},
+{
+"t": "“You've confused management with washing vegetables.”",
+"seg": [
+{
+"sp": "englio",
+"t": "You've confused management with washing vegetables."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Craig looked at the apron.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig looked at the apron."
+}
+]
+},
+{
+"t": "“I accept this temporary secondment.”",
+"seg": [
+{
+"sp": "craig",
+"t": "I accept this temporary secondment."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Vinny produced a little drumroll.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny produced a little drumroll."
+}
+]
+},
+{
+"t": "Coma smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma smiled."
+}
+]
+},
+{
+"t": "“The revolution has begun.”",
+"seg": [
+{
+"sp": "coma",
+"t": "The revolution has begun."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 4,
+"units": [
+{
+"t": "Remembering the household's summer barbecue, Englio proposed a different arrangement.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Remembering the household's summer barbecue, Englio proposed a different arrangement."
+}
+]
+},
+{
+"t": "Most of the food would be prepared in the manor kitchen, with a small outdoor grill reserved for him to finish the jerk chicken.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Most of the food would be prepared in the manor kitchen, with a small outdoor grill reserved for him to finish the jerk chicken."
+}
+]
+},
+{
+"t": "Corey examined the menu.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey examined the menu."
+}
+]
+},
+{
+"t": "Ivan reached for his old barbecue diagram.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan reached for his old barbecue diagram."
+}
+]
+},
+{
+"t": "Englio shook his head.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio shook his head."
+}
+]
+},
+{
+"t": "“No competitions, no command posts.",
+"seg": [
+{
+"sp": "englio",
+"t": "No competitions, no command posts."
+}
+],
+"conf": "alt"
+},
+{
+"t": "We're making dinner together.”",
+"seg": [
+{
+"sp": "englio",
+"t": "We're making dinner together."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ryan looked delighted.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan looked delighted."
+}
+]
+}
+]
+},
+{
+"s": 5,
+"units": [
+{
+"t": "Englio laid out ingredients for rice and peas, a vegetable side, fried plantain and jerk chicken.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio laid out ingredients for rice and peas, a vegetable side, fried plantain and jerk chicken."
+}
+]
+},
+{
+"t": "He explained that these were dishes he wanted to share, not a complete account of Jamaican cooking.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He explained that these were dishes he wanted to share, not a complete account of Jamaican cooking."
+}
+]
+},
+{
+"t": "Yulia helped arrange the ingredients, while Wandlewolf found suitable bowls.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia helped arrange the ingredients, while Wandlewolf found suitable bowls."
+}
+]
+},
+{
+"t": "Corey pointed at the plantains.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey pointed at the plantains."
+}
+]
+},
+{
+"t": "“How soon?”",
+"seg": [
+{
+"sp": "corey",
+"t": "How soon?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "Englio smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio smiled."
+}
+]
+},
+{
+"t": "“The same answer you received in the garden.”",
+"seg": [
+{
+"sp": "englio",
+"t": "The same answer you received in the garden."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 6,
+"units": [
+{
+"t": "Corey studied the seasonings.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey studied the seasonings."
+}
+]
+},
+{
+"t": "Englio explained how much he valued balance and that different cooks had their own preferences.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio explained how much he valued balance and that different cooks had their own preferences."
+}
+]
+},
+{
+"t": "Ivan suggested an intimidating name for the hottest preparation.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan suggested an intimidating name for the hottest preparation."
+}
+]
+},
+{
+"t": "Englio offered a milder portion for anyone who preferred it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio offered a milder portion for anyone who preferred it."
+}
+]
+},
+{
+"t": "“Dinner isn't a test of courage.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Dinner isn't a test of courage."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Corey nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey nodded."
+}
+]
+},
+{
+"t": "“Excellent.",
+"seg": [
+{
+"sp": "corey",
+"t": "Excellent."
+}
+],
+"conf": "beat"
+},
+{
+"t": "I'd like to survive for a second helping.”",
+"seg": [
+{
+"sp": "corey",
+"t": "I'd like to survive for a second helping."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ivan reluctantly abandoned his proposed title.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan reluctantly abandoned his proposed title."
+}
+]
+}
+]
+},
+{
+"s": 7,
+"units": [
+{
+"t": "In the drawing room, Englio selected some reggae recordings for the afternoon and spoke about the importance of Jamaican music beyond a single genre.",
+"seg": [
+{
+"sp": "narrator",
+"t": "In the drawing room, Englio selected some reggae recordings for the afternoon and spoke about the importance of Jamaican music beyond a single genre."
+}
+]
+},
+{
+"t": "Coma listened closely, and Vinny tapped along gently, leaving room for the original rhythm.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma listened closely, and Vinny tapped along gently, leaving room for the original rhythm."
+}
+]
+},
+{
+"t": "Chris enjoyed the melody.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris enjoyed the melody."
+}
+]
+},
+{
+"t": "“It's harder than it sounds, isn't it?”",
+"seg": [
+{
+"sp": "chris",
+"t": "It's harder than it sounds, isn't it?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "Vinny smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny smiled."
+}
+]
+},
+{
+"t": "“That's usually the sign of someone doing it well.”",
+"seg": [
+{
+"sp": "vinny",
+"t": "That's usually the sign of someone doing it well."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 8,
+"units": [
+{
+"t": "Cyberhex entered the kitchen wearing her elegant dark summer dress, pink streaks framing her face.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex entered the kitchen wearing her elegant dark summer dress, pink streaks framing her face."
+}
+]
+},
+{
+"t": "She asked Englio what she could do.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She asked Englio what she could do."
+}
+]
+},
+{
+"t": "He offered her a bowl of washed vegetables to arrange.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He offered her a bowl of washed vegetables to arrange."
+}
+]
+},
+{
+"t": "Ricky smiled at the sight of the queen performing ordinary kitchen duties.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky smiled at the sight of the queen performing ordinary kitchen duties."
+}
+]
+},
+{
+"t": "“Should we photograph this historic moment?”",
+"seg": [
+{
+"sp": "ricky",
+"t": "Should we photograph this historic moment?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "Cyberhex raised a vegetable.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex raised a vegetable."
+}
+]
+},
+{
+"t": "“Only if you want to join me.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Only if you want to join me."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 9,
+"units": [
+{
+"t": "Ricky brought a few suitable kitchen herbs from the conservatory, leaving Morticia and Dave undisturbed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky brought a few suitable kitchen herbs from the conservatory, leaving Morticia and Dave undisturbed."
+}
+]
+},
+{
+"t": "Justin began arranging serving dishes in a restrained palette inspired by the Jamaican flag.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin began arranging serving dishes in a restrained palette inspired by the Jamaican flag."
+}
+]
+},
+{
+"t": "Wandlewolf moved one decorative ribbon away from the food.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf moved one decorative ribbon away from the food."
+}
+]
+},
+{
+"t": "“Beautiful, but let's keep the plates edible.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "Beautiful, but let's keep the plates edible."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Justin nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin nodded."
+}
+]
+},
+{
+"t": "“Aesthetic integrity and practical integrity.”",
+"seg": [
+{
+"sp": "justin",
+"t": "Aesthetic integrity and practical integrity."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ricky carefully put his herbs beside the appropriate dish.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky carefully put his herbs beside the appropriate dish."
+}
+]
+}
+]
+},
+{
+"s": 10,
+"units": [
+{
+"t": "Craig announced that his vegetables had completed their journey through the washing department.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig announced that his vegetables had completed their journey through the washing department."
+}
+]
+},
+{
+"t": "Yulia inspected the colander and pointed to the remaining unwashed ones.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia inspected the colander and pointed to the remaining unwashed ones."
+}
+]
+},
+{
+"t": "“You've done half.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "You've done half."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Craig looked at Englio.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig looked at Englio."
+}
+]
+},
+{
+"t": "“I was testing the reporting system.”",
+"seg": [
+{
+"sp": "craig",
+"t": "I was testing the reporting system."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Englio handed him the rest.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio handed him the rest."
+}
+]
+},
+{
+"t": "“Report back when it's finished.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Report back when it's finished."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Yulia smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia smiled."
+}
+]
+},
+{
+"t": "“A remarkably effective system.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "A remarkably effective system."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig actually laughed and returned to work.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig actually laughed and returned to work."
+}
+]
+}
+]
+},
+{
+"s": 11,
+"units": [
+{
+"t": "Outside, Englio tended the designated grill while Corey and Ivan watched from a sensible distance.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Outside, Englio tended the designated grill while Corey and Ivan watched from a sensible distance."
+}
+]
+},
+{
+"t": "Ryan kept the surrounding area clear.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan kept the surrounding area clear."
+}
+]
+},
+{
+"t": "Englio demonstrated patience, explaining that rushing food rarely improved it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio demonstrated patience, explaining that rushing food rarely improved it."
+}
+]
+},
+{
+"t": "Corey glanced at the kitchen window.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey glanced at the kitchen window."
+}
+]
+},
+{
+"t": "“That's a difficult philosophy.”",
+"seg": [
+{
+"sp": "corey",
+"t": "That's a difficult philosophy."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ivan folded his arms.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan folded his arms."
+}
+]
+},
+{
+"t": "“We are observing.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "We are observing."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Englio grinned.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio grinned."
+}
+]
+},
+{
+"t": "“Excellent.",
+"seg": [
+{
+"sp": "englio",
+"t": "Excellent."
+}
+],
+"conf": "beat"
+},
+{
+"t": "The grill has finally acquired a peaceful audience.”",
+"seg": [
+{
+"sp": "englio",
+"t": "The grill has finally acquired a peaceful audience."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 12,
+"units": [
+{
+"t": "Inside, Coma and Vinny tried a short original rhythm inspired by the music they had heard, rather than copying a particular song.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Inside, Coma and Vinny tried a short original rhythm inspired by the music they had heard, rather than copying a particular song."
+}
+]
+},
+{
+"t": "Chris joined with an improvised melody.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris joined with an improvised melody."
+}
+]
+},
+{
+"t": "Justin swayed while carrying folded napkins, carefully keeping clear of the cooking area.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin swayed while carrying folded napkins, carefully keeping clear of the cooking area."
+}
+]
+},
+{
+"t": "When the rhythm ended, he applauded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "When the rhythm ended, he applauded."
+}
+]
+},
+{
+"t": "“That was emotionally excellent.”",
+"seg": [
+{
+"sp": "justin",
+"t": "That was emotionally excellent."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Vinny looked at Coma.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny looked at Coma."
+}
+]
+},
+{
+"t": "“We've finally escaped the colour system.”",
+"seg": [
+{
+"sp": "vinny",
+"t": "We've finally escaped the colour system."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 13,
+"units": [
+{
+"t": "Cyberhex asked whether Englio would like to tell them more about the things that made Independence Day meaningful to him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex asked whether Englio would like to tell them more about the things that made Independence Day meaningful to him."
+}
+]
+},
+{
+"t": "He chose to talk about the joy of sharing familiar food and music with people he cared about.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He chose to talk about the joy of sharing familiar food and music with people he cared about."
+}
+]
+},
+{
+"t": "Yulia listened, and Wandlewolf offered him another drink.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia listened, and Wandlewolf offered him another drink."
+}
+]
+},
+{
+"t": "Cyberhex smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex smiled."
+}
+]
+},
+{
+"t": "“You don't have to be the one who helps everyone else today.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "You don't have to be the one who helps everyone else today."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 14,
+"units": [
+{
+"t": "Ryan and Justin finished setting the dining table while Ricky carried the serving dishes.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan and Justin finished setting the dining table while Ricky carried the serving dishes."
+}
+]
+},
+{
+"t": "Craig placed the final napkin with unnecessary ceremony.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig placed the final napkin with unnecessary ceremony."
+}
+]
+},
+{
+"t": "“My department is operational.”",
+"seg": [
+{
+"sp": "craig",
+"t": "My department is operational."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ryan inspected the neat arrangement.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan inspected the neat arrangement."
+}
+]
+},
+{
+"t": "“It actually is.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "It actually is."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig stared at him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig stared at him."
+}
+]
+},
+{
+"t": "“Was that a compliment?”",
+"seg": [
+{
+"sp": "craig",
+"t": "Was that a compliment?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Justin adjusted a ribbon.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin adjusted a ribbon."
+}
+]
+},
+{
+"t": "“Don't frighten it away.”",
+"seg": [
+{
+"sp": "justin",
+"t": "Don't frighten it away."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ricky laughed and fetched the last glass.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky laughed and fetched the last glass."
+}
+]
+}
+]
+},
+{
+"s": 15,
+"units": [
+{
+"t": "When the food was ready, Englio served the first portions.",
+"seg": [
+{
+"sp": "narrator",
+"t": "When the food was ready, Englio served the first portions."
+}
+]
+},
+{
+"t": "Cyberhex tasted the rice and peas, then the chicken, and smiled appreciatively.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex tasted the rice and peas, then the chicken, and smiled appreciatively."
+}
+]
+},
+{
+"t": "Corey took his first bite with unusual silence.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey took his first bite with unusual silence."
+}
+]
+},
+{
+"t": "Ivan looked at him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan looked at him."
+}
+]
+},
+{
+"t": "“Well?”",
+"seg": [
+{
+"sp": "ivan",
+"t": "Well?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "Corey swallowed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey swallowed."
+}
+]
+},
+{
+"t": "“I'm trying to give the food the respect it deserves.”",
+"seg": [
+{
+"sp": "corey",
+"t": "I'm trying to give the food the respect it deserves."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Englio laughed warmly.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio laughed warmly."
+}
+]
+},
+{
+"t": "“You're allowed to enjoy it.”",
+"seg": [
+{
+"sp": "englio",
+"t": "You're allowed to enjoy it."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Corey immediately accepted that permission.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey immediately accepted that permission."
+}
+]
+}
+]
+},
+{
+"s": 16,
+"units": [
+{
+"t": "Cyberhex invited everyone to raise their glasses to Jamaica.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex invited everyone to raise their glasses to Jamaica."
+}
+]
+},
+{
+"t": "Englio thanked the twelve people around the table for listening and helping.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio thanked the twelve people around the table for listening and helping."
+}
+]
+},
+{
+"t": "The little flag stood on the sideboard, and the room was filled with conversation rather than speeches.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The little flag stood on the sideboard, and the room was filled with conversation rather than speeches."
+}
+]
+},
+{
+"t": "Craig began to stand, then sat again.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig began to stand, then sat again."
+}
+]
+},
+{
+"t": "“Today isn't about my department.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Today isn't about my department."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Englio smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio smiled."
+}
+]
+},
+{
+"t": "“Now that is worth celebrating.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Now that is worth celebrating."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 17,
+"units": [
+{
+"t": "Corey asked politely for another helping, and Englio passed him the bowl.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey asked politely for another helping, and Englio passed him the bowl."
+}
+]
+},
+{
+"t": "Craig waited until everyone had been served before reaching for more.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig waited until everyone had been served before reaching for more."
+}
+]
+},
+{
+"t": "Wandlewolf watched this development with genuine admiration.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf watched this development with genuine admiration."
+}
+]
+},
+{
+"t": "“Who are you two?”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "Who are you two?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "Corey looked at Craig.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey looked at Craig."
+}
+]
+},
+{
+"t": "Craig looked at Corey.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig looked at Corey."
+}
+]
+},
+{
+"t": "“Responsible adults,” they answered together.",
+"seg": [
+{
+"sp": "craig",
+"t": "Responsible adults,"
+},
+{
+"sp": "narrator",
+"t": "they answered together."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Englio laughed so hard that he nearly forgot to serve himself.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio laughed so hard that he nearly forgot to serve himself."
+}
+]
+}
+]
+},
+{
+"s": 18,
+"units": [
+{
+"t": "After dinner, Cyberhex persuaded Vinny to join her for a little dance while Coma's playlist continued.",
+"seg": [
+{
+"sp": "narrator",
+"t": "After dinner, Cyberhex persuaded Vinny to join her for a little dance while Coma's playlist continued."
+}
+]
+},
+{
+"t": "Chris applauded from his chair, Justin joined in for a turn, and Ivan attempted a dignified bow before accepting her hand.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris applauded from his chair, Justin joined in for a turn, and Ivan attempted a dignified bow before accepting her hand."
+}
+]
+},
+{
+"t": "Nobody needed to perform a particular dance correctly.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Nobody needed to perform a particular dance correctly."
+}
+]
+},
+{
+"t": "They simply enjoyed the music together.",
+"seg": [
+{
+"sp": "narrator",
+"t": "They simply enjoyed the music together."
+}
+]
+},
+{
+"t": "Cyberhex kissed Vinny's cheek as the tune ended.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex kissed Vinny's cheek as the tune ended."
+}
+]
+}
+]
+},
+{
+"s": 19,
+"units": [
+{
+"t": "Englio finally settled into a comfortable chair.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio finally settled into a comfortable chair."
+}
+]
+},
+{
+"t": "Coma brought him coffee, and Ryan asked him to recommend more music for another afternoon.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma brought him coffee, and Ryan asked him to recommend more music for another afternoon."
+}
+]
+},
+{
+"t": "Ricky offered to make a little shelf in the conservatory for their shared recipe notes.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky offered to make a little shelf in the conservatory for their shared recipe notes."
+}
+]
+},
+{
+"t": "Englio appreciated the gesture.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio appreciated the gesture."
+}
+]
+},
+{
+"t": "“Only if Corey doesn't start harvesting the paper.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Only if Corey doesn't start harvesting the paper."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ricky looked thoughtful.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky looked thoughtful."
+}
+]
+},
+{
+"t": "“I'll keep it above his usual reach.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "I'll keep it above his usual reach."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 20,
+"units": [
+{
+"t": "Ryan arranged a photograph of all thirteen friends and household members, with Englio at the centre beside Cyberhex.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan arranged a photograph of all thirteen friends and household members, with Englio at the centre beside Cyberhex."
+}
+]
+},
+{
+"t": "The flag remained respectfully displayed on its stand.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The flag remained respectfully displayed on its stand."
+}
+]
+},
+{
+"t": "Craig held no clipboard, Ivan carried no ceremonial equipment, and Corey had even put down his plate.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig held no clipboard, Ivan carried no ceremonial equipment, and Corey had even put down his plate."
+}
+]
+},
+{
+"t": "Englio laughed as the timer expired.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio laughed as the timer expired."
+}
+]
+},
+{
+"t": "It was a photograph of friendship, not a performance of somebody else's culture.",
+"seg": [
+{
+"sp": "narrator",
+"t": "It was a photograph of friendship, not a performance of somebody else's culture."
+}
+]
+}
+]
+},
+{
+"s": 21,
+"units": [
+{
+"t": "As the others cleared the table, Cyberhex insisted that Englio remain seated.",
+"seg": [
+{
+"sp": "narrator",
+"t": "As the others cleared the table, Cyberhex insisted that Englio remain seated."
+}
+]
+},
+{
+"t": "Yulia and Wandlewolf brought him a small portion of the dessert they had prepared.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia and Wandlewolf brought him a small portion of the dessert they had prepared."
+}
+]
+},
+{
+"t": "“You did enough today.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "You did enough today."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Englio looked towards the kitchen, where several husbands were arguing about the correct cupboard for a plate.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio looked towards the kitchen, where several husbands were arguing about the correct cupboard for a plate."
+}
+]
+},
+{
+"t": "“Are you sure?”",
+"seg": [
+{
+"sp": "englio",
+"t": "Are you sure?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Cyberhex grinned.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex grinned."
+}
+]
+},
+{
+"t": "“Let them experience independence.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Let them experience independence."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 22,
+"units": [
+{
+"t": "When it was time to leave, Cyberhex thanked Englio for sharing the day with them.",
+"seg": [
+{
+"sp": "narrator",
+"t": "When it was time to leave, Cyberhex thanked Englio for sharing the day with them."
+}
+]
+},
+{
+"t": "Coma helped carry the speaker, and Craig collected the leftovers he had actually been offered.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma helped carry the speaker, and Craig collected the leftovers he had actually been offered."
+}
+]
+},
+{
+"t": "Englio smiled at the manor door.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio smiled at the manor door."
+}
+]
+},
+{
+"t": "“We should do this again sometime.”",
+"seg": [
+{
+"sp": "englio",
+"t": "We should do this again sometime."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Cyberhex nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex nodded."
+}
+]
+},
+{
+"t": "“Without the clipboard.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Without the clipboard."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig examined his empty hands.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig examined his empty hands."
+}
+]
+},
+{
+"t": "“A painful but necessary concession.”",
+"seg": [
+{
+"sp": "craig",
+"t": "A painful but necessary concession."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 23,
+"units": [
+{
+"t": "Later, Corey placed the remaining food carefully in the refrigerator.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Later, Corey placed the remaining food carefully in the refrigerator."
+}
+]
+},
+{
+"t": "Ryan noticed that every container had a label and a date.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan noticed that every container had a label and a date."
+}
+]
+},
+{
+"t": "Chris leaned towards Cyberhex.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris leaned towards Cyberhex."
+}
+]
+},
+{
+"t": "“Englio has achieved what none of us could.”",
+"seg": [
+{
+"sp": "corey",
+"t": "Englio has achieved what none of us could."
+}
+],
+"conf": "tag"
+},
+{
+"t": "She smiled and accepted his offered arm for her customary comfort sniff.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She smiled and accepted his offered arm for her customary comfort sniff."
+}
+]
+},
+{
+"t": "From the kitchen, Corey called, “Who wrote SHARE on every lid?”",
+"seg": [
+{
+"sp": "narrator",
+"t": "From the kitchen, Corey called,"
+},
+{
+"sp": "corey",
+"t": "Who wrote SHARE on every lid?"
+}
+],
+"conf": "tag"
+},
+{
+"t": "Cyberhex laughed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex laughed."
+}
+]
+},
+{
+"t": "“A very good teacher.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "A very good teacher."
+}
+],
+"conf": "beat"
+}
+]
+}
+]
+}

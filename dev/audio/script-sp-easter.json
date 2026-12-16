@@ -1,0 +1,1422 @@
+{
+"id": "sp-easter",
+"scenes": [
+{
+"s": 0,
+"units": [
+{
+"t": "Spring had finally reached Whispering Pine Manor.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Spring had finally reached Whispering Pine Manor."
+}
+]
+},
+{
+"t": "Small flowers appeared beside the paths, and the conservatory glowed in the morning sunlight.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Small flowers appeared beside the paths, and the conservatory glowed in the morning sunlight."
+}
+]
+},
+{
+"t": "Cyberhex announced an Easter egg hunt.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex announced an Easter egg hunt."
+}
+]
+},
+{
+"t": "Ivan looked up from his coffee.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan looked up from his coffee."
+}
+]
+},
+{
+"t": "“Competitive?”",
+"seg": [
+{
+"sp": "ivan",
+"t": "Competitive?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ryan looked alarmed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan looked alarmed."
+}
+]
+},
+{
+"t": "“Recreational.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "Recreational."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ivan nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan nodded."
+}
+]
+},
+{
+"t": "“A recreational operation.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "A recreational operation."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 1,
+"units": [
+{
+"t": "Ricky had painted several wooden eggs black and silver.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky had painted several wooden eggs black and silver."
+}
+]
+},
+{
+"t": "Justin examined them with admiration before adding a purple egg to the collection.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin examined them with admiration before adding a purple egg to the collection."
+}
+]
+},
+{
+"t": "Vinny tapped two hollow plastic eggs together.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny tapped two hollow plastic eggs together."
+}
+]
+},
+{
+"t": "“Excellent acoustics.”",
+"seg": [
+{
+"sp": "vinny",
+"t": "Excellent acoustics."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Corey tested a chocolate egg.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey tested a chocolate egg."
+}
+]
+},
+{
+"t": "“Excellent flavour.”",
+"seg": [
+{
+"sp": "corey",
+"t": "Excellent flavour."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Cyberhex confiscated the remaining chocolate.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex confiscated the remaining chocolate."
+}
+]
+}
+]
+},
+{
+"s": 2,
+"units": [
+{
+"t": "Yulia and Wandlewolf arrived wearing light spring layers, carrying baskets and flowers.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia and Wandlewolf arrived wearing light spring layers, carrying baskets and flowers."
+}
+]
+},
+{
+"t": "Englio followed with Coma and Craig.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio followed with Coma and Craig."
+}
+]
+},
+{
+"t": "Craig wore a black hoodie and carried binoculars.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig wore a black hoodie and carried binoculars."
+}
+]
+},
+{
+"t": "Wandlewolf looked at them.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf looked at them."
+}
+]
+},
+{
+"t": "“It's an egg hunt.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "It's an egg hunt."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Craig nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig nodded."
+}
+]
+},
+{
+"t": "“Advanced observation.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Advanced observation."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Englio took the binoculars and placed them safely on a shelf.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio took the binoculars and placed them safely on a shelf."
+}
+]
+}
+]
+},
+{
+"s": 3,
+"units": [
+{
+"t": "Ryan explained the rules.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan explained the rules."
+}
+]
+},
+{
+"t": "Eggs would be hidden only in accessible areas, away from fragile plants.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Eggs would be hidden only in accessible areas, away from fragile plants."
+}
+]
+},
+{
+"t": "Nobody was to climb trees, enter storage buildings or interfere with wildlife.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Nobody was to climb trees, enter storage buildings or interfere with wildlife."
+}
+]
+},
+{
+"t": "Ivan raised his hand.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan raised his hand."
+}
+]
+},
+{
+"t": "“What about reconnaissance?”",
+"seg": [
+{
+"sp": "ivan",
+"t": "What about reconnaissance?"
+}
+],
+"conf": "alt"
+},
+{
+"t": "“Walking.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "Walking."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ivan accepted the compromise.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan accepted the compromise."
+}
+]
+}
+]
+},
+{
+"s": 4,
+"units": [
+{
+"t": "Cyberhex and the allies hid reusable decorative eggs containing paper tokens.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex and the allies hid reusable decorative eggs containing paper tokens."
+}
+]
+},
+{
+"t": "The edible prizes stayed indoors, where they would remain clean and dry.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The edible prizes stayed indoors, where they would remain clean and dry."
+}
+]
+},
+{
+"t": "Ricky insisted Morticia's shelf remain a protected zone.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky insisted Morticia's shelf remain a protected zone."
+}
+]
+},
+{
+"t": "Wandlewolf agreed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf agreed."
+}
+]
+},
+{
+"t": "Craig attempted to negotiate diplomatic immunity for Dave.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig attempted to negotiate diplomatic immunity for Dave."
+}
+]
+},
+{
+"t": "Englio handed him a basket.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio handed him a basket."
+}
+]
+}
+]
+},
+{
+"s": 5,
+"units": [
+{
+"t": "The seven husbands assembled on the terrace.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The seven husbands assembled on the terrace."
+}
+]
+},
+{
+"t": "Chris looked relaxed, Corey looked hungry, Ivan looked prepared, Ryan looked organized, Ricky looked artistic, Justin looked glamorous and Vinny looked ready to turn his basket into an instrument.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris looked relaxed, Corey looked hungry, Ivan looked prepared, Ryan looked organized, Ricky looked artistic, Justin looked glamorous and Vinny looked ready to turn his basket into an instrument."
+}
+]
+},
+{
+"t": "Cyberhex raised her hand.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex raised her hand."
+}
+]
+},
+{
+"t": "“Go.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Go."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 6,
+"units": [
+{
+"t": "Ryan found the first egg beside a garden bench.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan found the first egg beside a garden bench."
+}
+]
+},
+{
+"t": "Justin found a purple one and decided it was already the finest prize available.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin found a purple one and decided it was already the finest prize available."
+}
+]
+},
+{
+"t": "Ricky discovered a silver egg beneath a decorative arch.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky discovered a silver egg beneath a decorative arch."
+}
+]
+},
+{
+"t": "Corey checked the kitchen window.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey checked the kitchen window."
+}
+]
+},
+{
+"t": "“They said outdoors,”",
+"seg": [
+{
+"sp": "corey",
+"t": "They said outdoors,"
+}
+],
+"conf": "alt"
+},
+{
+"t": "Chris reminded him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris reminded him."
+}
+]
+},
+{
+"t": "Corey sighed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey sighed."
+}
+]
+},
+{
+"t": "“An unfortunate limitation.”",
+"seg": [
+{
+"sp": "chris",
+"t": "An unfortunate limitation."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 7,
+"units": [
+{
+"t": "Ivan inspected the lawn with remarkable concentration.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan inspected the lawn with remarkable concentration."
+}
+]
+},
+{
+"t": "He located an egg near the path and raised it triumphantly.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He located an egg near the path and raised it triumphantly."
+}
+]
+},
+{
+"t": "Coma played a tiny victory rhythm.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma played a tiny victory rhythm."
+}
+]
+},
+{
+"t": "Craig whispered that Ivan had captured strategic territory.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig whispered that Ivan had captured strategic territory."
+}
+]
+},
+{
+"t": "Yulia pointed towards the basket.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia pointed towards the basket."
+}
+]
+},
+{
+"t": "“It's a piece of painted plastic.”",
+"seg": [
+{
+"sp": "yulia",
+"t": "It's a piece of painted plastic."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Ivan nodded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan nodded."
+}
+]
+},
+{
+"t": "“Captured.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "Captured."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 8,
+"units": [
+{
+"t": "Vinny discovered that his basket made a satisfying rattling sound.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny discovered that his basket made a satisfying rattling sound."
+}
+]
+},
+{
+"t": "He began a rhythm while walking.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He began a rhythm while walking."
+}
+]
+},
+{
+"t": "Chris followed the noise and spotted an egg Vinny had overlooked.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris followed the noise and spotted an egg Vinny had overlooked."
+}
+]
+},
+{
+"t": "Vinny stared at him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny stared at him."
+}
+]
+},
+{
+"t": "“I provided the soundtrack.”",
+"seg": [
+{
+"sp": "vinny",
+"t": "I provided the soundtrack."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Chris placed it in Vinny's basket.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris placed it in Vinny's basket."
+}
+]
+},
+{
+"t": "“You found it musically.”",
+"seg": [
+{
+"sp": "chris",
+"t": "You found it musically."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 9,
+"units": [
+{
+"t": "Inside, Wandlewolf and Englio prepared lunch.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Inside, Wandlewolf and Englio prepared lunch."
+}
+]
+},
+{
+"t": "Corey appeared at the doorway.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey appeared at the doorway."
+}
+]
+},
+{
+"t": "“Can I assist?”",
+"seg": [
+{
+"sp": "corey",
+"t": "Can I assist?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Wandlewolf looked at his empty basket.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf looked at his empty basket."
+}
+]
+},
+{
+"t": "“Find three eggs first.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "Find three eggs first."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Corey disappeared.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey disappeared."
+}
+]
+},
+{
+"t": "Englio smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio smiled."
+}
+]
+},
+{
+"t": "“You've weaponized lunch.”",
+"seg": [
+{
+"sp": "englio",
+"t": "You've weaponized lunch."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 10,
+"units": [
+{
+"t": "Craig announced that he had discovered a loophole: collecting eggs from other people's baskets was technically easier than searching.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig announced that he had discovered a loophole: collecting eggs from other people's baskets was technically easier than searching."
+}
+]
+},
+{
+"t": "Yulia caught him reaching towards Ryan's basket.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia caught him reaching towards Ryan's basket."
+}
+]
+},
+{
+"t": "“Try it and you're washing dishes.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "Try it and you're washing dishes."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Craig straightened.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig straightened."
+}
+]
+},
+{
+"t": "“I was assessing basket quality.”",
+"seg": [
+{
+"sp": "craig",
+"t": "I was assessing basket quality."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 11,
+"units": [
+{
+"t": "Cyberhex found Chris beside a flowering shrub.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex found Chris beside a flowering shrub."
+}
+]
+},
+{
+"t": "She took his hand and kissed his cheek.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She took his hand and kissed his cheek."
+}
+]
+},
+{
+"t": "“Lovely day.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Lovely day."
+}
+],
+"conf": "beat"
+},
+{
+"t": "He smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He smiled."
+}
+]
+},
+{
+"t": "“Nobody's declared war yet.”",
+"seg": [
+{
+"sp": "chris",
+"t": "Nobody's declared war yet."
+}
+],
+"conf": "alt"
+},
+{
+"t": "From the lawn came Ivan's triumphant shout.",
+"seg": [
+{
+"sp": "narrator",
+"t": "From the lawn came Ivan's triumphant shout."
+}
+]
+},
+{
+"t": "Cyberhex laughed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex laughed."
+}
+]
+},
+{
+"t": "“Give it a minute.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Give it a minute."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 12,
+"units": [
+{
+"t": "Ricky noticed a tiny paper token caught beside a flowerpot and retrieved it without disturbing the new shoots.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky noticed a tiny paper token caught beside a flowerpot and retrieved it without disturbing the new shoots."
+}
+]
+},
+{
+"t": "Justin admired the pot.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin admired the pot."
+}
+]
+},
+{
+"t": "“We should decorate it.”",
+"seg": [
+{
+"sp": "justin",
+"t": "We should decorate it."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ricky shook his head.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky shook his head."
+}
+]
+},
+{
+"t": "“The flowers are doing that themselves.”",
+"seg": [
+{
+"sp": "ricky",
+"t": "The flowers are doing that themselves."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Justin considered this and accepted the botanical argument.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin considered this and accepted the botanical argument."
+}
+]
+}
+]
+},
+{
+"s": 13,
+"units": [
+{
+"t": "Corey finally returned with three eggs, one of which he had found with Ivan's help.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey finally returned with three eggs, one of which he had found with Ivan's help."
+}
+]
+},
+{
+"t": "He placed them before Wandlewolf.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He placed them before Wandlewolf."
+}
+]
+},
+{
+"t": "“Lunch authorization.”",
+"seg": [
+{
+"sp": "corey",
+"t": "Lunch authorization."
+}
+],
+"conf": "beat"
+},
+{
+"t": "She handed him an apron.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She handed him an apron."
+}
+]
+},
+{
+"t": "“Preparation authorization.”",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "Preparation authorization."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Corey stared at it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey stared at it."
+}
+]
+},
+{
+"t": "“A cruel distinction.”",
+"seg": [
+{
+"sp": "corey",
+"t": "A cruel distinction."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 14,
+"units": [
+{
+"t": "The final egg was hidden beside the conservatory entrance.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The final egg was hidden beside the conservatory entrance."
+}
+]
+},
+{
+"t": "Everyone searched the path, the benches and the terrace.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Everyone searched the path, the benches and the terrace."
+}
+]
+},
+{
+"t": "Craig insisted it was inside Dave.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig insisted it was inside Dave."
+}
+]
+},
+{
+"t": "Ricky immediately objected.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky immediately objected."
+}
+]
+},
+{
+"t": "Cyberhex pointed towards the little crown on Dave's rim.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex pointed towards the little crown on Dave's rim."
+}
+]
+},
+{
+"t": "“Look underneath that.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Look underneath that."
+}
+],
+"conf": "alt"
+},
+{
+"t": "Craig lifted the crown and found the token taped to it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig lifted the crown and found the token taped to it."
+}
+]
+}
+]
+},
+{
+"s": 15,
+"units": [
+{
+"t": "Ryan counted the tokens.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan counted the tokens."
+}
+]
+},
+{
+"t": "There was a tie between Chris and Ricky, with Ivan close behind.",
+"seg": [
+{
+"sp": "narrator",
+"t": "There was a tie between Chris and Ricky, with Ivan close behind."
+}
+]
+},
+{
+"t": "Justin claimed an independent aesthetic victory.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin claimed an independent aesthetic victory."
+}
+]
+},
+{
+"t": "Vinny proposed a percussion prize.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny proposed a percussion prize."
+}
+]
+},
+{
+"t": "Cyberhex awarded everyone a small chocolate package and named Ricky the winner of the gentlest gardening technique.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex awarded everyone a small chocolate package and named Ricky the winner of the gentlest gardening technique."
+}
+]
+}
+]
+},
+{
+"s": 16,
+"units": [
+{
+"t": "The lunch table was filled with spring flowers, bread, eggs, savoury dishes and sweets.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The lunch table was filled with spring flowers, bread, eggs, savoury dishes and sweets."
+}
+]
+},
+{
+"t": "Yulia and Englio brought the food while Wandlewolf distributed plates.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia and Englio brought the food while Wandlewolf distributed plates."
+}
+]
+},
+{
+"t": "Coma played a quiet original tune.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma played a quiet original tune."
+}
+]
+},
+{
+"t": "Craig waited until everyone had been served before reaching for his own bread.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig waited until everyone had been served before reaching for his own bread."
+}
+]
+},
+{
+"t": "Englio looked impressed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio looked impressed."
+}
+]
+},
+{
+"t": "“Progress.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Progress."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 17,
+"units": [
+{
+"t": "After lunch, Cyberhex gave each husband a painted wooden egg made especially for him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "After lunch, Cyberhex gave each husband a painted wooden egg made especially for him."
+}
+]
+},
+{
+"t": "Chris's bore a crimson heart, Ricky's a silver orchid, Ryan's a neat geometric pattern, Vinny's tiny drumsticks, Justin's a purple star, Corey's a miniature spring roll and Ivan's a pink flamingo.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris's bore a crimson heart, Ricky's a silver orchid, Ryan's a neat geometric pattern, Vinny's tiny drumsticks, Justin's a purple star, Corey's a miniature spring roll and Ivan's a pink flamingo."
+}
+]
+},
+{
+"t": "Ivan examined his gift proudly.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan examined his gift proudly."
+}
+]
+},
+{
+"t": "“A seasonal emblem.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "A seasonal emblem."
+}
+],
+"conf": "alt"
+}
+]
+},
+{
+"s": 18,
+"units": [
+{
+"t": "They took a group photograph on the terrace, with the manor's tall windows and new spring growth behind them.",
+"seg": [
+{
+"sp": "narrator",
+"t": "They took a group photograph on the terrace, with the manor's tall windows and new spring growth behind them."
+}
+]
+},
+{
+"t": "Craig held his basket upside down without noticing.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig held his basket upside down without noticing."
+}
+]
+},
+{
+"t": "Coma laughed just as the camera clicked.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma laughed just as the camera clicked."
+}
+]
+},
+{
+"t": "Cyberhex chose the photograph immediately.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex chose the photograph immediately."
+}
+]
+}
+]
+},
+{
+"s": 19,
+"units": [
+{
+"t": "The allies departed in the late afternoon.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The allies departed in the late afternoon."
+}
+]
+},
+{
+"t": "Ricky placed the silver orchid egg near Morticia, safely away from her leaves.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky placed the silver orchid egg near Morticia, safely away from her leaves."
+}
+]
+},
+{
+"t": "Justin arranged his purple star beside it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin arranged his purple star beside it."
+}
+]
+},
+{
+"t": "Cyberhex sat with her husbands in the sunshine, enjoying the gentle warmth after winter.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex sat with her husbands in the sunshine, enjoying the gentle warmth after winter."
+}
+]
+}
+]
+},
+{
+"s": 20,
+"units": [
+{
+"t": "Corey appeared with his chocolate package and a worried expression.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey appeared with his chocolate package and a worried expression."
+}
+]
+},
+{
+"t": "“Someone has eaten half of mine.”",
+"seg": [
+{
+"sp": "corey",
+"t": "Someone has eaten half of mine."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ryan looked at the chocolate on his fingers.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan looked at the chocolate on his fingers."
+}
+]
+},
+{
+"t": "“Someone appears to be standing directly in front of us.”",
+"seg": [
+{
+"sp": "ryan",
+"t": "Someone appears to be standing directly in front of us."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Corey examined his hand.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey examined his hand."
+}
+]
+},
+{
+"t": "“The evidence is circumstantial.”",
+"seg": [
+{
+"sp": "corey",
+"t": "The evidence is circumstantial."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Cyberhex laughed and shared a piece of hers.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex laughed and shared a piece of hers."
+}
+]
+}
+]
+},
+{
+"s": 21,
+"units": [
+{
+"t": "Ivan placed his flamingo egg on the mantelpiece that evening.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan placed his flamingo egg on the mantelpiece that evening."
+}
+]
+},
+{
+"t": "“The operation was successful.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "The operation was successful."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Cyberhex leaned against Chris, with Ricky and Justin beside her and the others nearby.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex leaned against Chris, with Ricky and Justin beside her and the others nearby."
+}
+]
+},
+{
+"t": "“The egg hunt was successful.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "The egg hunt was successful."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ivan considered the difference.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan considered the difference."
+}
+]
+},
+{
+"t": "“That's what I said.”",
+"seg": [
+{
+"sp": "ivan",
+"t": "That's what I said."
+}
+],
+"conf": "beat"
+}
+]
+}
+]
+}
