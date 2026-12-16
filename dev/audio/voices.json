@@ -10,17 +10,17 @@
   "voices": {
     "narrator": {
       "label": "Narrator",
-      "voice_id": "",
+      "voice_id": "T6BcuQx4kY79FRiYQcnj",
       "brief": "Distinguished mature British baritone, received pronunciation, dry humour and gravitas; deep, mysterious, perfect comic timing."
     },
     "cyberhex": {
       "label": "Cyberhex",
-      "voice_id": "",
+      "voice_id": "dholaWGBL6i5yky8jRev",
       "brief": "Silky, seductive feminine mezzo with a subtle Danish and Filipino influence; confident, witty, commanding."
     },
     "chris": {
       "label": "Chris",
-      "voice_id": "",
+      "voice_id": "PnTGp5lnNms74RAZ6cuN",
       "brief": "Deep velvety American baritone, smoky, Northeastern accent; charismatic frontman."
     },
     "ricky": {
