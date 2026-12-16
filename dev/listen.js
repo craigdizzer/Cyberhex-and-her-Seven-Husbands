@@ -28,17 +28,19 @@ function here(){ // section the reader is showing right now
   try{var s0=W.CCReader&&W.CCReader.state&&W.CCReader.state();if(s0&&s0.anchor&&typeof s0.anchor.b==='number')b=s0.anchor.b}catch(e){}
   if(b<0)try{var p=JSON.parse(localStorage.getItem('cx-pos')||'null');if(p&&p.ch===pid&&typeof p.b==='number')b=p.b}catch(e){}
   if(b<0)return 0;var k=0;secs.forEach(function(x,i){if(x.b<=b)k=i});return k}
-function follow(){if(!st.follow)return;try{if(W.CCReader&&W.CCReader.jumpTo)W.CCReader.jumpTo({b:secs[st.sec].b,f:0})}catch(e){}}
+function follow(f){if(!st.follow)return;try{if(W.CCReader&&W.CCReader.jumpTo)W.CCReader.jumpTo({b:secs[st.sec].b,f:Math.max(0,Math.min(.98,f||0))})}catch(e){}}
 function speakNext(tk){
   if(tk!==token)return;
   if(qi>=queue.length){ // next section
     if(st.sec+1<secs.length){st.sec++;load();speakNext(tk);return}
     stop();info.textContent='Finished';return}
-  var u=new SpeechSynthesisUtterance(queue[qi++]);var v=pick();if(v){u.voice=v;u.lang=v.lang}else u.lang='en-GB';
+  if(playing&&!paused)follow(offs[qi]);var u=new SpeechSynthesisUtterance(queue[qi++]);var v=pick();if(v){u.voice=v;u.lang=v.lang}else u.lang='en-GB';
   u.rate=st.rate;u.onend=function(){speakNext(tk)};u.onerror=function(e){if(e.error==='canceled'||e.error==='interrupted')return;speakNext(tk)};
   S.speak(u);
 }
-function load(){queue=chunks(secs[st.sec].t);qi=0;info.textContent='Reading section '+secs[st.sec].n+' of '+secs.length;if(playing)follow()}
+var offs=[];
+function load(){queue=chunks(secs[st.sec].t);qi=0;var tot=0,acc=0;queue.forEach(function(c){tot+=c.length});offs=queue.map(function(c){var o=tot?acc/tot:0;acc+=c.length;return o});
+  info.textContent='Reading section '+secs[st.sec].n+' of '+secs.length}
 function play(from){token++;S.cancel();st.sec=(typeof from==='number')?from:(sel.value==='-1'?here():+sel.value);playing=true;paused=false;load();ui();speakNext(token)}
 function stop(){token++;S.cancel();playing=false;paused=false;ui()}
 function pause(){if(!playing)return;if(paused){S.resume();paused=false}else{S.pause();paused=true}ui()}
