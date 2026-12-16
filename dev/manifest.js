@@ -11,7 +11,10 @@ window.CX_MANIFEST=[{id:'draft12',t:'Book 12 (draft)',grp:'books',ready:true,len
 {id:'sp-valentine',t:'Valentine (draft)',grp:'specials',ready:true,len:1},
 {id:'sp-easter',t:'Easter (draft)',grp:'specials',ready:true,len:1},
 {id:'sp-kings-day',t:'King\'s Day (draft)',grp:'specials',ready:true,len:1},
+{id:'sp-walpurgis',t:'Walpurgis Night (draft)',grp:'specials',ready:true,len:1},
 {id:'sp-midsummer',t:'Midsummer (draft)',grp:'specials',ready:true,len:1},
+{id:'sp-jamaican',t:'Jamaican Independence Day (draft)',grp:'specials',ready:true,len:1},
 {id:'sp-halloween',t:'Halloween (draft)',grp:'specials',ready:true,len:1},
+{id:'sp-undas',t:'Undas (draft)',grp:'specials',ready:true,len:1},
 {id:'sp-sinterklaas',t:'Sinterklaas (draft)',grp:'specials',ready:true,len:1},
 {id:'sp-christmas',t:'Christmas 2027 (draft)',grp:'specials',ready:true,len:1}];
