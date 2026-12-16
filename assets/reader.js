@@ -252,7 +252,7 @@ function gotoChapter(d){
   if(h==='soon'){toast(M[ci+d].t+' is coming to the reader soon')}
   else if(h)location.href=h;
   else if(d<0)location.href='../index.html';
-  else toast(me.grp==='books'?'More chapters are coming':'End of this special');
+  else toast(me.grp==='books'?'More books are coming':'End of this special');
 }
 /* intentional navigation (buttons, taps, swipes, keys) */
 function turn(d){
@@ -296,10 +296,10 @@ B.appendChild(bar);
 var ctEl=mid.querySelector('.ct'),meterEl=mid.querySelector('.meter i');
 function updateBar(){
   var pg=isPaged(),a=pg?anc:scrollAnchor(),p=chProg(a);if(pg&&cur>=n-1)p=1;
-  if(pg){ctEl.textContent=(cur+1)+' / '+n;bPrev.setAttribute('aria-label',cur>0?'Previous page':'Previous chapter');bNext.setAttribute('aria-label',cur<n-1?'Next page':'Next chapter')}
-  else{ctEl.textContent=pct(p)+'% of chapter';bPrev.setAttribute('aria-label','Previous chapter');bNext.setAttribute('aria-label','Next chapter')}
+  if(pg){ctEl.textContent=(cur+1)+' / '+n;bPrev.setAttribute('aria-label',cur>0?'Previous page':'Previous book');bNext.setAttribute('aria-label',cur<n-1?'Next page':'Next book')}
+  else{ctEl.textContent=pct(p)+'% of book';bPrev.setAttribute('aria-label','Previous book');bNext.setAttribute('aria-label','Next book')}
   meterEl.style.width=pct(p)+'%';
-  mid.title=me.t+': '+pct(p)+'% of this chapter';
+  mid.title=me.t+': '+pct(p)+'% of this book';
 }
 
 /* ---------- panels ---------- */
