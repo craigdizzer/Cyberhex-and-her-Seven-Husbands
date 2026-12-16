@@ -44,3 +44,5 @@ details.pdfs{margin-top:10px}details.pdfs>summary{cursor:pointer;min-height:48px
 .gr.two{grid-template-columns:1fr!important;justify-items:center}
 @media(min-width:700px){.gr.two{grid-template-columns:repeat(2,minmax(0,420px))!important;justify-content:center;align-items:start}}
 .bk.soon .cvl{display:flex;justify-content:center}
+
+small.bl{display:block;margin-top:.4em;opacity:.9;line-height:1.5;font:inherit;font-size:.92rem}
