@@ -151,9 +151,14 @@ var css=D.createElement('style');css.textContent=
 '#lsn .pn{display:none;margin-top:8px;padding:10px;background:#0c080e;border:1px solid #5a2a38;border-radius:12px;width:min(300px,calc(100vw - 24px));box-shadow:0 4px 18px #000a}'+
 '#lsn.open .pn{display:block}#lsn .row{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:6px 0}'+
 '#lsn label{display:flex;flex-direction:column;gap:2px;font-size:12px;opacity:.85;flex:1;min-width:110px}#lsn .inf{font-size:12px;opacity:.8}'+
+'#lsn.in{position:static;display:block;color:inherit;font:inherit;margin:0}'+
+'#lsn.in .tog{display:none}'+
+'#lsn.in .pn{display:block;margin:0;padding:0;background:none;border:0;box-shadow:none;width:auto}'+
+'#lsn.in button,#lsn.in select{background:transparent;color:inherit;border-color:var(--ui-line,#5a2a38)}'+
+'#lsn.in select{max-width:100%}'+
 '@media print{#lsn{display:none}}';
 D.head.appendChild(css);
-var root=D.createElement('div');root.id='lsn';
+var root=D.createElement('div');root.id='lsn';root.style.visibility='hidden';
 root.innerHTML='<button type="button" class="tog" aria-expanded="false">🎧 Listen</button>'+
 '<div class="pn" role="group" aria-label="Read aloud">'+
 '<div class="row"><button type="button" data-a="play" aria-label="Play">▶ Play</button><button type="button" data-a="pause" aria-label="Pause">Pause</button><button type="button" data-a="stop" aria-label="Stop">Stop</button>'+
@@ -164,7 +169,8 @@ root.innerHTML='<button type="button" class="tog" aria-expanded="false">🎧 Lis
 '<div class="inf" id="lsn-i" aria-live="polite">Uses your device voices</div></div>';
 var sel,info,vsel,rsel,tog;
 function ui(){var b=root.querySelector('[data-a=play]');b.textContent=playing?'↻ Restart':'▶ Play';
-  root.querySelector('[data-a=pause]').textContent=paused?'Resume':'Pause';tog.textContent=(playing&&!paused?'🔊 ':'🎧 ')+'Listen'}
+  root.querySelector('[data-a=pause]').textContent=paused?'Resume':'Pause';tog.textContent=(playing&&!paused?'🔊 ':'🎧 ')+'Listen';
+  var aa=D.querySelector('button[aria-label="Reader settings"]');if(aa)aa.textContent=(playing&&!paused?'🔊 ':'')+'Aa'}
 function fillVoices(){var vs=voices();vsel.innerHTML='';
   vs.forEach(function(v){var o=D.createElement('option');o.value=v.voiceURI;o.textContent=v.name+' ('+v.lang+')';vsel.appendChild(o)});
   var o0=D.createElement('option');o0.value='';o0.textContent='Device default';vsel.insertBefore(o0,vsel.firstChild);
@@ -191,7 +197,16 @@ function build(){
   setInterval(function(){ // you turned the page or scrolled: carry on from the top of where you are
     if(!playing||paused)return;var k=key();if(!k||k===lastKey)return;
     if(Date.now()-touched<3000)play(unitHere());else lastKey=k},400);
-  ui();loadCast();
+  dock(0);ui();loadCast();
+}
+/* put Listen inside the reader's settings panel (Aa), so nothing floats over the text; fall back to the floating button if the panel never appears */
+function dock(n){var pS=D.querySelector('.pnl[aria-label="Reader settings"]');
+  if(!pS){if(n<40)setTimeout(function(){dock(n+1)},100);else root.style.visibility='';return}
+  var rs=pS.querySelector('[data-a=reset]'),ref=rs?rs.parentNode:null;
+  var h=D.createElement('h3');h.textContent='Listen';pS.insertBefore(h,ref);pS.insertBefore(root,ref);
+  root.classList.add('in','open');root.style.visibility='';
+  root.addEventListener('click',function(e){var a=e.target.getAttribute&&e.target.getAttribute('data-a');
+    if(a==='play'){var x=pS.querySelector('.x');if(x)x.click()}}); // start reading and get the panel out of the way
 }
 if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',build);else build();
 })();
