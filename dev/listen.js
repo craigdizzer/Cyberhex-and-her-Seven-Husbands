@@ -41,7 +41,7 @@ function buildUnits(){
       var end=Math.min(j,L);var raw=str.slice(i,end);var text=raw.replace(/\s+/g,' ').trim();
       if(text&&/[A-Za-z0-9]/.test(text)){
         var e=end-1;while(e>i&&/\s/.test(str[e]))e--;
-        var pos=at(segs,e);if(pos)units.push({s:si,t:text,node:pos.node,off:pos.off})}
+        var pos=at(segs,e),sp=at(segs,i);if(pos)units.push({s:si,t:text,node:pos.node,off:pos.off,sn:sp?sp.node:null,so:sp?sp.off:0})}
       i=end}
   });
 }
@@ -54,6 +54,18 @@ function rectOf(u){ // client rect of the last character of a unit, or null if i
     for(var i=0;i<rs.length;i++)if(rs[i].width>0||rs[i].height>0)return rs[i];
     var b=rg.getBoundingClientRect();return(b.width||b.height)?b:null}catch(e){return null}}
 
+function startRectOf(u){ // client rect of the first character of a unit
+  try{if(!u.sn||!u.sn.isConnected)return rectOf(u);
+    var rg=D.createRange();var off=Math.min(u.so,Math.max(0,u.sn.nodeValue.length-1));
+    rg.setStart(u.sn,off);rg.setEnd(u.sn,off+1);var rs=rg.getClientRects();
+    for(var i=0;i<rs.length;i++)if(rs[i].width>0||rs[i].height>0)return rs[i];
+    var b=rg.getBoundingClientRect();return(b.width||b.height)?b:rectOf(u)}catch(e){return rectOf(u)}}
+function breakShare(u,bits,p0,p1){ // roughly how much of the sentence sits on its first page (0..1), by line fragments
+  try{var rg=D.createRange();rg.setStart(u.sn||u.node,u.sn?u.so:0);rg.setEnd(u.node,Math.min(u.off+1,u.node.nodeValue.length));
+    var rs=rg.getClientRects(),a=0,t=0;
+    for(var i=0;i<rs.length;i++){if(!(rs[i].width>0))continue;t+=rs[i].width;if(pageOfRect(rs[i],bits)===p0)a+=rs[i].width}
+    return t?Math.max(.1,Math.min(.9,a/t)):.5}catch(e){return .5}}
+
 /* ---------- where the reader is ---------- */
 function reader(){return W.CCReader&&W.CCReader.state?W.CCReader:null}
 function isScroll(){var R=reader();try{return !R||R.state().mode==='scroll'||!D.querySelector('.pg-inner')||!D.body.classList.contains('paged')}catch(e){return true}}
@@ -65,16 +77,25 @@ function unitHere(){ // first sentence that ends on the page, or the first one o
   if(!units||!units.length)return 0;var R=reader();
   if(!isScroll()){var bits=pagerBits();
     if(bits){var cur=R.state().page;
-      for(var i=0;i<units.length;i++){var r=rectOf(units[i]);if(r&&pageOfRect(r,bits)===cur)return i}}
+      for(var i=0;i<units.length;i++){var r=startRectOf(units[i]);if(r&&pageOfRect(r,bits)===cur)return i}
+      for(var i2=0;i2<units.length;i2++){var r2=rectOf(units[i2]);if(r2&&pageOfRect(r2,bits)===cur)return i2}}
     return 0}
   for(var j=0;j<units.length;j++){var q=rectOf(units[j]);if(q&&q.bottom>TOP+4&&q.top<W.innerHeight)return j}
   return 0}
 function key(){var R=reader();if(!R)return '';try{return isScroll()?'y'+Math.round(W.pageYOffset/30):'p'+R.state().page}catch(e){return ''}}
-function showUnit(i){ // bring the sentence being read into view
+var turnTimer=null;
+function unitDur(i){var u=units[i];if(usingAudio&&cast&&cast.by[u.s]){var sc=cast.by[u.s],k=i-secStart[u.s];if(sc.u[k])return Math.max(.5,(sc.u[k][1]-sc.u[k][0])/(st.rate||1))}
+  return Math.max(.8,u.t.length/(13*(st.rate||1)))}
+function showUnit(i){ // bring the sentence being read into view: its first page now, the next page part-way through
+  clearTimeout(turnTimer);
   if(Date.now()-touched<3000&&key()!==lastKey)return; // you just moved: don't fight you, the watcher will pick it up
   if(!st.follow)return;var u=units[i],R=reader();if(!u||!R)return;var r=rectOf(u);if(!r)return;
   try{
-    if(!isScroll()){var bits=pagerBits();if(!bits)return;var want=pageOfRect(r,bits);if(want!==R.state().page&&R.go)R.go(want)}
+    if(!isScroll()){var bits=pagerBits();if(!bits)return;
+      var sr=startRectOf(u)||r,p0=pageOfRect(sr,bits),p1=pageOfRect(r,bits);
+      if(p0!==R.state().page&&R.go)R.go(p0);
+      if(p1>p0&&R.go){var f=breakShare(u,bits,p0,p1),tk=token;
+        turnTimer=setTimeout(function(){if(tk!==token||!playing||paused||!st.follow)return;if(Date.now()-touched<3000)return;try{R.go(p1);lastKey=key()}catch(e){}},unitDur(i)*f*1000)}}
     else if(r.top>W.innerHeight*0.7||r.top<TOP){W.scrollTo(0,W.pageYOffset+r.top-W.innerHeight*0.3)}
   }catch(e){}
   lastKey=key();
@@ -137,7 +158,7 @@ function play(from){
   st.u=(typeof from==='number')?from:(sel.value==='-1'?unitHere():secStart[+sel.value]||0);
   playing=true;paused=false;lastKey=key();ui();
   var cu=units[st.u];if(castMode()&&cu&&castOK(cu.s))castGo(cu.s,st.u-secStart[cu.s],token);else speakUnit(token)}
-function stop(){token++;S.cancel();A.pause();clearInterval(tick);usingAudio=false;playing=false;paused=false;ui()}
+function stop(){token++;clearTimeout(turnTimer);S.cancel();A.pause();clearInterval(tick);usingAudio=false;playing=false;paused=false;ui()}
 function pause(){if(!playing)return;if(usingAudio){if(paused){A.play();paused=false}else{A.pause();paused=true}}
   else if(paused){S.resume();paused=false}else{S.pause();paused=true}ui()}
 function jump(d){if(!playing)return;var s=units[st.u].s+d;if(s<0||s>=secEls.length)return;play(secStart[s])}
