@@ -113,7 +113,7 @@
 "t": "\"Delivery for Cyberhex,\" Jason Statham rasped, refusing to budge an inch.",
 "seg": [
 {
-"sp": "ricky",
+"sp": "extra",
 "t": "Delivery for Cyberhex,"
 },
 {
@@ -126,7 +126,7 @@
 "t": "\"Three rules: no names, never open the bags before signing, and exact change only.\"",
 "seg": [
 {
-"sp": "ricky",
+"sp": "extra",
 "t": "Three rules: no names, never open the bags before signing, and exact change only."
 }
 ]

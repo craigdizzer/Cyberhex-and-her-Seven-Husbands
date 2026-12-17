@@ -45,7 +45,7 @@
 "t": "“Someone has committed a crime.”",
 "seg": [
 {
-"sp": "cyberhex",
+"sp": "corey",
 "t": "Someone has committed a crime."
 }
 ],
@@ -419,7 +419,7 @@
 "t": "“Thirteen hearts, three winter joys: kindness, laughter and a song.",
 "seg": [
 {
-"sp": "corey",
+"sp": "ryan",
 "t": "Thirteen hearts, three winter joys: kindness, laughter and a song."
 }
 ],
@@ -429,7 +429,7 @@
 "t": "Return together when the final bell is rung.”",
 "seg": [
 {
-"sp": "corey",
+"sp": "ryan",
 "t": "Return together when the final bell is rung."
 }
 ],
@@ -1032,7 +1032,7 @@
 "t": "“I HAVE LEGS!”",
 "seg": [
 {
-"sp": "cyberhex",
+"sp": "corey",
 "t": "I HAVE LEGS!"
 }
 ],
@@ -1051,7 +1051,7 @@
 "t": "“And hopefully some common sense.”",
 "seg": [
 {
-"sp": "cyberhex",
+"sp": "englio",
 "t": "And hopefully some common sense."
 }
 ],
@@ -1139,7 +1139,7 @@
 "t": "“Next time, Craig, buy a scarf.”",
 "seg": [
 {
-"sp": "craig",
+"sp": "englio",
 "t": "Next time, Craig, buy a scarf."
 }
 ],
