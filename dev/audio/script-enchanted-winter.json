@@ -1,0 +1,1160 @@
+{
+"id": "enchanted-winter",
+"scenes": [
+{
+"s": 0,
+"units": [
+{
+"t": "Snow had buried Whispering Pine Manor overnight.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Snow had buried Whispering Pine Manor overnight."
+}
+]
+},
+{
+"t": "Cyberhex admired the gardens while Chris brought her coffee.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex admired the gardens while Chris brought her coffee."
+}
+]
+},
+{
+"t": "“A perfect winter morning.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "A perfect winter morning."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Corey appeared holding an empty pastry plate.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey appeared holding an empty pastry plate."
+}
+]
+},
+{
+"t": "“Someone has committed a crime.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Someone has committed a crime."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Cyberhex glanced at the crumbs on his shirt.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex glanced at the crumbs on his shirt."
+}
+]
+},
+{
+"t": "“A particularly mysterious one, apparently.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "A particularly mysterious one, apparently."
+}
+],
+"conf": "beat"
+},
+{
+"t": "She decided everyone needed some fresh air.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She decided everyone needed some fresh air."
+}
+]
+}
+]
+},
+{
+"s": 1,
+"units": [
+{
+"t": "The five allies arrived wrapped in winter coats.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The five allies arrived wrapped in winter coats."
+}
+]
+},
+{
+"t": "Craig proudly produced a silver snow globe from a cardboard box.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig proudly produced a silver snow globe from a cardboard box."
+}
+]
+},
+{
+"t": "Inside stood a miniature manor remarkably like their own.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Inside stood a miniature manor remarkably like their own."
+}
+]
+},
+{
+"t": "Yulia admired it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia admired it."
+}
+]
+},
+{
+"t": "Wandlewolf looked suspicious.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf looked suspicious."
+}
+]
+},
+{
+"t": "Englio asked whether it came with instructions.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio asked whether it came with instructions."
+}
+]
+},
+{
+"t": "Coma inspected the box.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma inspected the box."
+}
+]
+},
+{
+"t": "Craig smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig smiled."
+}
+]
+},
+{
+"t": "“It was on sale.”",
+"seg": [
+{
+"sp": "englio",
+"t": "It was on sale."
+}
+],
+"conf": "tag"
+},
+{
+"t": "Nobody found that reassuring.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Nobody found that reassuring."
+}
+]
+}
+]
+},
+{
+"s": 2,
+"units": [
+{
+"t": "Ryan read the inscription: “One winter wish for every heart.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan read the inscription:"
+},
+{
+"sp": "cyberhex",
+"t": "One winter wish for every heart."
+}
+],
+"conf": "tag"
+},
+{
+"t": "Shake together beneath the snow.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Shake together beneath the snow."
+}
+],
+"conf": "tag"
+},
+{
+"t": "All thirteen gathered on the terrace, touching the globe or one another's arms.",
+"seg": [
+{
+"sp": "narrator",
+"t": "All thirteen gathered on the terrace, touching the globe or one another's arms."
+}
+]
+},
+{
+"t": "Ivan wanted a fortress.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan wanted a fortress."
+}
+]
+},
+{
+"t": "Corey wanted unlimited sandwiches.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey wanted unlimited sandwiches."
+}
+]
+},
+{
+"t": "Cyberhex laughed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex laughed."
+}
+]
+},
+{
+"t": "“Let us become the spirit of winter!”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Let us become the spirit of winter!"
+}
+],
+"conf": "tag"
+},
+{
+"t": "She shook the globe.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She shook the globe."
+}
+]
+},
+{
+"t": "A silver light surrounded them, followed by thirteen extremely surprised voices.",
+"seg": [
+{
+"sp": "narrator",
+"t": "A silver light surrounded them, followed by thirteen extremely surprised voices."
+}
+]
+}
+]
+},
+{
+"s": 3,
+"units": [
+{
+"t": "Cyberhex looked down at her rounded snow body.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex looked down at her rounded snow body."
+}
+]
+},
+{
+"t": "Chris had become a platinum-haired snowman.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris had become a platinum-haired snowman."
+}
+]
+},
+{
+"t": "Ricky still had his long black hair, Ryan his beard, Justin his pink hair and Vinny his curls.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky still had his long black hair, Ryan his beard, Justin his pink hair and Vinny his curls."
+}
+]
+},
+{
+"t": "Ivan admired his red handprint.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan admired his red handprint."
+}
+]
+},
+{
+"t": "Corey stared at his carrot.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey stared at his carrot."
+}
+]
+},
+{
+"t": "The five allies were equally snowy.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The five allies were equally snowy."
+}
+]
+},
+{
+"t": "Craig touched his beard.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig touched his beard."
+}
+]
+},
+{
+"t": "“At least I'm still handsome.”",
+"seg": [
+{
+"sp": "englio",
+"t": "At least I'm still handsome."
+}
+],
+"conf": "tag"
+},
+{
+"t": "Englio sighed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio sighed."
+}
+]
+},
+{
+"t": "“Debatable.”",
+"seg": [
+{
+"sp": "englio",
+"t": "Debatable."
+}
+],
+"conf": "tag"
+}
+]
+},
+{
+"s": 4,
+"units": [
+{
+"t": "Corey attempted to enter the kitchen, but a glowing warning on the globe stopped him.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey attempted to enter the kitchen, but a glowing warning on the globe stopped him."
+}
+]
+},
+{
+"t": "Enchanted snowpeople could not enter heated rooms.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Enchanted snowpeople could not enter heated rooms."
+}
+]
+},
+{
+"t": "He gazed tragically at the refrigerator.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He gazed tragically at the refrigerator."
+}
+]
+},
+{
+"t": "Ricky checked that Morticia was safe indoors.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky checked that Morticia was safe indoors."
+}
+]
+},
+{
+"t": "Ryan read the new inscription aloud.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan read the new inscription aloud."
+}
+]
+},
+{
+"t": "“Thirteen hearts, three winter joys: kindness, laughter and a song.",
+"seg": [
+{
+"sp": "corey",
+"t": "Thirteen hearts, three winter joys: kindness, laughter and a song."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Return together when the final bell is rung.”",
+"seg": [
+{
+"sp": "corey",
+"t": "Return together when the final bell is rung."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 5,
+"units": [
+{
+"t": "Chris offered Cyberhex his twig arm.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris offered Cyberhex his twig arm."
+}
+]
+},
+{
+"t": "She attempted her customary comfort sniff and bumped his carrot with hers.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She attempted her customary comfort sniff and bumped his carrot with hers."
+}
+]
+},
+{
+"t": "“You smell exclusively of snow.”",
+"seg": [
+{
+"sp": "chris",
+"t": "You smell exclusively of snow."
+}
+],
+"conf": "tag"
+},
+{
+"t": "He laughed and kissed her carefully.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He laughed and kissed her carefully."
+}
+]
+},
+{
+"t": "Nearby, Ricky helped Justin straighten his scarf.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Nearby, Ricky helped Justin straighten his scarf."
+}
+]
+},
+{
+"t": "Justin inspected his bright pink hair.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin inspected his bright pink hair."
+}
+]
+},
+{
+"t": "“At least it hasn't frozen into an emotionally inappropriate shape.”",
+"seg": [
+{
+"sp": "chris",
+"t": "At least it hasn't frozen into an emotionally inappropriate shape."
+}
+],
+"conf": "tag"
+},
+{
+"t": "Cyberhex smiled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex smiled."
+}
+]
+},
+{
+"t": "Kindness seemed manageable.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Kindness seemed manageable."
+}
+]
+}
+]
+},
+{
+"s": 6,
+"units": [
+{
+"t": "Craig discovered that the garden path sloped downhill.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig discovered that the garden path sloped downhill."
+}
+]
+},
+{
+"t": "He glided helplessly towards a hedge and stopped with a leaf in his scarf.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He glided helplessly towards a hedge and stopped with a leaf in his scarf."
+}
+]
+},
+{
+"t": "Englio and Wandlewolf helped him back while Yulia removed the leaf.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio and Wandlewolf helped him back while Yulia removed the leaf."
+}
+]
+},
+{
+"t": "“Thank you,” Craig said, genuinely grateful.",
+"seg": [
+{
+"sp": "craig",
+"t": "Thank you,"
+},
+{
+"sp": "narrator",
+"t": "Craig said, genuinely grateful."
+}
+],
+"conf": "tag"
+},
+{
+"t": "The globe in Cyberhex's hands lit up with a tiny golden spark.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The globe in Cyberhex's hands lit up with a tiny golden spark."
+}
+]
+},
+{
+"t": "“One joy down.”",
+"seg": [
+{
+"sp": "craig",
+"t": "One joy down."
+}
+],
+"conf": "tag"
+}
+]
+},
+{
+"s": 7,
+"units": [
+{
+"t": "Ivan crowned himself commander of the snow kingdom with a paper crown.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan crowned himself commander of the snow kingdom with a paper crown."
+}
+]
+},
+{
+"t": "His ceremonial bow nearly planted his carrot in the ground.",
+"seg": [
+{
+"sp": "narrator",
+"t": "His ceremonial bow nearly planted his carrot in the ground."
+}
+]
+},
+{
+"t": "Corey laughed so hard that his own nose slipped sideways.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey laughed so hard that his own nose slipped sideways."
+}
+]
+},
+{
+"t": "Justin carefully straightened it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin carefully straightened it."
+}
+]
+},
+{
+"t": "“Much better.",
+"seg": [
+{
+"sp": "corey",
+"t": "Much better."
+}
+],
+"conf": "tag"
+},
+{
+"t": "Emotionally orange.”",
+"seg": [
+{
+"sp": "corey",
+"t": "Emotionally orange."
+}
+],
+"conf": "tag"
+},
+{
+"t": "Ryan tried to maintain a serious expression.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan tried to maintain a serious expression."
+}
+]
+},
+{
+"t": "He lasted approximately three seconds.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He lasted approximately three seconds."
+}
+]
+}
+]
+},
+{
+"s": 8,
+"units": [
+{
+"t": "Yulia and Wandlewolf organised a gentle slalom around three garden markers.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia and Wandlewolf organised a gentle slalom around three garden markers."
+}
+]
+},
+{
+"t": "Craig attempted an elegant spin and finished facing the wrong direction.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig attempted an elegant spin and finished facing the wrong direction."
+}
+]
+},
+{
+"t": "Englio applauded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio applauded."
+}
+]
+},
+{
+"t": "“Outstanding navigation.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Outstanding navigation."
+}
+],
+"conf": "tag"
+},
+{
+"t": "Craig bowed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig bowed."
+}
+]
+},
+{
+"t": "“An original interpretation.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "An original interpretation."
+}
+],
+"conf": "tag"
+},
+{
+"t": "Everyone laughed, Craig included.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Everyone laughed, Craig included."
+}
+]
+},
+{
+"t": "A second golden spark appeared inside the globe.",
+"seg": [
+{
+"sp": "narrator",
+"t": "A second golden spark appeared inside the globe."
+}
+]
+},
+{
+"t": "Cyberhex grinned.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex grinned."
+}
+]
+},
+{
+"t": "Apparently the spell appreciated their usual standards.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Apparently the spell appreciated their usual standards."
+}
+]
+}
+]
+},
+{
+"s": 9,
+"units": [
+{
+"t": "Vinny gripped two wooden spoons with his twig arms and tapped a little outdoor percussion pad.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny gripped two wooden spoons with his twig arms and tapped a little outdoor percussion pad."
+}
+]
+},
+{
+"t": "Coma supplied a gentle bass rhythm.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma supplied a gentle bass rhythm."
+}
+]
+},
+{
+"t": "Chris and Ricky invented a melody, while Corey and Ivan contributed an unexpectedly harmonious chorus.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris and Ricky invented a melody, while Corey and Ivan contributed an unexpectedly harmonious chorus."
+}
+]
+},
+{
+"t": "Justin proposed a spectacular final note.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin proposed a spectacular final note."
+}
+]
+},
+{
+"t": "Ryan asked whether the globe had specified a maximum duration.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan asked whether the globe had specified a maximum duration."
+}
+]
+},
+{
+"t": "Unfortunately, it had not.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Unfortunately, it had not."
+}
+]
+}
+]
+},
+{
+"s": 10,
+"units": [
+{
+"t": "Englio suggested a simpler tune everyone could join.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio suggested a simpler tune everyone could join."
+}
+]
+},
+{
+"t": "Yulia and Wandlewolf began humming, and Craig joined at a slightly different pitch.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia and Wandlewolf began humming, and Craig joined at a slightly different pitch."
+}
+]
+},
+{
+"t": "Cyberhex encouraged him to continue.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex encouraged him to continue."
+}
+]
+},
+{
+"t": "Soon all thirteen were singing a little winter song about friendship and finding their way home.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Soon all thirteen were singing a little winter song about friendship and finding their way home."
+}
+]
+},
+{
+"t": "The third golden spark appeared.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The third golden spark appeared."
+}
+]
+},
+{
+"t": "A tiny silver bell emerged from the globe's base.",
+"seg": [
+{
+"sp": "narrator",
+"t": "A tiny silver bell emerged from the globe's base."
+}
+]
+}
+]
+},
+{
+"s": 11,
+"units": [
+{
+"t": "Ryan counted everyone.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan counted everyone."
+}
+]
+},
+{
+"t": "Thirteen.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Thirteen."
+}
+]
+},
+{
+"t": "Cyberhex thanked them for helping one another and took Chris's twig hand.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex thanked them for helping one another and took Chris's twig hand."
+}
+]
+},
+{
+"t": "She rang the silver bell once.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She rang the silver bell once."
+}
+]
+},
+{
+"t": "A swirl of sparkling snow rose around the terrace.",
+"seg": [
+{
+"sp": "narrator",
+"t": "A swirl of sparkling snow rose around the terrace."
+}
+]
+},
+{
+"t": "“Nobody make another wish!”",
+"seg": [
+{
+"sp": "craig",
+"t": "Nobody make another wish!"
+}
+],
+"conf": "tag"
+},
+{
+"t": "Craig shouted.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig shouted."
+}
+]
+},
+{
+"t": "For once, everybody agreed.",
+"seg": [
+{
+"sp": "narrator",
+"t": "For once, everybody agreed."
+}
+]
+},
+{
+"t": "The light faded, and the snow began to settle.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The light faded, and the snow began to settle."
+}
+]
+}
+]
+},
+{
+"s": 12,
+"units": [
+{
+"t": "Thirteen ordinary people stood on the terrace.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Thirteen ordinary people stood on the terrace."
+}
+]
+},
+{
+"t": "Cyberhex touched her nose with considerable relief, and Chris embraced her.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex touched her nose with considerable relief, and Chris embraced her."
+}
+]
+},
+{
+"t": "Justin checked his hair.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin checked his hair."
+}
+]
+},
+{
+"t": "Vinny counted his spoons.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny counted his spoons."
+}
+]
+},
+{
+"t": "Ivan tested his ability to march.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan tested his ability to march."
+}
+]
+},
+{
+"t": "Corey rushed towards the kitchen.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey rushed towards the kitchen."
+}
+]
+},
+{
+"t": "“I HAVE LEGS!”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "I HAVE LEGS!"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Englio picked up the now silent globe.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio picked up the now silent globe."
+}
+]
+},
+{
+"t": "“And hopefully some common sense.”",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "And hopefully some common sense."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Nobody could guarantee that.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Nobody could guarantee that."
+}
+]
+}
+]
+},
+{
+"s": 13,
+"units": [
+{
+"t": "Inside, hot drinks and sandwiches restored everyone's spirits.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Inside, hot drinks and sandwiches restored everyone's spirits."
+}
+]
+},
+{
+"t": "Craig reached into his coat pocket and discovered a single carrot.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig reached into his coat pocket and discovered a single carrot."
+}
+]
+},
+{
+"t": "Corey stared at it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey stared at it."
+}
+]
+},
+{
+"t": "“Is that my nose?”",
+"seg": [
+{
+"sp": "craig",
+"t": "Is that my nose?"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Cyberhex burst out laughing.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex burst out laughing."
+}
+]
+},
+{
+"t": "Chris gave her a perfectly normal comfort sniff.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris gave her a perfectly normal comfort sniff."
+}
+]
+},
+{
+"t": "Englio placed the harmless globe on a shelf.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio placed the harmless globe on a shelf."
+}
+]
+},
+{
+"t": "“Next time, Craig, buy a scarf.”",
+"seg": [
+{
+"sp": "craig",
+"t": "Next time, Craig, buy a scarf."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Craig considered this excellent advice.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig considered this excellent advice."
+}
+]
+}
+]
+}
+]
+}
