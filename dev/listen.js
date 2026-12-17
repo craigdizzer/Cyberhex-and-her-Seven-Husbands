@@ -9,9 +9,9 @@ var mainEl=D.querySelector('main');if(!mainEl)return;
 var secEls=[].slice.call(mainEl.querySelectorAll(':scope > article.scene'));
 if(!secEls.length)return;
 
-var st={rate:1,voice:'',follow:true,u:0};
-try{var r0=JSON.parse(localStorage.getItem('cx-listen')||'null');if(r0){st.rate=+r0.rate||1;st.voice=r0.voice||'';if(r0.follow===false)st.follow=false}}catch(e){}
-function save(){try{localStorage.setItem('cx-listen',JSON.stringify({rate:st.rate,voice:st.voice,follow:st.follow}))}catch(e){}}
+var st={rate:1,voice:'',follow:true,u:0,fig:1500};
+try{var r0=JSON.parse(localStorage.getItem('cx-listen')||'null');if(r0){st.rate=+r0.rate||1;st.voice=r0.voice||'';if(r0.follow===false)st.follow=false;if(r0.fig!==undefined&&!isNaN(+r0.fig))st.fig=+r0.fig}}catch(e){}
+function save(){try{localStorage.setItem('cx-listen',JSON.stringify({rate:st.rate,voice:st.voice,follow:st.follow,fig:st.fig}))}catch(e){}}
 
 /* ---------- text units: one per sentence, each remembers where it sits in the page ---------- */
 var units=null; // [{s:sectionIndex, t:text, node:lastTextNode, off:offsetOfLastChar}]
@@ -44,6 +44,10 @@ function buildUnits(){
         var pos=at(segs,e),sp=at(segs,i);if(pos)units.push({s:si,t:text,node:pos.node,off:pos.off,sn:sp?sp.node:null,so:sp?sp.off:0})}
       i=end}
   });
+  // a picture belongs after the last sentence that comes before it in the page
+  [].forEach.call(mainEl.querySelectorAll('article.scene figure'),function(f){
+    var last=-1;for(var q=0;q<units.length;q++){if(f.compareDocumentPosition(units[q].node)&2)last=q;else break}
+    if(last>=0)(units[last].figs=units[last].figs||[]).push(f)});
 }
 function at(segs,idx){ // map a character index to a text node and offset
   for(var q=0;q<segs.length;q++){var g=segs[q];if(idx>=g.start&&idx<g.start+g.len){return g.node?{node:g.node,off:idx-g.start}:null}}return null}
@@ -108,7 +112,7 @@ function loadCast(){
   if(!pageId||!W.fetch)return;
   fetch('audio/'+pageId+'/index.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(j){
     if(!j||!j.scenes||!j.scenes.length)return;
-    cast={by:{},mock:!!j.mock};j.scenes.forEach(function(sc){cast.by[sc.s]=sc});
+    cast={by:{},mock:!!j.mock,title:j.title||null};j.scenes.forEach(function(sc){cast.by[sc.s]=sc});
     if(root&&vsel)fillVoices()}).catch(function(){})}
 function castOK(si){ // the recording must match the text on the page, line by line
   var sc=cast&&cast.by[si];if(!sc)return false;if(castBad[si]!==undefined)return !castBad[si];
@@ -123,13 +127,43 @@ function castGo(si,k,tk){
   function begin(){A.playbackRate=st.rate;try{A.currentTime=sc.u[k][0]}catch(e){}var p=A.play();if(p&&p.catch)p.catch(function(){})}
   if(curScene!==si){curScene=si;A.onloadedmetadata=function(){A.onloadedmetadata=null;begin()};A.src='audio/'+pageId+'/'+sc.file;A.load()}else begin();
   A.onended=function(){if(tk!==castTk||tk!==token)return;usingAudio=false;clearInterval(tick);
-    if(si+1>=secEls.length){stop();info.textContent='Finished';return}
-    st.u=secStart[si+1];
-    if(castOK(si+1))castGo(si+1,0,tk);else speakUnit(tk)};
+    function nextScene(){if(tk!==token)return;
+      if(si+1>=secEls.length){stop();info.textContent='Finished';return}
+      st.u=secStart[si+1];
+      if(castOK(si+1))castGo(si+1,0,tk);else speakUnit(tk)}
+    var li=secStart[si]+sc.u.length-1;
+    if(units[li]&&units[li].figs&&st.fig&&!figDone[li])figBreak(li,tk,nextScene);else nextScene()};
   clearInterval(tick);
   tick=setInterval(function(){if(tk!==castTk||tk!==token){clearInterval(tick);return}
     var t=A.currentTime,j=0;for(var q=0;q<sc.u.length;q++){if(t+0.02>=sc.u[q][0])j=q;else break}
-    if(j!==kc&&!A.paused){kc=j;var ni=secStart[si]+j;if(ni!==st.u){st.u=ni;showUnit(st.u)}}},120)}
+    if(j!==kc&&!A.paused){kc=j;var ni=secStart[si]+j;if(ni!==st.u){st.u=ni;showUnit(st.u)}}
+    var cj=secStart[si]+j,cu=units[cj];
+    if(!A.paused&&!figHold&&cu&&cu.figs&&st.fig&&!figDone[cj]&&t>=sc.u[j][1]-0.05){
+      figHold=true;A.pause();figBreak(cj,tk,function(){figHold=false;if(tk===token&&!paused)A.play()})}},60)}
+
+/* ---------- pictures: a short pause so you can look ---------- */
+var figDone={},figT=null,figHold=false;
+function showFig(f){
+  if(!st.follow)return;var R=reader();if(!R)return;var el=f.querySelector('img')||f,r=el.getBoundingClientRect();if(!(r.width||r.height))return;
+  try{if(!isScroll()){var bits=pagerBits();if(bits){var want=pageOfRect(r,bits);if(want!==R.state().page&&R.go)R.go(want)}}
+    else if(r.top<TOP||r.bottom>W.innerHeight)W.scrollTo(0,W.pageYOffset+r.top-W.innerHeight*0.2)}catch(e){}
+  lastKey=key()}
+function figBreak(i,tk,cont){ // a picture follows sentence i: bring it into view, wait a moment, carry on
+  var u=units[i];if(!u||!u.figs||!st.fig||figDone[i]){cont();return false}
+  figDone[i]=true;showFig(u.figs[0]);clearTimeout(figT);
+  figT=setTimeout(function(){if(tk!==token||!playing)return;cont()},st.fig*u.figs.length);return true}
+function titleText(){var h=D.querySelector('main header.title h1')||D.querySelector('main h1')||D.querySelector('h1');return h?h.textContent.replace(/\s+/g,' ').trim():''}
+function playTitle(tk,cont){ // read the book title first when starting from the very beginning
+  var text=titleText();if(!text){cont();return}
+  if(castMode()){
+    if(!(cast.title&&cast.title.file)){cont();return}
+    curScene=-1;usingAudio=true;info.textContent='Title';A.onloadedmetadata=null;A.playbackRate=st.rate;
+    A.onended=function(){if(tk!==token)return;usingAudio=false;setTimeout(function(){if(tk===token&&playing)cont()},350)};
+    A.src='audio/'+pageId+'/'+cast.title.file;var p=A.play();if(p&&p.catch)p.catch(function(){});return}
+  usingAudio=false;info.textContent='Title';
+  var ut=new SpeechSynthesisUtterance(text),v=pick();if(v){ut.voice=v;ut.lang=v.lang}else ut.lang='en-GB';ut.rate=st.rate;
+  ut.onend=function(){if(tk===token&&playing)setTimeout(function(){if(tk===token&&playing)cont()},350)};
+  ut.onerror=function(e){if(e.error==='canceled'||e.error==='interrupted')return;if(tk===token&&playing)cont()};S.speak(ut)}
 
 /* ---------- speech ---------- */
 var lastKey='',touched=0,playing=false,paused=false,token=0;
@@ -148,7 +182,7 @@ function speakUnit(tk){
   var parts=speakParts(u.t),pi=0;
   (function next(){
     if(tk!==token)return;
-    if(pi>=parts.length){st.u++;speakUnit(tk);return}
+    if(pi>=parts.length){var i0=st.u,go=function(){st.u++;speakUnit(tk)};if(units[i0].figs&&st.fig&&!figDone[i0])figBreak(i0,tk,go);else go();return}
     var ut=new SpeechSynthesisUtterance(parts[pi++]);var v=pick();if(v){ut.voice=v;ut.lang=v.lang}else ut.lang='en-GB';
     ut.rate=st.rate;ut.onend=next;ut.onerror=function(e){if(e.error==='canceled'||e.error==='interrupted')return;next()};
     S.speak(ut)})();
@@ -156,9 +190,10 @@ function speakUnit(tk){
 function play(from){
   token++;S.cancel();A.pause();clearInterval(tick);usingAudio=false;if(!units)buildUnits();if(!units.length)return;
   st.u=(typeof from==='number')?from:(sel.value==='-1'?unitHere():secStart[+sel.value]||0);
-  playing=true;paused=false;lastKey=key();ui();
-  var cu=units[st.u];if(castMode()&&cu&&castOK(cu.s))castGo(cu.s,st.u-secStart[cu.s],token);else speakUnit(token)}
-function stop(){token++;clearTimeout(turnTimer);S.cancel();A.pause();clearInterval(tick);usingAudio=false;playing=false;paused=false;ui()}
+  playing=true;paused=false;lastKey=key();figDone={};figHold=false;clearTimeout(figT);ui();
+  var tk=token;function go(){if(tk!==token)return;var cu=units[st.u];if(castMode()&&cu&&castOK(cu.s))castGo(cu.s,st.u-secStart[cu.s],tk);else speakUnit(tk)}
+  if(st.u===0)playTitle(tk,go);else go()}
+function stop(){token++;clearTimeout(turnTimer);clearTimeout(figT);figHold=false;S.cancel();A.pause();clearInterval(tick);usingAudio=false;playing=false;paused=false;ui()}
 function pause(){if(!playing)return;if(usingAudio){if(paused){A.play();paused=false}else{A.pause();paused=true}}
   else if(paused){S.resume();paused=false}else{S.pause();paused=true}ui()}
 function jump(d){if(!playing)return;var s=units[st.u].s+d;if(s<0||s>=secEls.length)return;play(secStart[s])}
@@ -185,7 +220,7 @@ root.innerHTML='<button type="button" class="tog" aria-expanded="false">🎧 Lis
 '<div class="row"><button type="button" data-a="play" aria-label="Play">▶ Play</button><button type="button" data-a="pause" aria-label="Pause">Pause</button><button type="button" data-a="stop" aria-label="Stop">Stop</button>'+
 '<button type="button" data-a="prev" aria-label="Previous section">◀ Prev</button><button type="button" data-a="next" aria-label="Next section">Next ▶</button></div>'+
 '<div class="row"><label>Start at<select id="lsn-s"><option value="-1">Where I am now</option></select></label><label>Speed<select id="lsn-r"></select></label></div>'+
-'<div class="row"><label>Voice<select id="lsn-v"></select></label></div>'+
+'<div class="row"><label>Voice<select id="lsn-v"></select></label><label>Pause at pictures<select id="lsn-p"><option value="0">Off</option><option value="1500">Short</option><option value="3000">Long</option></select></label></div>'+
 '<div class="row"><label style="flex-direction:row;align-items:center;gap:6px"><input type="checkbox" id="lsn-f"> Turn pages as it reads</label></div>'+
 '<div class="inf" id="lsn-i" aria-live="polite">Uses your device voices</div></div>';
 var sel,info,vsel,rsel,tog;
@@ -203,6 +238,7 @@ function build(){
   D.body.appendChild(root);sel=root.querySelector('#lsn-s');info=root.querySelector('#lsn-i');vsel=root.querySelector('#lsn-v');rsel=root.querySelector('#lsn-r');tog=root.querySelector('.tog');
   secEls.forEach(function(a,i){var o=D.createElement('option');o.value=i;o.textContent='Section '+(a.getAttribute('data-section')||(i+1));sel.appendChild(o)});
   [0.8,0.9,1,1.1,1.25,1.5,1.75].forEach(function(r){var o=D.createElement('option');o.value=r;o.textContent=r+'×';rsel.appendChild(o)});rsel.value=st.rate;
+  var psel=root.querySelector('#lsn-p');psel.value=String(st.fig);if(psel.value!==String(st.fig))psel.value='1500';psel.onchange=function(){st.fig=+psel.value;save()};
   var fb=root.querySelector('#lsn-f');fb.checked=st.follow;fb.onchange=function(){st.follow=fb.checked;save()};
   setTimeout(fillVoices,600);setTimeout(fillVoices,2000);
   fillVoices();if(S.onvoiceschanged!==undefined)S.onvoiceschanged=fillVoices;

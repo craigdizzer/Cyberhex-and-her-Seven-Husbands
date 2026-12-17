@@ -25,6 +25,17 @@ chars={}
 for sc in scenes:
     for u in sc['units']:
         for g in u['seg']: chars[g['sp']]=chars.get(g['sp'],0)+len(g['t'])
+import re,html
+def page_title():
+    f=os.path.join(root,'dev',a.id+'.html')
+    if not os.path.exists(f): return ''
+    t=open(f,encoding='utf-8').read();m=re.search(r'<main[^>]*>.*?<h1[^>]*>(.*?)</h1>',t,re.S) or re.search(r'<h1[^>]*>(.*?)</h1>',t,re.S)
+    if m: x=m.group(1)
+    else:
+        m=re.search(r'<title>(.*?)</title>',t,re.S);x=m.group(1).split(' | ')[0] if m else ''
+    return re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>','',x))).strip()
+TITLE=page_title()
+if TITLE: chars['narrator']=chars.get('narrator',0)+len(TITLE)
 tot=sum(chars.values())
 print('%s: %d characters to speak (about %d credits on most plans)'%(a.id,tot,tot))
 for k,v in sorted(chars.items(),key=lambda x:-x[1]): print('   %-11s %6d %s'%(k,v,'' if V['voices'].get(k,{}).get('voice_id') else '(no voice_id: uses the narrator voice)' ))
@@ -54,6 +65,11 @@ def silence(sec):
     if not os.path.exists(f): subprocess.run(['ffmpeg','-v','error','-y','-f','lavfi','-i','anullsrc=r=44100:cl=mono','-t',str(sec),'-ar','44100','-ac','1',f],check=True)
     return f
 idx={'id':a.id,'mock':a.mock,'scenes':[]}
+old_idx=os.path.join(out,'index.json')
+if a.scenes and os.path.exists(old_idx): # a partial run keeps the scenes made earlier
+    try:
+        o=json.load(open(old_idx,encoding='utf-8'));done={x['s'] for x in scenes};idx['scenes']=[x for x in o.get('scenes',[]) if x['s'] not in done]
+    except Exception: pass
 for sc in scenes:
     parts=[];t=0.0;marks=[];lens=[]
     allsegs=[(u,g) for u in sc['units'] for g in u['seg']]
@@ -73,5 +89,10 @@ for sc in scenes:
     marks=[[round(x*scale,3),round(y*scale,3)] for x,y in marks]
     idx['scenes'].append({'s':sc['s'],'file':'s%d.mp3'%sc['s'],'u':marks,'L':lens})
     print('scene %d: %d lines, %.0fs'%(sc['s'],len(marks),real))
+idx['scenes'].sort(key=lambda x:x['s'])
+if TITLE: # the book title, read by the narrator before the story starts
+    f=tts('narrator',TITLE,'','');dst=os.path.join(out,'title.mp3')
+    subprocess.run(['ffmpeg','-v','error','-y','-i',f,'-ac','1','-ar','44100','-b:a','56k',dst],check=True)
+    idx['title']={'file':'title.mp3','text':TITLE};print('title: %s (%.1fs)'%(TITLE,dur(dst)))
 json.dump(idx,open(os.path.join(out,'index.json'),'w',encoding='utf-8'))
 print('done ->',out)
