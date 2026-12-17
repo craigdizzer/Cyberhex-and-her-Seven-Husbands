@@ -1,0 +1,387 @@
+{
+"id": "book6",
+"scenes": [
+{
+"s": 0,
+"units": [
+{
+"t": "For Friday night game night at Whispering Pine Manor, Cyberhex invited Yulia, Wandlewolf, Coma, Englio, and Craig over and ordered a massive international feast: Filipino adobo, pancit, and turon; Danish frikadeller and hindbærsnitter; Dutch kapsalon, poffertjes, and Bossche bollen; English fish and chips with spicy tikka masala; American buffalo wings, BBQ ribs, and jalapeno poppers; plus fiery Jamaican jerk chicken and Latin birria tacos with empanadas.",
+"seg": [
+{
+"sp": "narrator",
+"t": "For Friday night game night at Whispering Pine Manor, Cyberhex invited Yulia, Wandlewolf, Coma, Englio, and Craig over and ordered a massive international feast: Filipino adobo, pancit, and turon; Danish frikadeller and hindbærsnitter; Dutch kapsalon, poffertjes, and Bossche bollen; English fish and chips with spicy tikka masala; American buffalo wings, BBQ ribs, and jalapeno poppers; plus fiery Jamaican jerk chicken and Latin birria tacos with empanadas."
+}
+]
+},
+{
+"t": "Lounge-reclined on her crimson velvet throne, Cyberhex absentmindedly leaned over to bury her nose into Chris Motionless's leather-clad armpit for a quick comfort sniff while he smoothly raised his arm.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Lounge-reclined on her crimson velvet throne, Cyberhex absentmindedly leaned over to bury her nose into Chris Motionless's leather-clad armpit for a quick comfort sniff while he smoothly raised his arm."
+}
+]
+}
+]
+},
+{
+"s": 1,
+"units": [
+{
+"t": "Across the candlelit parlour, Craig sat squeezed right between Yulia and Wandlewolf on the plush velvet sofa, debating which hot sauce would break the husbands first, while Englio examined a rack of medieval battle axes near the roaring stone fireplace with casual curiosity.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Across the candlelit parlour, Craig sat squeezed right between Yulia and Wandlewolf on the plush velvet sofa, debating which hot sauce would break the husbands first, while Englio examined a rack of medieval battle axes near the roaring stone fireplace with casual curiosity."
+}
+]
+}
+]
+},
+{
+"s": 2,
+"units": [
+{
+"t": "Suddenly, blinding twin headlights sliced through the misty courtyard as a matte-black Audi drifted sideways through the iron gates, showering the gravel with sparks.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Suddenly, blinding twin headlights sliced through the misty courtyard as a matte-black Audi drifted sideways through the iron gates, showering the gravel with sparks."
+}
+]
+},
+{
+"t": "Vinny Mauro peered through the gothic stained glass, shouting, \"Uh, boss, either we are being raided or our kapsalon and jerk chicken just arrived at ninety miles an hour!\"",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny Mauro peered through the gothic stained glass, shouting,"
+},
+{
+"sp": "vinny",
+"t": "Uh, boss, either we are being raided or our kapsalon and jerk chicken just arrived at ninety miles an hour!"
+}
+]
+}
+]
+},
+{
+"s": 3,
+"units": [
+{
+"t": "Beside him, Justin Morrow rattled his heavy silver wallet chains while Corey Taylor checked the VIP delivery tracker glowing on his phone.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Beside him, Justin Morrow rattled his heavy silver wallet chains while Corey Taylor checked the VIP delivery tracker glowing on his phone."
+}
+]
+},
+{
+"t": "Out stepped Jason Statham in a sharp, tailored black suit, clutching eight heavy thermal takeout bags with the lethal focus of a man transporting nuclear codes.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Out stepped Jason Statham in a sharp, tailored black suit, clutching eight heavy thermal takeout bags with the lethal focus of a man transporting nuclear codes."
+}
+]
+},
+{
+"t": "Ivan Moody and Corey Taylor immediately squared up at the heavy oak front doors, locking the bald action star in a silent, muscular stare-down that shook the stone foyer.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan Moody and Corey Taylor immediately squared up at the heavy oak front doors, locking the bald action star in a silent, muscular stare-down that shook the stone foyer."
+}
+]
+},
+{
+"t": "Neither man blinked for ten full seconds while Ryan Sitkowski nervously tuned his electric guitar in the background like a suspenseful movie soundtrack.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Neither man blinked for ten full seconds while Ryan Sitkowski nervously tuned his electric guitar in the background like a suspenseful movie soundtrack."
+}
+]
+}
+]
+},
+{
+"s": 4,
+"units": [
+{
+"t": "\"Delivery for Cyberhex,\" Jason Statham rasped, refusing to budge an inch.",
+"seg": [
+{
+"sp": "ricky",
+"t": "Delivery for Cyberhex,"
+},
+{
+"sp": "narrator",
+"t": "Jason Statham rasped, refusing to budge an inch."
+}
+]
+},
+{
+"t": "\"Three rules: no names, never open the bags before signing, and exact change only.\"",
+"seg": [
+{
+"sp": "ricky",
+"t": "Three rules: no names, never open the bags before signing, and exact change only."
+}
+]
+},
+{
+"t": "Ricky Horror and Ryan Sitkowski circled him suspiciously, inspecting the thermal bags for traps, while Chris Motionless loomed silently beside the doorframe.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky Horror and Ryan Sitkowski circled him suspiciously, inspecting the thermal bags for traps, while Chris Motionless loomed silently beside the doorframe."
+}
+]
+}
+]
+},
+{
+"s": 5,
+"units": [
+{
+"t": "From the parlour sofa between Yulia and Wandlewolf, Craig stared wide-eyed, muttering to Englio, \"Did she order buffalo wings or an extraction?\"",
+"seg": [
+{
+"sp": "narrator",
+"t": "From the parlour sofa between Yulia and Wandlewolf, Craig stared wide-eyed, muttering to Englio,"
+},
+{
+"sp": "craig",
+"t": "Did she order buffalo wings or an extraction?"
+}
+]
+},
+{
+"t": "Inside the foyer, Coma adjusted his black cap and stepped forward with a sly grin, trying to slip Jason a business card.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Inside the foyer, Coma adjusted his black cap and stepped forward with a sly grin, trying to slip Jason a business card."
+}
+]
+},
+{
+"t": "\"Forget takeout, man, I need a getaway driver for my next beat heist.\"",
+"seg": [
+{
+"sp": "coma",
+"t": "Forget takeout, man, I need a getaway driver for my next beat heist."
+}
+]
+},
+{
+"t": "Jason glared so hard that Coma slowly backed away towards Yulia, Craig, and Wandlewolf.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Jason glared so hard that Coma slowly backed away towards Yulia, Craig, and Wandlewolf."
+}
+]
+},
+{
+"t": "Meanwhile, Cyberhex strolled down the grand staircase, paused to casually sniff Chris Motionless's armpit one more time as she passed him, and signed the digital clipboard with a wicked smirk.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Meanwhile, Cyberhex strolled down the grand staircase, paused to casually sniff Chris Motionless's armpit one more time as she passed him, and signed the digital clipboard with a wicked smirk."
+}
+]
+}
+]
+},
+{
+"s": 6,
+"units": [
+{
+"t": "Before the handoff finished, a rival delivery courier crept up the porch steps and lunged for the bag holding Bossche bollen, poffertjes, hindbærsnitter, and turon.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Before the handoff finished, a rival delivery courier crept up the porch steps and lunged for the bag holding Bossche bollen, poffertjes, hindbærsnitter, and turon."
+}
+]
+},
+{
+"t": "Jason Statham instantly spun, deflecting the thief with a crisp martial arts block while Vinny Mauro hurled a heavy silver candlestick across the porch like a tomahawk.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Jason Statham instantly spun, deflecting the thief with a crisp martial arts block while Vinny Mauro hurled a heavy silver candlestick across the porch like a tomahawk."
+}
+]
+},
+{
+"t": "Justin Morrow whipped his wallet chains to snag the thief's ankle, sending the intruder tumbling backwards into thorny black rosebushes.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin Morrow whipped his wallet chains to snag the thief's ankle, sending the intruder tumbling backwards into thorny black rosebushes."
+}
+]
+}
+]
+},
+{
+"s": 7,
+"units": [
+{
+"t": "Corey Taylor and Chris Motionless slammed the massive oak doors shut behind the fleeing thief, throwing the iron deadbolt while Jason Statham straightened his black tie without a single hair out of place.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey Taylor and Chris Motionless slammed the massive oak doors shut behind the fleeing thief, throwing the iron deadbolt while Jason Statham straightened his black tie without a single hair out of place."
+}
+]
+},
+{
+"t": "\"Package secured,\" Jason deadpanned, accepting a stack of exact bills from Ivan Moody before vanishing back into the mist in a screech of burning rubber.",
+"seg": [
+{
+"sp": "extra",
+"t": "Package secured,"
+},
+{
+"sp": "narrator",
+"t": "Jason deadpanned, accepting a stack of exact bills from Ivan Moody before vanishing back into the mist in a screech of burning rubber."
+}
+],
+"conf": "unk"
+},
+{
+"t": "In the hallway, Englio slowly lowered a battle axe he had grabbed just in case, muttering, \"Best five-star delivery ever.\"",
+"seg": [
+{
+"sp": "narrator",
+"t": "In the hallway, Englio slowly lowered a battle axe he had grabbed just in case, muttering,"
+},
+{
+"sp": "englio",
+"t": "Best five-star delivery ever."
+}
+]
+}
+]
+},
+{
+"s": 8,
+"units": [
+{
+"t": "Chaos immediately shifted to the grand dining hall as the seven husbands unloaded silver platters of Filipino adobo and pancit, Danish frikadeller, Dutch kapsalon, English fish and chips with spicy tikka masala, American BBQ ribs, buffalo wings, and jalapeno poppers.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chaos immediately shifted to the grand dining hall as the seven husbands unloaded silver platters of Filipino adobo and pancit, Danish frikadeller, Dutch kapsalon, English fish and chips with spicy tikka masala, American BBQ ribs, buffalo wings, and jalapeno poppers."
+}
+]
+},
+{
+"t": "Englio claimed the fiery Scotch bonnet jerk chicken while Yulia piled up birria tacos and empanadas, and Craig stayed happily wedged between Yulia and Wandlewolf, raising a goblet in a deadpan toast.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Englio claimed the fiery Scotch bonnet jerk chicken while Yulia piled up birria tacos and empanadas, and Craig stayed happily wedged between Yulia and Wandlewolf, raising a goblet in a deadpan toast."
+}
+]
+}
+]
+},
+{
+"s": 9,
+"units": [
+{
+"t": "The spice war erupted instantly when Ricky Horror and Ryan Sitkowski bit into extra-hot Scotch bonnet wings and started sweating through their gothic eyeliner.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The spice war erupted instantly when Ricky Horror and Ryan Sitkowski bit into extra-hot Scotch bonnet wings and started sweating through their gothic eyeliner."
+}
+]
+},
+{
+"t": "Ivan Moody downed a glass of milk in one gulp while Vinny Mauro fanned his tongue with a menu, leaving Englio and Yulia laughing at the metalheads' low spice tolerance.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan Moody downed a glass of milk in one gulp while Vinny Mauro fanned his tongue with a menu, leaving Englio and Yulia laughing at the metalheads' low spice tolerance."
+}
+]
+},
+{
+"t": "Meanwhile, Coma tried to sneak an extra empanada off the platter until Justin Morrow clinked his silver chains in a sharp warning.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Meanwhile, Coma tried to sneak an extra empanada off the platter until Justin Morrow clinked his silver chains in a sharp warning."
+}
+]
+}
+]
+},
+{
+"s": 10,
+"units": [
+{
+"t": "With the savoury feast conquered, Corey Taylor and Chris Motionless brought out towering dessert platters of golden Filipino turon, pink-iced Danish hindbærsnitter, warm powdered poffertjes, and glossy chocolate Bossche bollen.",
+"seg": [
+{
+"sp": "narrator",
+"t": "With the savoury feast conquered, Corey Taylor and Chris Motionless brought out towering dessert platters of golden Filipino turon, pink-iced Danish hindbærsnitter, warm powdered poffertjes, and glossy chocolate Bossche bollen."
+}
+]
+},
+{
+"t": "Coma finally managed to swipe a Bossche bol, getting whipped cream across his beard, while Craig, Yulia, and Wandlewolf clinked glasses from the velvet sofa.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma finally managed to swipe a Bossche bol, getting whipped cream across his beard, while Craig, Yulia, and Wandlewolf clinked glasses from the velvet sofa."
+}
+]
+},
+{
+"t": "Even Englio nodded in approval as the sweet pastries cooled down the fiery dinner.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Even Englio nodded in approval as the sweet pastries cooled down the fiery dinner."
+}
+]
+},
+{
+"t": "Cyberhex kicked off her towering boots, curled up happily on her crimson velvet throne, and pulled Chris Motionless right back beside her.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex kicked off her towering boots, curled up happily on her crimson velvet throne, and pulled Chris Motionless right back beside her."
+}
+]
+},
+{
+"t": "Without missing a beat, she tucked her face straight under his leather-clad arm for a celebratory post-dinner sniff while Corey Taylor handed her a plate piled with turon, hindbærsnitter, warm poffertjes, and a Bossche bol.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Without missing a beat, she tucked her face straight under his leather-clad arm for a celebratory post-dinner sniff while Corey Taylor handed her a plate piled with turon, hindbærsnitter, warm poffertjes, and a Bossche bol."
+}
+]
+},
+{
+"t": "Surrounded by loud metalheads, laughing friends, and tyre marks out front, the queen ruled over the wildest Friday feast alive.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Surrounded by loud metalheads, laughing friends, and tyre marks out front, the queen ruled over the wildest Friday feast alive."
+}
+]
+}
+]
+}
+]
+}

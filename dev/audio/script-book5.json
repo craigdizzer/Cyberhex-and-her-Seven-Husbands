@@ -1,0 +1,415 @@
+{
+"id": "book5",
+"scenes": [
+{
+"s": 0,
+"units": [
+{
+"t": "A brand new crisis hit Whispering Pine Manor when Coma arrived with a wicked smirk, a sleek black cap, and a plan to hijack the whole house.",
+"seg": [
+{
+"sp": "narrator",
+"t": "A brand new crisis hit Whispering Pine Manor when Coma arrived with a wicked smirk, a sleek black cap, and a plan to hijack the whole house."
+}
+]
+},
+{
+"t": "He wanted to steal the metal talent of Cyberhex's seven husbands and convert them into hip-hop stars overnight.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He wanted to steal the metal talent of Cyberhex's seven husbands and convert them into hip-hop stars overnight."
+}
+]
+},
+{
+"t": "Cyberhex raised a sharp eyebrow from her velvet chaise, letting her long jet-black hair cascade over her shoulders.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex raised a sharp eyebrow from her velvet chaise, letting her long jet-black hair cascade over her shoulders."
+}
+]
+},
+{
+"t": "\"You want to turn my metal kings into rappers?",
+"seg": [
+{
+"sp": "coma",
+"t": "You want to turn my metal kings into rappers?"
+}
+],
+"conf": "tag"
+},
+{
+"t": "Good luck surviving that, Coma.\"",
+"seg": [
+{
+"sp": "coma",
+"t": "Good luck surviving that, Coma."
+}
+],
+"conf": "tag"
+},
+{
+"t": "Coma snapped his fingers and dropped a heavy, pulsing 808 beat that rattled the gothic stained glass.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma snapped his fingers and dropped a heavy, pulsing 808 beat that rattled the gothic stained glass."
+}
+]
+},
+{
+"t": "Instantly, Corey Taylor traded his guttural roar for a smooth, rhythmic verse, while Chris Motionless started bouncing to the snare instead of brooding in shadows.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Instantly, Corey Taylor traded his guttural roar for a smooth, rhythmic verse, while Chris Motionless started bouncing to the snare instead of brooding in shadows."
+}
+]
+},
+{
+"t": "Ricky Horror popped his collar, and Ivan Moody began nodding along to a crisp boom-bap groove.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky Horror popped his collar, and Ivan Moody began nodding along to a crisp boom-bap groove."
+}
+]
+},
+{
+"t": "Cyberhex watched her heavy metal legends lose their edge in stunned silence.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex watched her heavy metal legends lose their edge in stunned silence."
+}
+]
+}
+]
+},
+{
+"s": 1,
+"units": [
+{
+"t": "Ryan Sitkowski tried to shred a dark gothic riff, only for Coma to flip his guitar into a silky hip-hop sample.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan Sitkowski tried to shred a dark gothic riff, only for Coma to flip his guitar into a silky hip-hop sample."
+}
+]
+},
+{
+"t": "Justin Morrow laid down a bouncy groove that sounded straight out of a midnight studio session, and Vinny Mauro swapped double-kick thunder for sharp hi-hat rolls.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin Morrow laid down a bouncy groove that sounded straight out of a midnight studio session, and Vinny Mauro swapped double-kick thunder for sharp hi-hat rolls."
+}
+]
+},
+{
+"t": "Even the silver skulls along the stone mantle seemed to bob to the rhythm.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Even the silver skulls along the stone mantle seemed to bob to the rhythm."
+}
+]
+},
+{
+"t": "\"This is utter heresy against heavy metal!\"",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "This is utter heresy against heavy metal!"
+}
+],
+"conf": "tag"
+},
+{
+"t": "Cyberhex declared, tossing a velvet cushion straight at Coma.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex declared, tossing a velvet cushion straight at Coma."
+}
+]
+}
+]
+},
+{
+"s": 2,
+"units": [
+{
+"t": "Coma laughed and dodged effortlessly, turning up the bass until the candelabras trembled.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma laughed and dodged effortlessly, turning up the bass until the candelabras trembled."
+}
+]
+},
+{
+"t": "\"Face it, queen, hip-hop owns this manor now!\"",
+"seg": [
+{
+"sp": "coma",
+"t": "Face it, queen, hip-hop owns this manor now!"
+}
+],
+"conf": "tag"
+},
+{
+"t": "He hit a dramatic beat drop that had Corey Taylor and Ivan Moody moving in rhythm while Chris Motionless threw a theatrical hand wave.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He hit a dramatic beat drop that had Corey Taylor and Ivan Moody moving in rhythm while Chris Motionless threw a theatrical hand wave."
+}
+]
+},
+{
+"t": "Cyberhex felt the fierce Filipina-Danish fire rise in her chest, her almond eyes locking onto her seven husbands.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex felt the fierce Filipina-Danish fire rise in her chest, her almond eyes locking onto her seven husbands."
+}
+]
+},
+{
+"t": "Nobody rewrites her metal legends without paying a heavy price.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Nobody rewrites her metal legends without paying a heavy price."
+}
+]
+}
+]
+},
+{
+"s": 3,
+"units": [
+{
+"t": "\"Wake up, boys!",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Wake up, boys!"
+}
+],
+"conf": "beat"
+},
+{
+"t": "That is not your sound!\"",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "That is not your sound!"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Cyberhex commanded, her voice slicing cleanly through the booming bassline.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex commanded, her voice slicing cleanly through the booming bassline."
+}
+]
+},
+{
+"t": "Corey Taylor blinked, looked at his own hand mid-rhyme, and let out a low, rumbling growl that drowned out the 808 kick.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey Taylor blinked, looked at his own hand mid-rhyme, and let out a low, rumbling growl that drowned out the 808 kick."
+}
+]
+},
+{
+"t": "Chris Motionless glared at his sudden streetwear bounce, Ryan Sitkowski gripped his guitar like a weapon, and Vinny Mauro slammed his drumsticks down with crushing metal force.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris Motionless glared at his sudden streetwear bounce, Ryan Sitkowski gripped his guitar like a weapon, and Vinny Mauro slammed his drumsticks down with crushing metal force."
+}
+]
+}
+]
+},
+{
+"s": 4,
+"units": [
+{
+"t": "Coma stepped back as Justin Morrow rattled his heavy silver chains like war drums and Ivan Moody glared across the room with fierce intensity.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma stepped back as Justin Morrow rattled his heavy silver chains like war drums and Ivan Moody glared across the room with fierce intensity."
+}
+]
+},
+{
+"t": "With one massive, united breakdown, all seven husbands unleashed a tidal wave of distorted riffs and thunderous drums that blew out the beat.",
+"seg": [
+{
+"sp": "narrator",
+"t": "With one massive, united breakdown, all seven husbands unleashed a tidal wave of distorted riffs and thunderous drums that blew out the beat."
+}
+]
+},
+{
+"t": "Coma stumbled backwards onto a pile of velvet pillows, his cap tilted crookedly as the hip-hop spell shattered into dark gothic sparks.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma stumbled backwards onto a pile of velvet pillows, his cap tilted crookedly as the hip-hop spell shattered into dark gothic sparks."
+}
+]
+}
+]
+},
+{
+"s": 5,
+"units": [
+{
+"t": "Not ready to surrender yet, Coma reached into his jacket for a pocket synthesiser and tried to drop a final trap beat over the ringing guitar feedback.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Not ready to surrender yet, Coma reached into his jacket for a pocket synthesiser and tried to drop a final trap beat over the ringing guitar feedback."
+}
+]
+},
+{
+"t": "Before he could press a single key, Ricky Horror swept his legs with a theatrical spin in towering boots, sending the synthesiser skidding across the stone floor.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Before he could press a single key, Ricky Horror swept his legs with a theatrical spin in towering boots, sending the synthesiser skidding across the stone floor."
+}
+]
+},
+{
+"t": "Corey Taylor caught it mid-air in one massive hand and crushed it with a triumphant roar while Chris Motionless struck a dramatic gothic pose over the wreckage.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey Taylor caught it mid-air in one massive hand and crushed it with a triumphant roar while Chris Motionless struck a dramatic gothic pose over the wreckage."
+}
+]
+}
+]
+},
+{
+"s": 6,
+"units": [
+{
+"t": "The remaining hip-hop energy dissolved into thin air as the heavy metal thunder filled every corner of Whispering Pine Manor once more.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The remaining hip-hop energy dissolved into thin air as the heavy metal thunder filled every corner of Whispering Pine Manor once more."
+}
+]
+},
+{
+"t": "Coma rubbed his head on the velvet cushions, grinning despite his defeat.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma rubbed his head on the velvet cushions, grinning despite his defeat."
+}
+]
+},
+{
+"t": "\"Okay, okay, you win, queen.",
+"seg": [
+{
+"sp": "coma",
+"t": "Okay, okay, you win, queen."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Nobody can pry heavy metal out of those seven.\"",
+"seg": [
+{
+"sp": "coma",
+"t": "Nobody can pry heavy metal out of those seven."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Ryan Sitkowski and Vinny Mauro laughed, already tuning their instruments back to drop-tuned perfection while Justin Morrow gave his silver chains one final, victorious rattle.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan Sitkowski and Vinny Mauro laughed, already tuning their instruments back to drop-tuned perfection while Justin Morrow gave his silver chains one final, victorious rattle."
+}
+]
+}
+]
+},
+{
+"s": 7,
+"units": [
+{
+"t": "Cyberhex rose smoothly from her throne, adjusting her silver chains with a wicked, triumphant grin.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex rose smoothly from her throne, adjusting her silver chains with a wicked, triumphant grin."
+}
+]
+},
+{
+"t": "\"Nice try, Coma, but my husbands belong to heavy metal forever.",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Nice try, Coma, but my husbands belong to heavy metal forever."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Now fetch my treats before I turn your beat machine into scrap!\"",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Now fetch my treats before I turn your beat machine into scrap!"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Before Coma could think of another trick, Corey Taylor and Ivan Moody already had crispy turon and bright hindbærsnitter ready for their queen.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Before Coma could think of another trick, Corey Taylor and Ivan Moody already had crispy turon and bright hindbærsnitter ready for their queen."
+}
+]
+},
+{
+"t": "The manor was loud, dark, and proudly metal once again.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The manor was loud, dark, and proudly metal once again."
+}
+]
+}
+]
+}
+]
+}

@@ -1,0 +1,435 @@
+{
+"id": "book1",
+"scenes": [
+{
+"s": 0,
+"units": [
+{
+"t": "Once upon a time, in a dark, misty forest kingdom, there lived a fierce and glamorous ruler named Cyberhex.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Once upon a time, in a dark, misty forest kingdom, there lived a fierce and glamorous ruler named Cyberhex."
+}
+]
+},
+{
+"t": "Draped in silver chains, black lace, and heavy platform boots, she commanded respect across the entire realm with a single glare.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Draped in silver chains, black lace, and heavy platform boots, she commanded respect across the entire realm with a single glare."
+}
+]
+},
+{
+"t": "Yet, she had one fatal flaw: she was strictly allergic to physical labour.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yet, she had one fatal flaw: she was strictly allergic to physical labour."
+}
+]
+},
+{
+"t": "Luckily, she had solved this problem through the magic of matrimony.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Luckily, she had solved this problem through the magic of matrimony."
+}
+]
+},
+{
+"t": "Deep in the Whispering Pine Woods stood a gothic, stone-and-velvet manor where Cyberhex lived.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Deep in the Whispering Pine Woods stood a gothic, stone-and-velvet manor where Cyberhex lived."
+}
+]
+},
+{
+"t": "There, she resided with her seven devoted husbands: Chris Motionless, Ricky Horror, Ryan Sitkowski, Justin Morrow, Vinny Mauro, along with Corey Taylor and Ivan Moody, two metal legends who had wandered in from another tour and simply decided to stay.",
+"seg": [
+{
+"sp": "narrator",
+"t": "There, she resided with her seven devoted husbands: Chris Motionless, Ricky Horror, Ryan Sitkowski, Justin Morrow, Vinny Mauro, along with Corey Taylor and Ivan Moody, two metal legends who had wandered in from another tour and simply decided to stay."
+}
+]
+},
+{
+"t": "Every morning at the crack of dawn, while the fog still clung to the gargoyles on the roof, the seven husbands marched off to their daily duties, whistling a heavy metal riff.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Every morning at the crack of dawn, while the fog still clung to the gargoyles on the roof, the seven husbands marched off to their daily duties, whistling a heavy metal riff."
+}
+]
+},
+{
+"t": "Well, six of them whistled anyway.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Well, six of them whistled anyway."
+}
+]
+}
+]
+},
+{
+"s": 1,
+"units": [
+{
+"t": "The seventh, Chris Motionless, simply brooded dramatically in full stage makeup while holding a feather duster like a gothic sceptre.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The seventh, Chris Motionless, simply brooded dramatically in full stage makeup while holding a feather duster like a gothic sceptre."
+}
+]
+},
+{
+"t": "\"Remember, my darling,\" Chris murmured in his velvet baritone, adjusting his black leather trench coat before tackling the living room cobwebs.",
+"seg": [
+{
+"sp": "chris",
+"t": "Remember, my darling,"
+},
+{
+"sp": "narrator",
+"t": "Chris murmured in his velvet baritone, adjusting his black leather trench coat before tackling the living room cobwebs."
+}
+]
+},
+{
+"t": "\"Life is pain, and so is getting red wine stains out of a velvet rug.",
+"seg": [
+{
+"sp": "chris",
+"t": "Life is pain, and so is getting red wine stains out of a velvet rug."
+}
+]
+},
+{
+"t": "Shall I bring you a fresh goblet of iced coffee before I vacuum?\"",
+"seg": [
+{
+"sp": "chris",
+"t": "Shall I bring you a fresh goblet of iced coffee before I vacuum?"
+}
+]
+},
+{
+"t": "\"You are a poet, Chris,\" Cyberhex sighed, not looking up from her pillows.",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "You are a poet, Chris,"
+},
+{
+"sp": "narrator",
+"t": "Cyberhex sighed, not looking up from her pillows."
+}
+]
+}
+]
+},
+{
+"s": 2,
+"units": [
+{
+"t": "\"Leave it on the skull coaster.",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Leave it on the skull coaster."
+}
+]
+},
+{
+"t": "And remember while ironing: don't burn the clothes, burn them instead!\"",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "And remember while ironing: don't burn the clothes, burn them instead!"
+}
+]
+},
+{
+"t": "she barked, locked in a State vs.",
+"seg": [
+{
+"sp": "narrator",
+"t": "she barked, locked in a State vs."
+}
+]
+},
+{
+"t": "State rally.",
+"seg": [
+{
+"sp": "narrator",
+"t": "State rally."
+}
+]
+},
+{
+"t": "While Chris lip-synced to sorrowful ballads as he folded laundry, the others worked tirelessly to maintain domestic harmony.",
+"seg": [
+{
+"sp": "narrator",
+"t": "While Chris lip-synced to sorrowful ballads as he folded laundry, the others worked tirelessly to maintain domestic harmony."
+}
+]
+},
+{
+"t": "Justin Morrow meticulously alphabetised the spice rack and polished the silver skull goblets with theatrical precision, making sure every single item gleamed in the dim light.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin Morrow meticulously alphabetised the spice rack and polished the silver skull goblets with theatrical precision, making sure every single item gleamed in the dim light."
+}
+]
+}
+]
+},
+{
+"s": 3,
+"units": [
+{
+"t": "Ricky Horror shredded through the overgrown hedges with hedge clippers as if playing a blistering guitar solo.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky Horror shredded through the overgrown hedges with hedge clippers as if playing a blistering guitar solo."
+}
+]
+}
+]
+},
+{
+"s": 4,
+"units": [
+{
+"t": "Vinny Mauro laid down a heavy, rhythmic thump with the mop across the marble floors.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny Mauro laid down a heavy, rhythmic thump with the mop across the marble floors."
+}
+]
+}
+]
+},
+{
+"s": 5,
+"units": [
+{
+"t": "In the back, Ryan Sitkowski aggressively beat the dust out of the velvet rugs like he was punishing a guitar at the end of a breakdown.",
+"seg": [
+{
+"sp": "narrator",
+"t": "In the back, Ryan Sitkowski aggressively beat the dust out of the velvet rugs like he was punishing a guitar at the end of a breakdown."
+}
+]
+},
+{
+"t": "Meanwhile, the two newest husbands handled the heavy outdoor chores.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Meanwhile, the two newest husbands handled the heavy outdoor chores."
+}
+]
+},
+{
+"t": "Corey Taylor aggressively power-washed the stone patio, roaring at the dirt.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey Taylor aggressively power-washed the stone patio, roaring at the dirt."
+}
+]
+}
+]
+},
+{
+"s": 6,
+"units": [
+{
+"t": "At the same time, Ivan Moody tried to load the dishwasher with regular dish soap, creating a foam apocalypse in the kitchen that Justin and Vinny had to mop up.",
+"seg": [
+{
+"sp": "narrator",
+"t": "At the same time, Ivan Moody tried to load the dishwasher with regular dish soap, creating a foam apocalypse in the kitchen that Justin and Vinny had to mop up."
+}
+]
+},
+{
+"t": "Through all of this chaos, Cyberhex remained completely horizontal.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Through all of this chaos, Cyberhex remained completely horizontal."
+}
+]
+},
+{
+"t": "Wrapped in a heavy band-hoodie blanket, she tapped furiously at her phone screen, commanding armies, upgrading her furnace, and rallying her alliance in Whiteout Survival.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wrapped in a heavy band-hoodie blanket, she tapped furiously at her phone screen, commanding armies, upgrading her furnace, and rallying her alliance in Whiteout Survival."
+}
+]
+},
+{
+"t": "\"Reinforcements are incoming, hold the Sunfire Castle!\"",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Reinforcements are incoming, hold the Sunfire Castle!"
+}
+]
+},
+{
+"t": "she barked at her phone screen.",
+"seg": [
+{
+"sp": "narrator",
+"t": "she barked at her phone screen."
+}
+]
+}
+]
+},
+{
+"s": 7,
+"units": [
+{
+"t": "She was entirely oblivious to the faint smell of burning toast drifting from the kitchen where Vinny and Ivan were attempting to make lunch.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She was entirely oblivious to the faint smell of burning toast drifting from the kitchen where Vinny and Ivan were attempting to make lunch."
+}
+]
+},
+{
+"t": "By sunset, the manor sparkled like a freshly polished silver chalice.",
+"seg": [
+{
+"sp": "narrator",
+"t": "By sunset, the manor sparkled like a freshly polished silver chalice."
+}
+]
+},
+{
+"t": "The seven husbands gathered around the throne room, exhausted, covered in soap suds, lawn clippings, and smudged eyeliner, presenting a five-course dinner on silver platters.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The seven husbands gathered around the throne room, exhausted, covered in soap suds, lawn clippings, and smudged eyeliner, presenting a five-course dinner on silver platters."
+}
+]
+},
+{
+"t": "Cyberhex finally locked her screen, stretching languidly like a spoiled, sleepy black cat.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex finally locked her screen, stretching languidly like a spoiled, sleepy black cat."
+}
+]
+},
+{
+"t": "She surveyed her spotless kingdom and her seven loyal spouses.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She surveyed her spotless kingdom and her seven loyal spouses."
+}
+]
+},
+{
+"t": "\"Acceptable,\" she declared with a regal nod, taking a bite of a perfectly seared steak.",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Acceptable,"
+},
+{
+"sp": "narrator",
+"t": "she declared with a regal nod, taking a bite of a perfectly seared steak."
+}
+]
+},
+{
+"t": "\"You may all rest now.",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "You may all rest now."
+}
+]
+},
+{
+"t": "Tomorrow, we conquer the frostlands again.",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Tomorrow, we conquer the frostlands again."
+}
+]
+},
+{
+"t": "And Chris?",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "And Chris?"
+}
+]
+},
+{
+"t": "The baseboards are looking a little dusty.\"",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "The baseboards are looking a little dusty."
+}
+]
+},
+{
+"t": "Chris placed a pale, dramatic hand over his heart and bowed low.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris placed a pale, dramatic hand over his heart and bowed low."
+}
+]
+},
+{
+"t": "\"For you, my queen, I will banish every speck of dust into the void.\"",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "For you, my queen, I will banish every speck of dust into the void."
+}
+]
+},
+{
+"t": "And so, they all lived happily, cleanly, and thoroughly distracted ever after.",
+"seg": [
+{
+"sp": "narrator",
+"t": "And so, they all lived happily, cleanly, and thoroughly distracted ever after."
+}
+]
+}
+]
+}
+]
+}

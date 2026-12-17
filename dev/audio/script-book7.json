@@ -1,0 +1,307 @@
+{
+"id": "book7",
+"scenes": [
+{
+"s": 0,
+"units": [
+{
+"t": "Minutes after the final Bossche bol, crispy turon, and foil tray of kapsalon vanished from Friday night's banquet tables, a catastrophic food coma descended over Whispering Pine Manor.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Minutes after the final Bossche bol, crispy turon, and foil tray of kapsalon vanished from Friday night's banquet tables, a catastrophic food coma descended over Whispering Pine Manor."
+}
+]
+}
+]
+},
+{
+"s": 1,
+"units": [
+{
+"t": "Across the candlelit gothic parlour, Craig lay slumped right in the middle between Yulia and Wandlewolf on the plush crimson velvet sofa, surrounded by empty plates of birria tacos, discarded rib bones, and a nearly empty bottle of \"Manor Hot Sauce, Level: Regret.\"",
+"seg": [
+{
+"sp": "narrator",
+"t": "Across the candlelit gothic parlour, Craig lay slumped right in the middle between Yulia and Wandlewolf on the plush crimson velvet sofa, surrounded by empty plates of birria tacos, discarded rib bones, and a nearly empty bottle of"
+},
+{
+"sp": "craig",
+"t": "Manor Hot Sauce, Level: Regret."
+}
+]
+}
+]
+},
+{
+"s": 2,
+"units": [
+{
+"t": "Nearby by the roaring stone fireplace, Englio groaned dramatically while rubbing his stomach after demolishing an entire platter of Scotch bonnet jerk chicken, and Coma was sprawled sideways across an ottoman with powdered sugar from the poffertjes and hindbærsnitter still dusting his beard.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Nearby by the roaring stone fireplace, Englio groaned dramatically while rubbing his stomach after demolishing an entire platter of Scotch bonnet jerk chicken, and Coma was sprawled sideways across an ottoman with powdered sugar from the poffertjes and hindbærsnitter still dusting his beard."
+}
+]
+}
+]
+},
+{
+"s": 3,
+"units": [
+{
+"t": "Even the seven towering metalhead husbands looked thoroughly defeated, until every phone in the room suddenly erupted with shrieking Whiteout Survival raid alarms for the midnight Sunfire Castle battle.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Even the seven towering metalhead husbands looked thoroughly defeated, until every phone in the room suddenly erupted with shrieking Whiteout Survival raid alarms for the midnight Sunfire Castle battle."
+}
+]
+}
+]
+},
+{
+"s": 4,
+"units": [
+{
+"t": "\"Up, you dramatic legends, our castle is under siege!\"",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Up, you dramatic legends, our castle is under siege!"
+}
+]
+},
+{
+"t": "Cyberhex barked from her crimson velvet throne, kicking her towering platform boots back onto the stone floor.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex barked from her crimson velvet throne, kicking her towering platform boots back onto the stone floor."
+}
+]
+},
+{
+"t": "With her long, wavy jet-black hair and silver chain accents cascading over her black lace dress, she leaned smoothly over to bury her nose straight into Chris Motionless's leather-clad armpit for a quick strategic comfort sniff while her thumb launched a massive rally on her glowing screen.",
+"seg": [
+{
+"sp": "narrator",
+"t": "With her long, wavy jet-black hair and silver chain accents cascading over her black lace dress, she leaned smoothly over to bury her nose straight into Chris Motionless's leather-clad armpit for a quick strategic comfort sniff while her thumb launched a massive rally on her glowing screen."
+}
+]
+}
+]
+},
+{
+"s": 5,
+"units": [
+{
+"t": "Chris barely blinked, smoothly raising his arm like a seasoned tactical armrest while his bleached blonde hair caught the candlelight and his free hand tapped out troop formations.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris barely blinked, smoothly raising his arm like a seasoned tactical armrest while his bleached blonde hair caught the candlelight and his free hand tapped out troop formations."
+}
+]
+}
+]
+},
+{
+"s": 6,
+"units": [
+{
+"t": "Across the room, Corey Taylor and Ivan Moody staggered upright, immediately clutching their chests as a wave of severe tikka masala, buffalo wing, and Scotch bonnet heartburn struck them simultaneously.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Across the room, Corey Taylor and Ivan Moody staggered upright, immediately clutching their chests as a wave of severe tikka masala, buffalo wing, and Scotch bonnet heartburn struck them simultaneously."
+}
+]
+}
+]
+},
+{
+"s": 7,
+"units": [
+{
+"t": "\"My soul is leaving my body, and it tastes like pure regret,\" Ivan Moody wheezed, his red handprint face paint glistening with sweat as he chugged antacids straight from the bottle while Corey Taylor paced the stone floor fanning his face with a velvet throw pillow.",
+"seg": [
+{
+"sp": "yulia",
+"t": "My soul is leaving my body, and it tastes like pure regret,"
+},
+{
+"sp": "narrator",
+"t": "Ivan Moody wheezed, his red handprint face paint glistening with sweat as he chugged antacids straight from the bottle while Corey Taylor paced the stone floor fanning his face with a velvet throw pillow."
+}
+]
+},
+{
+"t": "Over on the sofa, Yulia snapped back into ruthless competitive focus, firing off rapid-fire alliance pings while nudging Craig in the ribs so he could time his march speedups right alongside Wandlewolf.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Over on the sofa, Yulia snapped back into ruthless competitive focus, firing off rapid-fire alliance pings while nudging Craig in the ribs so he could time his march speedups right alongside Wandlewolf."
+}
+]
+}
+]
+},
+{
+"s": 8,
+"units": [
+{
+"t": "\"Stop groaning and reinforce the eastern turret before the enemy whales hit!\"",
+"seg": [
+{
+"sp": "craig",
+"t": "Stop groaning and reinforce the eastern turret before the enemy whales hit!"
+}
+]
+},
+{
+"t": "Yulia ordered, her eyes locked onto her screen as Craig deadpanned, \"If my march gets wiped because of a kapsalon coma, I am filing a formal complaint with the kitchen.\"",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia ordered, her eyes locked onto her screen as Craig deadpanned,"
+},
+{
+"sp": "craig",
+"t": "If my march gets wiped because of a kapsalon coma, I am filing a formal complaint with the kitchen."
+}
+]
+},
+{
+"t": "Beside the fireplace, Englio forced himself upright, grabbing a cold bottle of water and barking out garrison coordinates with calm military precision despite looking like he might spontaneously combust from spicy jerk chicken.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Beside the fireplace, Englio forced himself upright, grabbing a cold bottle of water and barking out garrison coordinates with calm military precision despite looking like he might spontaneously combust from spicy jerk chicken."
+}
+]
+}
+]
+},
+{
+"s": 9,
+"units": [
+{
+"t": "Meanwhile, Ricky Horror and Ryan Sitkowski collapsed back-to-back against the grand gothic staircase, squinting at their screens through smudged cross-hatch eye makeup while trying to heal wounded troops with trembling, grease-stained fingers.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Meanwhile, Ricky Horror and Ryan Sitkowski collapsed back-to-back against the grand gothic staircase, squinting at their screens through smudged cross-hatch eye makeup while trying to heal wounded troops with trembling, grease-stained fingers."
+}
+]
+},
+{
+"t": "Vinny Mauro attempted to hype up the room by drumming an aggressive war beat on his white skeletal chest harness, only to stop dead in his tracks with a horrified hiccup that made Justin Morrow, the sole pink-haired trendsetter of the house, rattle his heavy silver wallet chains in pure annoyance.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny Mauro attempted to hype up the room by drumming an aggressive war beat on his white skeletal chest harness, only to stop dead in his tracks with a horrified hiccup that made Justin Morrow, the sole pink-haired trendsetter of the house, rattle his heavy silver wallet chains in pure annoyance."
+}
+]
+}
+]
+},
+{
+"s": 10,
+"units": [
+{
+"t": "Over on the ottoman, Coma cracked one eye open beneath his black baseball cap, launched a single last-second reinforcement march into the castle, and immediately muttered, \"If my infantry dies because of a Bossche bol, I'm haunting this manor.\"",
+"seg": [
+{
+"sp": "narrator",
+"t": "Over on the ottoman, Coma cracked one eye open beneath his black baseball cap, launched a single last-second reinforcement march into the castle, and immediately muttered,"
+},
+{
+"sp": "coma",
+"t": "If my infantry dies because of a Bossche bol, I'm haunting this manor."
+}
+]
+}
+]
+},
+{
+"s": 11,
+"units": [
+{
+"t": "As the final enemy whale alliance slammed into Sunfire Castle, the entire parlour held its breath in agonising, heartburn-fuelled silence.",
+"seg": [
+{
+"sp": "narrator",
+"t": "As the final enemy whale alliance slammed into Sunfire Castle, the entire parlour held its breath in agonising, heartburn-fuelled silence."
+}
+]
+},
+{
+"t": "Yulia, Craig, and Wandlewolf shouted countdowns in unison from the velvet sofa while Corey Taylor and Ivan Moody watched the battle timer tick down to zero through watery eyes.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia, Craig, and Wandlewolf shouted countdowns in unison from the velvet sofa while Corey Taylor and Ivan Moody watched the battle timer tick down to zero through watery eyes."
+}
+]
+},
+{
+"t": "When the golden victory banner finally flashed across every phone in the room, a deafening cheer shook the gothic rafters, followed immediately by twenty collective groans of indigestion.",
+"seg": [
+{
+"sp": "narrator",
+"t": "When the golden victory banner finally flashed across every phone in the room, a deafening cheer shook the gothic rafters, followed immediately by twenty collective groans of indigestion."
+}
+]
+},
+{
+"t": "Cyberhex smirked triumphantly, treating herself to one more celebratory sniff under Chris Motionless's leather-clad arm as the adrenaline finally faded.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex smirked triumphantly, treating herself to one more celebratory sniff under Chris Motionless's leather-clad arm as the adrenaline finally faded."
+}
+]
+}
+]
+},
+{
+"s": 12,
+"units": [
+{
+"t": "Exhausted, stuffed, and victorious, the Friday night guests slowly dragged themselves off the velvet furniture to head home before sunrise.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Exhausted, stuffed, and victorious, the Friday night guests slowly dragged themselves off the velvet furniture to head home before sunrise."
+}
+]
+},
+{
+"t": "Yulia and Wandlewolf grabbed their jackets, Craig gave a deadpan two-finger salute from the doorway, Englio nodded farewell to the husbands, and Coma stumbled out into the misty courtyard clutching a takeout bag of leftover hindbærsnitter.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia and Wandlewolf grabbed their jackets, Craig gave a deadpan two-finger salute from the doorway, Englio nodded farewell to the husbands, and Coma stumbled out into the misty courtyard clutching a takeout bag of leftover hindbærsnitter."
+}
+]
+}
+]
+},
+{
+"s": 13,
+"units": [
+{
+"t": "Chris Motionless and Corey Taylor bolted the heavy oak front doors behind the departing crew, leaving the seven groaning husbands to collapse across the parlour floor while their queen curled up victoriously on her velvet throne.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris Motionless and Corey Taylor bolted the heavy oak front doors behind the departing crew, leaving the seven groaning husbands to collapse across the parlour floor while their queen curled up victoriously on her velvet throne."
+}
+]
+}
+]
+}
+]
+}

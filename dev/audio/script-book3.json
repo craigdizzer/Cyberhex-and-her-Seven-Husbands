@@ -1,0 +1,321 @@
+{
+"id": "book3",
+"scenes": [
+{
+"s": 0,
+"units": [
+{
+"t": "Right in the middle of a massive Whiteout Survival Sunfire Castle siege, Cyberhex's connection froze with a dreaded red ping icon.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Right in the middle of a massive Whiteout Survival Sunfire Castle siege, Cyberhex's connection froze with a dreaded red ping icon."
+}
+]
+},
+{
+"t": "Outside in the Whispering Pine Woods, a mischievous forest spirit had snapped the manor's fibre-optic line just to watch the chaos unfold.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Outside in the Whispering Pine Woods, a mischievous forest spirit had snapped the manor's fibre-optic line just to watch the chaos unfold."
+}
+]
+},
+{
+"t": "Cyberhex glared at her frozen screen, slowly set her phone down on her velvet chaise, and delivered a single, lethal command: \"Fix it.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex glared at her frozen screen, slowly set her phone down on her velvet chaise, and delivered a single, lethal command:"
+},
+{
+"sp": "cyberhex",
+"t": "Fix it."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Now.\"",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Now."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 1,
+"units": [
+{
+"t": "Her seven husbands bolted out the door without a second's hesitation.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Her seven husbands bolted out the door without a second's hesitation."
+}
+]
+}
+]
+},
+{
+"s": 2,
+"units": [
+{
+"t": "Out in the misty, freezing pines, Chris Motionless marched straight up to the severed cable, slicked-back bleached blonde hair and geometric eye paint glowing under a beam of moonlight.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Out in the misty, freezing pines, Chris Motionless marched straight up to the severed cable, slicked-back bleached blonde hair and geometric eye paint glowing under a beam of moonlight."
+}
+]
+},
+{
+"t": "He raised his pale hands like a tragic gothic priest and chanted dramatic Latin at the treetops, demanding the forest spirit release its grip on the household bandwidth.",
+"seg": [
+{
+"sp": "narrator",
+"t": "He raised his pale hands like a tragic gothic priest and chanted dramatic Latin at the treetops, demanding the forest spirit release its grip on the household bandwidth."
+}
+]
+},
+{
+"t": "Beside him, Corey Taylor puffed out his thick neck and let out a deafening roar that shook pine needles loose from the branches.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Beside him, Corey Taylor puffed out his thick neck and let out a deafening roar that shook pine needles loose from the branches."
+}
+]
+}
+]
+},
+{
+"s": 3,
+"units": [
+{
+"t": "Ivan Moody prowled the dark perimeter with fierce intensity, flexing tattooed arms and glaring into the swirling fog as if daring any poltergeist to step closer, while Justin Morrow waved smoking sage incense and hissed theatrical warnings in black lipstick.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan Moody prowled the dark perimeter with fierce intensity, flexing tattooed arms and glaring into the swirling fog as if daring any poltergeist to step closer, while Justin Morrow waved smoking sage incense and hissed theatrical warnings in black lipstick."
+}
+]
+},
+{
+"t": "Meanwhile, Ryan Sitkowski, Ricky Horror, and Vinny Mauro completely ignored the supernatural theatrics and dropped to their knees in the mud, inspecting the snapped fibre-optic line with urgent, practical focus.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Meanwhile, Ryan Sitkowski, Ricky Horror, and Vinny Mauro completely ignored the supernatural theatrics and dropped to their knees in the mud, inspecting the snapped fibre-optic line with urgent, practical focus."
+}
+]
+},
+{
+"t": "Suddenly, a pale wisp of mist coiled around the broken cable like an icy phantom, sending blue static sparks towards Ryan's fingers.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Suddenly, a pale wisp of mist coiled around the broken cable like an icy phantom, sending blue static sparks towards Ryan's fingers."
+}
+]
+}
+]
+},
+{
+"s": 4,
+"units": [
+{
+"t": "Without blinking, Vinny Mauro and Ryan Sitkowski unhooked their heavy silver wallet chains and grabbed a roll of industrial duct tape, wrapping and splicing the severed ends together with chaotic metalhead engineering while Ricky Horror held a metal reflector dish aloft like a satellite tower to catch the stray signal.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Without blinking, Vinny Mauro and Ryan Sitkowski unhooked their heavy silver wallet chains and grabbed a roll of industrial duct tape, wrapping and splicing the severed ends together with chaotic metalhead engineering while Ricky Horror held a metal reflector dish aloft like a satellite tower to catch the stray signal."
+}
+]
+}
+]
+},
+{
+"s": 5,
+"units": [
+{
+"t": "The forest spirit shrieked in frustration, whipping up a freezing gust of wind that blew leaves across their faces and threatened to tear the makeshift splice apart.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The forest spirit shrieked in frustration, whipping up a freezing gust of wind that blew leaves across their faces and threatened to tear the makeshift splice apart."
+}
+]
+},
+{
+"t": "\"Hold the line!\"",
+"seg": [
+{
+"sp": "corey",
+"t": "Hold the line!"
+}
+],
+"conf": "beat"
+},
+{
+"t": "Corey bellowed into the dark woods, stepping forward alongside Ivan to shield the three kneeling musicians from the supernatural gale with their own bodies.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey bellowed into the dark woods, stepping forward alongside Ivan to shield the three kneeling musicians from the supernatural gale with their own bodies."
+}
+]
+}
+]
+},
+{
+"s": 6,
+"units": [
+{
+"t": "Chris joined in, billowing his black leather trench coat wide like giant bat wings to block the wind while shouting gothic curses into the night.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris joined in, billowing his black leather trench coat wide like giant bat wings to block the wind while shouting gothic curses into the night."
+}
+]
+},
+{
+"t": "With one final wrap of silver chain and duct tape, the fibre-optic line hummed back to life with a bright blue pulse.",
+"seg": [
+{
+"sp": "narrator",
+"t": "With one final wrap of silver chain and duct tape, the fibre-optic line hummed back to life with a bright blue pulse."
+}
+]
+},
+{
+"t": "Defeated by sheer stubborn devotion, the spirit hissed and vanished back into the mist.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Defeated by sheer stubborn devotion, the spirit hissed and vanished back into the mist."
+}
+]
+},
+{
+"t": "Back inside the warm manor, Cyberhex's phone screen snapped back to full bars just three seconds before her rally timer hit zero.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Back inside the warm manor, Cyberhex's phone screen snapped back to full bars just three seconds before her rally timer hit zero."
+}
+]
+},
+{
+"t": "She tapped furiously with lightning speed, crushed the enemy stronghold, and let out a low, victorious purr from beneath her pile of velvet blankets.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She tapped furiously with lightning speed, crushed the enemy stronghold, and let out a low, victorious purr from beneath her pile of velvet blankets."
+}
+]
+}
+]
+},
+{
+"s": 7,
+"units": [
+{
+"t": "Moments later, the front doors swung open and all seven husbands stumbled inside, soaked in mist and covered from head to toe in mud, pine needles, and stray silver links.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Moments later, the front doors swung open and all seven husbands stumbled inside, soaked in mist and covered from head to toe in mud, pine needles, and stray silver links."
+}
+]
+},
+{
+"t": "Chris Motionless smoothed down his damp blonde hair, his eye makeup slightly smudged, and gave a tired bow.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris Motionless smoothed down his damp blonde hair, his eye makeup slightly smudged, and gave a tired bow."
+}
+]
+},
+{
+"t": "Cyberhex didn't even look up from her victory rewards.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex didn't even look up from her victory rewards."
+}
+]
+},
+{
+"t": "\"Acceptable work, boys.",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Acceptable work, boys."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Remember: don't burn the clothes, burn them instead.",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Remember: don't burn the clothes, burn them instead."
+}
+],
+"conf": "beat"
+},
+{
+"t": "Now go wash up and bring me crispy Danish flæskesteg bites.\"",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Now go wash up and bring me crispy Danish flæskesteg bites."
+}
+],
+"conf": "beat"
+}
+]
+},
+{
+"s": 8,
+"units": [
+{
+"t": "Exhausted, muddy, yet beaming with absolute pride, the seven metal legends immediately scrambled towards the kitchen to whip up crunchy pork belly bites and warm gløgg for their queen.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Exhausted, muddy, yet beaming with absolute pride, the seven metal legends immediately scrambled towards the kitchen to whip up crunchy pork belly bites and warm gløgg for their queen."
+}
+]
+},
+{
+"t": "Corey Taylor cracked his knuckles over a sizzling cast-iron pan while Ivan Moody plated the snacks with fierce care.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey Taylor cracked his knuckles over a sizzling cast-iron pan while Ivan Moody plated the snacks with fierce care."
+}
+]
+},
+{
+"t": "Whatever monsters lurked in the woods or the router, nothing would ever stand between Cyberhex, her gaming empire, and her seven fiercely devoted husbands.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Whatever monsters lurked in the woods or the router, nothing would ever stand between Cyberhex, her gaming empire, and her seven fiercely devoted husbands."
+}
+]
+}
+]
+}
+]
+}

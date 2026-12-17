@@ -1,0 +1,332 @@
+{
+"id": "book10",
+"scenes": [
+{
+"s": 0,
+"units": [
+{
+"t": "By Sunday morning, Whispering Pine Manor looked less like a gothic fortress and more like a luxury wellness retreat run by heavy metal warriors.",
+"seg": [
+{
+"sp": "narrator",
+"t": "By Sunday morning, Whispering Pine Manor looked less like a gothic fortress and more like a luxury wellness retreat run by heavy metal warriors."
+}
+]
+}
+]
+},
+{
+"s": 1,
+"units": [
+{
+"t": "Following Friday's spicy food coma and Saturday night's haunted mirror exorcism, Cyberhex had declared a mandatory Sunday spa morning, and banned leather, chains, and drumsticks until noon.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Following Friday's spicy food coma and Saturday night's haunted mirror exorcism, Cyberhex had declared a mandatory Sunday spa morning, and banned leather, chains, and drumsticks until noon."
+}
+]
+},
+{
+"t": "She lounged regally on her crimson velvet throne wearing a black-and-crimson silk robe over her lace corset, her long, wavy jet-black hair gleaming with its permanent pastel-pink face-framing streaks, paired with smoky burgundy-and-black winged eyeliner, glossy crimson lipstick, silver gothic cross earrings, and her black lace choker with its crimson heart pendant.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She lounged regally on her crimson velvet throne wearing a black-and-crimson silk robe over her lace corset, her long, wavy jet-black hair gleaming with its permanent pastel-pink face-framing streaks, paired with smoky burgundy-and-black winged eyeliner, glossy crimson lipstick, silver gothic cross earrings, and her black lace choker with its crimson heart pendant."
+}
+]
+}
+]
+},
+{
+"s": 2,
+"units": [
+{
+"t": "Around the candlelit parlor, all seven towering husbands had been forced into plush crimson and black satin spa robes, thick pink clay face masks, and chilled cucumber eye slices, with their pink-streaked hair wrapped up in fluffy rose-colored towels for a deep botanical steam treatment.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Around the candlelit parlor, all seven towering husbands had been forced into plush crimson and black satin spa robes, thick pink clay face masks, and chilled cucumber eye slices, with their pink-streaked hair wrapped up in fluffy rose-colored towels for a deep botanical steam treatment."
+}
+]
+}
+]
+},
+{
+"s": 3,
+"units": [
+{
+"t": "Promptly at ten, the heavy oak doors swung open to admit Yulia, Wandlewolf, Craig, and Englio, who had been personally summoned by Cyberhex to act as ruthless Sunday morning fashion judges (while Coma was still sleeping off his mirror trauma at home).",
+"seg": [
+{
+"sp": "narrator",
+"t": "Promptly at ten, the heavy oak doors swung open to admit Yulia, Wandlewolf, Craig, and Englio, who had been personally summoned by Cyberhex to act as ruthless Sunday morning fashion judges (while Coma was still sleeping off his mirror trauma at home)."
+}
+]
+}
+]
+},
+{
+"s": 4,
+"units": [
+{
+"t": "Yulia and Wandlewolf immediately grabbed ornate gilded scorecards from the side table, bursting into laughter at the sight of seven heavily tattooed rock stars sitting motionless with pink mud plastered across their faces.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia and Wandlewolf immediately grabbed ornate gilded scorecards from the side table, bursting into laughter at the sight of seven heavily tattooed rock stars sitting motionless with pink mud plastered across their faces."
+}
+]
+},
+{
+"t": "Craig leaned against the stone mantelpiece with a steaming mug of coffee, raising a gilded scorecard on which he had scrawled an enormous eleven in gold marker.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig leaned against the stone mantelpiece with a steaming mug of coffee, raising a gilded scorecard on which he had scrawled an enormous eleven in gold marker."
+}
+]
+},
+{
+"t": "\"Nine out of ten for intimidation, minus two points for the cucumber slipping off your eyebrow, and four bonus points for having the nerve to wear that robe,\" he deadpanned.",
+"seg": [
+{
+"sp": "yulia",
+"t": "Nine out of ten for intimidation, minus two points for the cucumber slipping off your eyebrow, and four bonus points for having the nerve to wear that robe,"
+},
+{
+"sp": "narrator",
+"t": "he deadpanned."
+}
+]
+},
+{
+"t": "\"Eleven.",
+"seg": [
+{
+"sp": "yulia",
+"t": "Eleven."
+}
+]
+},
+{
+"t": "My scoring system is flawless.\"",
+"seg": [
+{
+"sp": "yulia",
+"t": "My scoring system is flawless."
+}
+]
+}
+]
+},
+{
+"s": 5,
+"units": [
+{
+"t": "Beside the hearth, Englio folded his arms and surveyed the lineup with the solemn gravity of an Olympic judge, nodding approvingly at Chris Motionless, who sat calmly with his feet soaking in a copper basin filled with rose petals and warm water while his geometric black left-eye makeup poked neatly out around his pink clay mask.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Beside the hearth, Englio folded his arms and surveyed the lineup with the solemn gravity of an Olympic judge, nodding approvingly at Chris Motionless, who sat calmly with his feet soaking in a copper basin filled with rose petals and warm water while his geometric black left-eye makeup poked neatly out around his pink clay mask."
+}
+]
+}
+]
+},
+{
+"s": 6,
+"units": [
+{
+"t": "Naturally, peaceful relaxation lasted less than five minutes.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Naturally, peaceful relaxation lasted less than five minutes."
+}
+]
+}
+]
+},
+{
+"s": 7,
+"units": [
+{
+"t": "Ivan Moody, wearing a ridiculously fluffy pink robe over his tattooed shoulders and trying to keep his red handprint forehead paint from smudging into his clay mask, flexed his arms and declared that his spa posture was objectively superior to Corey Taylor's.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ivan Moody, wearing a ridiculously fluffy pink robe over his tattooed shoulders and trying to keep his red handprint forehead paint from smudging into his clay mask, flexed his arms and declared that his spa posture was objectively superior to Corey Taylor's."
+}
+]
+},
+{
+"t": "Corey Taylor, who was sitting beside a steaming cedar soaking tub holding a piece of pink-painted padded armor he had insisted on \"conditioning\" with leather balm, scoffed loudly and flicked a cucumber slice straight across the room.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey Taylor, who was sitting beside a steaming cedar soaking tub holding a piece of pink-painted padded armor he had insisted on conditioning with leather balm, scoffed loudly and flicked a cucumber slice straight across the room."
+}
+]
+}
+]
+},
+{
+"s": 8,
+"units": [
+{
+"t": "Within seconds, Ivan Moody and Corey Taylor had turned the chilled cucumber bowl into an arsenal of edible throwing stars, launching green discs across the parlor while Vinny Mauro threw his head back and laughed so hard his clay mask cracked right down the middle.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Within seconds, Ivan Moody and Corey Taylor had turned the chilled cucumber bowl into an arsenal of edible throwing stars, launching green discs across the parlor while Vinny Mauro threw his head back and laughed so hard his clay mask cracked right down the middle."
+}
+]
+}
+]
+},
+{
+"s": 9,
+"units": [
+{
+"t": "Ricky Horror refused to budge from his velvet chaise, keeping both cucumber slices firmly pressed over his eyes while muttering that nobody was ruining his pore-cleansing cycle, while Ryan Sitkowski sat neck-deep in the steaming cedar tub looking entirely unbothered by the flying vegetables.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ricky Horror refused to budge from his velvet chaise, keeping both cucumber slices firmly pressed over his eyes while muttering that nobody was ruining his pore-cleansing cycle, while Ryan Sitkowski sat neck-deep in the steaming cedar tub looking entirely unbothered by the flying vegetables."
+}
+]
+},
+{
+"t": "Justin Morrow, his signature short pink hair standing vibrantly above his satin robe, used a tiny pink spa spoon to flick clay droplets back at Vinny Mauro while Yulia and Wandlewolf furiously scribbled down penalty points.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Justin Morrow, his signature short pink hair standing vibrantly above his satin robe, used a tiny pink spa spoon to flick clay droplets back at Vinny Mauro while Yulia and Wandlewolf furiously scribbled down penalty points."
+}
+]
+}
+]
+},
+{
+"s": 10,
+"units": [
+{
+"t": "\"Enough chaos, time for the rinse and steam!\"",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Enough chaos, time for the rinse and steam!"
+}
+]
+},
+{
+"t": "Cyberhex commanded, tapping her silver goblet before gliding over to the steam vents where the husbands' leather jackets had been hanging on gilded racks to air out after Saturday's antique market dust.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex commanded, tapping her silver goblet before gliding over to the steam vents where the husbands' leather jackets had been hanging on gilded racks to air out after Saturday's antique market dust."
+}
+]
+}
+]
+},
+{
+"s": 11,
+"units": [
+{
+"t": "As the six dyed husbands headed to the marble washbasins to rinse off their clay masks and unwrap their steamed hair towels, a collective gasp echoed from the bathroom.",
+"seg": [
+{
+"sp": "narrator",
+"t": "As the six dyed husbands headed to the marble washbasins to rinse off their clay masks and unwrap their steamed hair towels, a collective gasp echoed from the bathroom."
+}
+]
+},
+{
+"t": "The intensive botanical steam and clarifying spa cleanser had completely stripped out Saturday's temporary pink dye, restoring Chris Motionless's sleek bleached blonde hair, Corey Taylor's classic slicked-back dirty-blond hair, Ricky Horror's jet-black locks, Ryan Sitkowski's dark trim, Vinny Mauro's wavy brown-black hair, and Ivan Moody's reddish-brown goatee back to their original signature colors, leaving only Cyberhex with her permanent pastel-pink streaks and Justin Morrow with his natural-born neon pink.",
+"seg": [
+{
+"sp": "narrator",
+"t": "The intensive botanical steam and clarifying spa cleanser had completely stripped out Saturday's temporary pink dye, restoring Chris Motionless's sleek bleached blonde hair, Corey Taylor's classic slicked-back dirty-blond hair, Ricky Horror's jet-black locks, Ryan Sitkowski's dark trim, Vinny Mauro's wavy brown-black hair, and Ivan Moody's reddish-brown goatee back to their original signature colors, leaving only Cyberhex with her permanent pastel-pink streaks and Justin Morrow with his natural-born neon pink."
+}
+]
+}
+]
+},
+{
+"s": 12,
+"units": [
+{
+"t": "Back in the parlor, the freshly rinsed husbands paraded out in their satin robes, still sporting a few stray pink clay smudges around their ears, just in time for the grand finale event: the official Leather Jacket Steam & Sniff Inspection.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Back in the parlor, the freshly rinsed husbands paraded out in their satin robes, still sporting a few stray pink clay smudges around their ears, just in time for the grand finale event: the official Leather Jacket Steam & Sniff Inspection."
+}
+]
+}
+]
+},
+{
+"s": 13,
+"units": [
+{
+"t": "Yulia, Wandlewolf, Craig, and Englio stood beside the gilded garment rack holding up official judge scorecards as Cyberhex stepped down from her throne to inspect which steamed leather jacket smelled best.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia, Wandlewolf, Craig, and Englio stood beside the gilded garment rack holding up official judge scorecards as Cyberhex stepped down from her throne to inspect which steamed leather jacket smelled best."
+}
+]
+},
+{
+"t": "She bypassed Corey Taylor's smoke-scented vest and Ricky Horror's antique-dust coat, walking straight up to Chris Motionless as he slipped his freshly steamed, high-collared black leather jacket back over his satin robe.",
+"seg": [
+{
+"sp": "narrator",
+"t": "She bypassed Corey Taylor's smoke-scented vest and Ricky Horror's antique-dust coat, walking straight up to Chris Motionless as he slipped his freshly steamed, high-collared black leather jacket back over his satin robe."
+}
+]
+}
+]
+},
+{
+"s": 14,
+"units": [
+{
+"t": "With practiced grace, Cyberhex leaned in, buried her nose straight into Chris Motionless's leather-clad armpit for a thorough, deeply satisfied comfort sniff, and held up a golden \"10\" card while Yulia, Wandlewolf, Craig, and Englio raised matching tens in unanimous agreement.",
+"seg": [
+{
+"sp": "narrator",
+"t": "With practiced grace, Cyberhex leaned in, buried her nose straight into Chris Motionless's leather-clad armpit for a thorough, deeply satisfied comfort sniff, and held up a golden 10 card while Yulia, Wandlewolf, Craig, and Englio raised matching tens in unanimous agreement."
+}
+]
+}
+]
+},
+{
+"s": 15,
+"units": [
+{
+"t": "With the spa judging officially concluded and noon approaching, Yulia, Wandlewolf, Craig, and Englio handed back their scorecards, shared a quick round of espresso and pastries in the foyer, and headed out for their Sunday lunch plans.",
+"seg": [
+{
+"sp": "narrator",
+"t": "With the spa judging officially concluded and noon approaching, Yulia, Wandlewolf, Craig, and Englio handed back their scorecards, shared a quick round of espresso and pastries in the foyer, and headed out for their Sunday lunch plans."
+}
+]
+},
+{
+"t": "Behind them, the seven husbands, now back to their classic heavy metal hair colors, though still lounging comfortably in satin robes with faint pink clay traces, settled back into the parlor, completely unaware that their quiet Sunday afternoon was about to be shattered by a knock at the manor gates.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Behind them, the seven husbands, now back to their classic heavy metal hair colors, though still lounging comfortably in satin robes with faint pink clay traces, settled back into the parlor, completely unaware that their quiet Sunday afternoon was about to be shattered by a knock at the manor gates."
+}
+]
+}
+]
+}
+]
+}

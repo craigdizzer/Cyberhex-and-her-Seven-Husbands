@@ -1,0 +1,408 @@
+{
+"id": "book4",
+"scenes": [
+{
+"s": 0,
+"units": [
+{
+"t": "When Cyberhex invited her top Whiteout Survival alliance squad (Yulia, Wandlewolf, Coma, Englio, and Craig) to Whispering Pine Manor for a weekend strategy rally, she completely forgot one tiny detail: she had told them she lived in a humble, draughty medieval cabin.",
+"seg": [
+{
+"sp": "narrator",
+"t": "When Cyberhex invited her top Whiteout Survival alliance squad (Yulia, Wandlewolf, Coma, Englio, and Craig) to Whispering Pine Manor for a weekend strategy rally, she completely forgot one tiny detail: she had told them she lived in a humble, draughty medieval cabin."
+}
+]
+},
+{
+"t": "With her five friends arriving in three hours, the gothic mansion went into full panic mode.",
+"seg": [
+{
+"sp": "narrator",
+"t": "With her five friends arriving in three hours, the gothic mansion went into full panic mode."
+}
+]
+},
+{
+"t": "\"Hide the silver skulls, drape burlap over the velvet thrones, and act destitute!\"",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Hide the silver skulls, drape burlap over the velvet thrones, and act destitute!"
+}
+]
+},
+{
+"t": "Cyberhex barked from her chaise.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Cyberhex barked from her chaise."
+}
+]
+}
+]
+},
+{
+"s": 1,
+"units": [
+{
+"t": "To sell the poverty illusion, her seven devoted metalhead husbands frantically disguised themselves as overworked, underpaid Victorian servants.",
+"seg": [
+{
+"sp": "narrator",
+"t": "To sell the poverty illusion, her seven devoted metalhead husbands frantically disguised themselves as overworked, underpaid Victorian servants."
+}
+]
+},
+{
+"t": "Chris Motionless slicked his bleached blonde hair flat, slapped a crooked fake moustache over his geometric eye paint, and practised a wheezing, tragic cockney accent that sounded like a dying Victorian chimney sweep.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Chris Motionless slicked his bleached blonde hair flat, slapped a crooked fake moustache over his geometric eye paint, and practised a wheezing, tragic cockney accent that sounded like a dying Victorian chimney sweep."
+}
+]
+},
+{
+"t": "Beside him, Justin Morrow swapped his leather jacket for a tattered apron, glaring at a feather duster like it owed him money.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Beside him, Justin Morrow swapped his leather jacket for a tattered apron, glaring at a feather duster like it owed him money."
+}
+]
+}
+]
+},
+{
+"s": 2,
+"units": [
+{
+"t": "Out in the kitchen, Corey Taylor and Ivan Moody faced their hardest battle yet: cooking a massive Filipino-Danish feast while pretending to be mild-mannered peasants.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Out in the kitchen, Corey Taylor and Ivan Moody faced their hardest battle yet: cooking a massive Filipino-Danish feast while pretending to be mild-mannered peasants."
+}
+]
+},
+{
+"t": "Corey aggressively rolled lumpiang shanghai spring rolls with his thick, tattooed hands, roaring dark curses at the dough every time a wrapper tore.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey aggressively rolled lumpiang shanghai spring rolls with his thick, tattooed hands, roaring dark curses at the dough every time a wrapper tore."
+}
+]
+},
+{
+"t": "Meanwhile, Ivan aggressively glazed a mountain of Danish kanelsnegle cinnamon rolls, his red handprint face paint barely hidden beneath a gigantic, lopsided chef hat.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Meanwhile, Ivan aggressively glazed a mountain of Danish kanelsnegle cinnamon rolls, his red handprint face paint barely hidden beneath a gigantic, lopsided chef hat."
+}
+]
+}
+]
+},
+{
+"s": 3,
+"units": [
+{
+"t": "Meanwhile, Ryan Sitkowski, Ricky Horror, and Vinny Mauro raced through the grand foyer tossing cheap burlap sacks over marble statues and diamond candelabras.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Meanwhile, Ryan Sitkowski, Ricky Horror, and Vinny Mauro raced through the grand foyer tossing cheap burlap sacks over marble statues and diamond candelabras."
+}
+]
+},
+{
+"t": "Vinny tried shoving a solid gold goblet into a potted fern, while Ryan accidentally knocked over a suit of medieval armour and tried to pass it off as a \"rustic coat rack.\"",
+"seg": [
+{
+"sp": "narrator",
+"t": "Vinny tried shoving a solid gold goblet into a potted fern, while Ryan accidentally knocked over a suit of medieval armour and tried to pass it off as a"
+},
+{
+"sp": "vinny",
+"t": "rustic coat rack."
+}
+]
+},
+{
+"t": "When the doorbell rang, all seven rock legends snapped to attention, hunching their shoulders to look frail despite their massive muscles and tattoos.",
+"seg": [
+{
+"sp": "narrator",
+"t": "When the doorbell rang, all seven rock legends snapped to attention, hunching their shoulders to look frail despite their massive muscles and tattoos."
+}
+]
+}
+]
+},
+{
+"s": 4,
+"units": [
+{
+"t": "Ryan Sitkowski and Vinny Mauro creaked the massive oak doors open, dragging their heavy platform boots to simulate the tragic limp of exhausted peasant footmen.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Ryan Sitkowski and Vinny Mauro creaked the massive oak doors open, dragging their heavy platform boots to simulate the tragic limp of exhausted peasant footmen."
+}
+]
+},
+{
+"t": "Inside the parlour, Cyberhex lounged on a burlap-covered velvet sofa, dramatically fanning herself with a piece of cardboard.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Inside the parlour, Cyberhex lounged on a burlap-covered velvet sofa, dramatically fanning herself with a piece of cardboard."
+}
+]
+},
+{
+"t": "Yulia immediately raised a manicured eyebrow at a crystal chandelier peeking out from under a bedsheet, while Wandlewolf crossed her arms, eyeing the seven heavily tattooed \"butlers\" lining the walls.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia immediately raised a manicured eyebrow at a crystal chandelier peeking out from under a bedsheet, while Wandlewolf crossed her arms, eyeing the seven heavily tattooed"
+},
+{
+"sp": "yulia",
+"t": "butlers"
+},
+{
+"sp": "narrator",
+"t": "lining the walls."
+}
+]
+}
+]
+},
+{
+"s": 5,
+"units": [
+{
+"t": "\"Cozy little cabin you've got here, Cyberhex,\" Coma drawled smoothly, adjusting his black cap and flashing a knowing smirk as Englio stood beside him, stroking his thick beard in stoic, philosophical silence.",
+"seg": [
+{
+"sp": "craig",
+"t": "Cozy little cabin you've got here, Cyberhex,"
+},
+{
+"sp": "narrator",
+"t": "Coma drawled smoothly, adjusting his black cap and flashing a knowing smirk as Englio stood beside him, stroking his thick beard in stoic, philosophical silence."
+}
+]
+},
+{
+"t": "Meanwhile, Craig wandered straight over to the snack table, staring wide-eyed at Corey Taylor as the thick-necked vocalist accidentally crushed a silver ladle in his fist while pouring tea.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Meanwhile, Craig wandered straight over to the snack table, staring wide-eyed at Corey Taylor as the thick-necked vocalist accidentally crushed a silver ladle in his fist while pouring tea."
+}
+]
+},
+{
+"t": "\"Uh, your butler looks like he's about to scream at the teacups,\" Craig deadpanned.",
+"seg": [
+{
+"sp": "craig",
+"t": "Uh, your butler looks like he's about to scream at the teacups,"
+},
+{
+"sp": "narrator",
+"t": "Craig deadpanned."
+}
+]
+}
+]
+},
+{
+"s": 6,
+"units": [
+{
+"t": "\"Forgive the help, milord,\" Chris Motionless purred smoothly, bowing so low his fake moustache nearly fell into the punch bowl while Ricky Horror casually blocked the hallway with a fireplace poker.",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "Forgive the help, milord,"
+},
+{
+"sp": "narrator",
+"t": "Chris Motionless purred smoothly, bowing so low his fake moustache nearly fell into the punch bowl while Ricky Horror casually blocked the hallway with a fireplace poker."
+}
+]
+},
+{
+"t": "Yulia burst out laughing, reaching over to peel Chris's crooked moustache off with two fingers.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia burst out laughing, reaching over to peel Chris's crooked moustache off with two fingers."
+}
+]
+},
+{
+"t": "\"Girl, we know who your husbands are!",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "Girl, we know who your husbands are!"
+}
+]
+},
+{
+"t": "You literally brag about them in the alliance chat every week.\"",
+"seg": [
+{
+"sp": "wandlewolf",
+"t": "You literally brag about them in the alliance chat every week."
+}
+]
+},
+{
+"t": "Wandlewolf nodded in agreement, already reaching for a warm Danish cinnamon roll.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Wandlewolf nodded in agreement, already reaching for a warm Danish cinnamon roll."
+}
+]
+}
+]
+},
+{
+"s": 7,
+"units": [
+{
+"t": "Instantly, the terrible accents vanished.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Instantly, the terrible accents vanished."
+}
+]
+},
+{
+"t": "Corey tore his tight butler collar open with a triumphant roar, Ivan tossed his lopsided chef hat straight into the hearth, and Justin ripped off his tattered apron to reclaim his leather jacket.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Corey tore his tight butler collar open with a triumphant roar, Ivan tossed his lopsided chef hat straight into the hearth, and Justin ripped off his tattered apron to reclaim his leather jacket."
+}
+]
+},
+{
+"t": "With the cover completely blown, the entire manor transformed into a chaotic, candlelit Whiteout Survival war room.",
+"seg": [
+{
+"sp": "narrator",
+"t": "With the cover completely blown, the entire manor transformed into a chaotic, candlelit Whiteout Survival war room."
+}
+]
+},
+{
+"t": "Coma and Englio pulled up velvet thrones to map out the Sunfire Castle attack while Craig and Justin Morrow raided the lumpia platter.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Coma and Englio pulled up velvet thrones to map out the Sunfire Castle attack while Craig and Justin Morrow raided the lumpia platter."
+}
+]
+}
+]
+},
+{
+"s": 8,
+"units": [
+{
+"t": "By midnight, the alliance rally was in full swing.",
+"seg": [
+{
+"sp": "narrator",
+"t": "By midnight, the alliance rally was in full swing."
+}
+]
+},
+{
+"t": "Yulia and Wandlewolf teamed up with Chris Motionless and Justin Morrow to coordinate troop timings, while Vinny Mauro kept everyone caffeinated with aggressive espresso shots.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Yulia and Wandlewolf teamed up with Chris Motionless and Justin Morrow to coordinate troop timings, while Vinny Mauro kept everyone caffeinated with aggressive espresso shots."
+}
+]
+}
+]
+},
+{
+"s": 9,
+"units": [
+{
+"t": "Craig somehow ended up in a heated debate with Ivan Moody over the tactical superiority of polar bear mounts versus snow leopards, while Englio and Coma calmly orchestrated a devastating flank manoeuvre that wiped out the rival guild's front line.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Craig somehow ended up in a heated debate with Ivan Moody over the tactical superiority of polar bear mounts versus snow leopards, while Englio and Coma calmly orchestrated a devastating flank manoeuvre that wiped out the rival guild's front line."
+}
+]
+}
+]
+},
+{
+"s": 10,
+"units": [
+{
+"t": "When the enemy castle finally fell, Cyberhex kicked off her platform boots, stretched luxuriously across the uncovered velvet sofa, and grinned at her five best friends and seven fiercely loyal spouses.",
+"seg": [
+{
+"sp": "narrator",
+"t": "When the enemy castle finally fell, Cyberhex kicked off her platform boots, stretched luxuriously across the uncovered velvet sofa, and grinned at her five best friends and seven fiercely loyal spouses."
+}
+]
+},
+{
+"t": "\"Fine, the mansion is real, and yes, they do everything for me.",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Fine, the mansion is real, and yes, they do everything for me."
+}
+]
+},
+{
+"t": "Remember: don't burn the clothes, burn them instead!",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Remember: don't burn the clothes, burn them instead!"
+}
+]
+},
+{
+"t": "Now, boys, pour gløgg for my squad and rub my feet.\"",
+"seg": [
+{
+"sp": "cyberhex",
+"t": "Now, boys, pour gløgg for my squad and rub my feet."
+}
+]
+},
+{
+"t": "Surrounded by ripped butler uniforms, gaming screens, and twelve legends, the queen ruled in total, pampered glory.",
+"seg": [
+{
+"sp": "narrator",
+"t": "Surrounded by ripped butler uniforms, gaming screens, and twelve legends, the queen ruled in total, pampered glory."
+}
+]
+}
+]
+}
+]
+}
