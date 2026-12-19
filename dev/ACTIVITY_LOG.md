@@ -15,3 +15,4 @@ Rules in force: Drive is read-only for Claude (no upload, edit, rename, move or 
 | 2026-12-18 23:46 | Massa | Enchanted Winter draft to be removed from dev | done by Claude |
 | 2026-12-19 05:14 | Massa | Instructed Claude to execute the Master Manuscript Revision brief, starting with Book 16; considering granting Drive write permission | Drive still read-only |
 | 2026-12-19 | Claude | Rewrote Book 16 manuscript v2 to v3 (26 sections, titles added) from Drive manuscript_v2.txt (id 1qTe6Jz4-zdWjwrY5B883z9NjoQEblHU4). Delivered as file, not saved to Drive | awaiting Massa review; not approved |
+| 2026-12-19 05:19 | Massa | Said Claude now has Drive write permission (for the activity log) | Claude found the connector only offers metadata edit and copy, no tool to create or upload file content, so nothing was written to Drive |
