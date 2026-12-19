@@ -1,0 +1,17 @@
+# Activity log: who did what
+
+Format: date (Europe/Amsterdam) | actor | action | status. Newest at the bottom. Claude records its own actions only; ChatGPT and Massa entries are what Claude could verify from Drive or chat.
+
+Rules in force: Drive is read-only for Claude (no upload, edit, rename, move or share) until Massa changes this in writing. Nothing goes to the live site without Massa saying "publish". Manuscript wording is only rewritten on Massa's explicit instruction.
+
+| Date | Actor | Action | Status |
+|---|---|---|---|
+| 2026-12-18 | Claude | Built dev drafts Whiteout, Morning Sickness, DnD (non-canon), placeholders only | dev only |
+| 2026-12-18 | Massa | Approved Morning Sickness section 03 wording change | applied on dev |
+| 2026-12-18 | Claude | Split main-page PDF list; moved Enchanted Winter to Non-Canon Specials (on Massa's instruction) | live, on instruction |
+| 2026-12-18 | Claude | Verified Book 12 Drive artwork: cover + 01-12 match inventory v3 SHA-256 (13 of 25 checked) | report only |
+| 2026-12-18 | Claude | Integrated Morning Sickness cover + 01-08 on dev (Drive files marked "_approved") | dev only, 9 of 21 |
+| 2026-12-18 23:32 | Massa | Approved the 9 Morning Sickness images present at that time | recorded in MORNING_SICKNESS_APPROVALS.md |
+| 2026-12-18 23:46 | Massa | Enchanted Winter draft to be removed from dev | done by Claude |
+| 2026-12-19 05:14 | Massa | Instructed Claude to execute the Master Manuscript Revision brief, starting with Book 16; considering granting Drive write permission | Drive still read-only |
+| 2026-12-19 | Claude | Rewrote Book 16 manuscript v2 to v3 (26 sections, titles added) from Drive manuscript_v2.txt (id 1qTe6Jz4-zdWjwrY5B883z9NjoQEblHU4). Delivered as file, not saved to Drive | awaiting Massa review; not approved |
