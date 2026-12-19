@@ -35,3 +35,13 @@ details.arc>summary span{font-size:1.25rem;color:#ffd9a0}details.arc>summary sma
 @media(min-width:560px){.cta{grid-template-columns:repeat(2,minmax(0,240px));justify-content:center}}
 @media(min-width:700px){.gr{grid-template-columns:repeat(2,1fr);align-items:start}}
 @media(min-width:1000px){.hero2{grid-template-columns:minmax(240px,300px) 1fr;gap:40px;text-align:left;justify-items:start}.cta{margin:0;justify-content:start}.gr{grid-template-columns:repeat(3,1fr)}}
+
+/* collapsible blocks */
+details.blk{border:1px solid #3a2230;border-radius:16px;background:#0f0810;margin:0;padding:0 14px}
+details.blk>summary{cursor:pointer;min-height:56px;display:flex;align-items:center;justify-content:center;gap:12px;padding:12px 4px;list-style:none;text-align:center}
+details.blk>summary::-webkit-details-marker{display:none}
+details.blk>summary::before{content:"\25B8";color:#b8893c}
+details.blk[open]>summary::before{content:"\25BE"}
+details.blk>summary span{font-size:1.5rem;font-family:inherit;color:#ffd9a0}
+details.blk[open]>summary{border-bottom:1px solid #3a2230;margin-bottom:10px}
+.blkctl{text-align:center;margin:10px 0}.blkctl button{background:#1a1019;color:#ffd9a0;border:1px solid #3a2230;border-radius:10px;padding:8px 14px;font:inherit;cursor:pointer;min-height:44px}

@@ -120,6 +120,7 @@ function savePos(now){
   var f=function(){
     var p=chProg(anc);if(isPaged()&&cur>=n-1)p=1;
     sset('cx-pos',{ch:id,b:anc.b,f:+anc.f.toFixed(3),p:+p.toFixed(3),mode:P.mode,t:Date.now(),title:me.t});
+    var pm=sget('cx-posmap')||{};pm[id]={b:anc.b,f:+anc.f.toFixed(3),p:+p.toFixed(3),t:Date.now()};sset('cx-posmap',pm);
     if(p>(done[id]||0)){done[id]=+p.toFixed(3);sset('cx-done',done)}
     try{history.replaceState(null,'',hashFor(anc))}catch(e){}
   };
@@ -301,6 +302,28 @@ function updateBar(){
   meterEl.style.width=pct(p)+'%';
   mid.title=me.t+': '+pct(p)+'% of this book';
 }
+
+/* ---------- go to page (tap the page counter) ---------- */
+ctEl.style.cursor='pointer';ctEl.setAttribute('role','button');ctEl.setAttribute('tabindex','0');ctEl.setAttribute('aria-label','Go to page');
+function openJump(){
+  if(ctEl.querySelector('input'))return;
+  var pg=isPaged(),max=pg?n:100,min=pg?1:0,cv=pg?cur+1:pct(chProg(scrollAnchor()));
+  ctEl.innerHTML='<input type="number" inputmode="numeric" min="'+min+'" max="'+max+'" value="'+cv+'" aria-label="'+(pg?'Page number':'Percent of book')+'" style="width:3.8em;background:transparent;color:inherit;border:1px solid currentColor;border-radius:6px;text-align:center;font:inherit;padding:0 .2em"> '+(pg?'/ '+n:'%');
+  var inp=ctEl.querySelector('input'),fin=false;
+  function end(ok){
+    if(fin)return;fin=true;
+    if(ok){var v=parseInt(inp.value,10);
+      if(v>=min&&v<=max){if(pg)go(v-1);else W.scrollTo(0,Math.max(0,(D.documentElement.scrollHeight-W.innerHeight)*v/100))}
+      else toast('Enter '+min+' to '+max)}
+    updateBar();
+  }
+  inp.addEventListener('keydown',function(e){e.stopPropagation();if(e.key==='Enter'){e.preventDefault();end(true)}else if(e.key==='Escape'){end(false)}});
+  inp.addEventListener('blur',function(){end(false)});
+  inp.addEventListener('click',function(e){e.stopPropagation()});
+  inp.focus();inp.select();
+}
+ctEl.addEventListener('click',openJump);
+ctEl.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&!ctEl.querySelector('input')){e.preventDefault();openJump()}});
 
 /* ---------- panels ---------- */
 var back=mk('div','pnl-back');B.appendChild(back);B.appendChild(toastEl);
@@ -491,7 +514,8 @@ if(D.fonts&&D.fonts.addEventListener)D.fonts.addEventListener('loadingdone',rela
 function start(){
   applyType();
   if(P.mode==='paged'&&!tooSmall())B.classList.add('paged');else if(P.mode==='paged')forced=true;
-  var h=location.hash,a=parseHash(h),last=(h==='#last'),legacy=/^#p(\d+)$/.exec(h);
+  var h=location.hash,a=parseHash(h),last=(h==='#last'),legacy=/^#p(\d+)$/.exec(h),resumed=false;
+  if(!a&&!last&&!legacy){var rp=(sget('cx-posmap')||{})[id];if(rp&&rp.p<0.97&&(rp.b>0||rp.f>0.02)){a={b:Math.min(kids.length-1,rp.b),f:rp.f};resumed=true}}
   if(isPaged()){
     layout({b:0,f:0});
     if(last)go(n-1,true);
@@ -504,6 +528,7 @@ function start(){
     else if(legacy){}
   }
   ready=true;updateBar();syncUI();
+  if(resumed)setTimeout(function(){toast('Continuing where you left off')},600);
   var a2=a;
   setTimeout(function(){ /* re-anchor once late fonts/images have settled */
     if(isPaged()){var keep=last?null:(a2||anc);if(last){layout(anc);go(n-1,true)}else layout(keep)}
