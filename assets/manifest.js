@@ -12,4 +12,5 @@ window.CX_MANIFEST=[{id:'book1',t:'Book 1',grp:'books',ready:true,len:1},
 {id:'book12',t:'Book 12',grp:'books',ready:true,len:1},
 {id:'special1',t:'Christmas Special',grp:'xmas',ready:true,len:1},
 {id:'special2',t:'Special Finale',grp:'xmas',ready:true,len:1},
-{id:'enchanted-winter',t:'Enchanted Winter Special',grp:'xmas',ready:true,len:1}];
+{id:'enchanted-winter',t:'Enchanted Winter Special',grp:'xmas',ready:true,len:1},
+{id:'morning-sickness',t:'Morning Sickness Special',grp:'bonus',ready:true,len:1}];
