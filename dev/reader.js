@@ -295,7 +295,9 @@ var g=mk('div','grp');g.appendChild(bTOC);g.appendChild(bMark);g.appendChild(bSe
 bar.appendChild(bPrev);bar.appendChild(mid);bar.appendChild(bNext);bar.appendChild(g);
 B.appendChild(bar);
 var ctEl=mid.querySelector('.ct'),meterEl=mid.querySelector('.meter i');
+var jumping=false;
 function updateBar(){
+  if(jumping)return;
   var pg=isPaged(),a=pg?anc:scrollAnchor(),p=chProg(a);if(pg&&cur>=n-1)p=1;
   if(pg){ctEl.textContent=(cur+1)+' / '+n;bPrev.setAttribute('aria-label',cur>0?'Previous page':'Previous book');bNext.setAttribute('aria-label',cur<n-1?'Next page':'Next book')}
   else{ctEl.textContent=pct(p)+'% of book';bPrev.setAttribute('aria-label','Previous book');bNext.setAttribute('aria-label','Next book')}
@@ -310,12 +312,14 @@ function openJump(){
   var pg=isPaged(),max=pg?n:100,min=pg?1:0,cv=pg?cur+1:pct(chProg(scrollAnchor()));
   ctEl.innerHTML='<input type="number" inputmode="numeric" min="'+min+'" max="'+max+'" value="'+cv+'" aria-label="'+(pg?'Page number':'Percent of book')+'" style="width:3.8em;background:transparent;color:inherit;border:1px solid currentColor;border-radius:6px;text-align:center;font:inherit;padding:0 .2em"> '+(pg?'/ '+n:'%');
   var inp=ctEl.querySelector('input'),fin=false;
+  jumping=true;
   function end(ok){
     if(fin)return;fin=true;
+    jumping=false;
     if(ok){var v=parseInt(inp.value,10);
       if(v>=min&&v<=max){if(pg)go(v-1);else W.scrollTo(0,Math.max(0,(D.documentElement.scrollHeight-W.innerHeight)*v/100))}
       else toast('Enter '+min+' to '+max)}
-    updateBar();
+    updateBar();relayout();
   }
   inp.addEventListener('keydown',function(e){e.stopPropagation();if(e.key==='Enter'){e.preventDefault();end(true)}else if(e.key==='Escape'){end(false)}});
   inp.addEventListener('blur',function(){end(false)});
@@ -501,6 +505,7 @@ var scTimer;
 W.addEventListener('scroll',function(){if(isPaged())return;clearTimeout(scTimer);scTimer=setTimeout(function(){anc=scrollAnchor();updateBar();savePos()},160)},{passive:true});
 var rt,lw=W.innerWidth,lh=W.innerHeight;
 function relayout(){clearTimeout(rt);rt=setTimeout(function(){
+  if(jumping)return;
   if(P.mode==='paged'&&tooSmall()&&isPaged()){var a=anc;forced=true;B.classList.remove('paged');unwrapBlk();inner.style.cssText='';applyType();anc=a;scrollToAnchor(a);toast('Window too small for pages: showing scrolling layout')}
   else if(forced&&P.mode==='paged'&&!tooSmall()){forced=false;B.classList.add('paged');W.scrollTo(0,0);layout(anc)}
   else if(isPaged())layout(anc);else{updateBar()}
