@@ -378,6 +378,9 @@ var pT=mkPanel('Contents','side');
 function buildTOC(){
   var groups=[['books','The Books'],['xmas','Holiday Specials: Christmas 2026'],['specials','Upcoming specials (drafts)'],['pub','Published books (audio copies)']];
   var h='<h2>Contents</h2><p class="sm"><a href="index.html" style="color:inherit">Home &amp; downloads</a></p>';
+  var chs=[].slice.call(inner.querySelectorAll('h3.sec')),cl='';
+  chs.forEach(function(e){var a=e.closest('[data-b]');if(a)cl+='<li><button type="button" class="chgo" data-b="'+a.getAttribute('data-b')+'">'+esc(e.textContent)+'</button></li>'});
+  if(cl)h+='<h3>Chapters in this book</h3><ol class="chl">'+cl+'</ol>';
   groups.forEach(function(g){
     h+='<h3>'+g[1]+'</h3><ol>';
     M.filter(function(m){return m.grp===g[0]}).forEach(function(m){
@@ -422,6 +425,8 @@ pB.addEventListener('change',function(e){
     buildBM();toast('Imported')}catch(x){toast('That file is not a progress export')}};r.readAsText(f);
 });
 bTOC.addEventListener('click',function(){buildTOC();openPanel(pT,bTOC)});
+(function(){var st=D.createElement('style');st.textContent='.pnl .chl{list-style:decimal;padding-left:1.6em;margin:.3em 0 1em}.pnl .chl li{margin:0}.pnl .chgo{all:unset;box-sizing:border-box;display:block;width:100%;cursor:pointer;padding:.45em .3em;min-height:44px;line-height:1.3;color:inherit;border-bottom:1px solid rgba(217,178,106,.18)}.pnl .chgo:hover,.pnl .chgo:focus-visible{color:#ffd9a0;outline:1px solid rgba(217,178,106,.5)}';D.head.appendChild(st)})();
+pT.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('.chgo');if(!c)return;closePanel(true);jumpTo({b:+c.getAttribute('data-b'),f:0})});
 bMark.addEventListener('click',function(){buildBM();openPanel(pB,bMark)});
 bSet.addEventListener('click',function(){syncUI();openPanel(pS,bSet)});
 
