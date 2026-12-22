@@ -1,5 +1,5 @@
 /* Chapter titles: centred display type with a full-colour SVG ornament underneath (gold tapered rules + a detailed emblem per story type, chosen with data-orn on <body>). Heights: desktop 56px, mobile 46px (compact artwork with shorter rules), jubilee books (data-jub on <body>) 64px / 56px with an exclusive laurel-and-crown ornament. */
-h3.sec{font-family:HK,CG,Georgia,serif!important;text-align:center;font-weight:700;letter-spacing:.08em;line-height:1.25;margin:2.2em 0 1.1em!important;font-size:max(1.45rem,1.3em)!important;text-wrap:balance;text-shadow:0 0 .8em rgba(217,178,106,.3)}
+h3.sec{break-inside:avoid;break-after:avoid;font-family:HK,CG,Georgia,serif!important;text-align:center;font-weight:700;letter-spacing:.08em;line-height:1.25;margin:2.2em 0 1.1em!important;font-size:max(1.45rem,1.3em)!important;text-wrap:balance;text-shadow:0 0 .8em rgba(217,178,106,.3)}
 h3.sec::after{content:"";display:block;height:56px;width:100%;margin:.4em auto 0;background:var(--orn,var(--o-crown)) center/contain no-repeat}
 [data-jub] h3.sec::after{height:64px}
 @media(max-width:640px){h3.sec::after{height:46px;background-image:var(--orn-c,var(--o-crown-c))}[data-jub] h3.sec::after{height:56px}}
