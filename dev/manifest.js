@@ -14,7 +14,6 @@ window.CX_MANIFEST=[
 {id:'special1',t:'Christmas Special (published copy)',grp:'pub',ready:true,len:1},
 {id:'special2',t:'Special Finale (published copy)',grp:'pub',ready:true,len:1},
 {id:'enchanted-winter',t:'Enchanted Winter Special (published copy)',grp:'pub',ready:true,len:1},
-{id:'draft13',t:'Book 13 (draft)',grp:'books',ready:true,len:1},
 {id:'draft14',t:'Book 14 (draft)',grp:'books',ready:true,len:1},
 {id:'draft15',t:'Book 15 (draft)',grp:'books',ready:true,len:1},
 {id:'draft16',t:'Book 16 (draft)',grp:'books',ready:true,len:1},
